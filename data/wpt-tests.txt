@@ -1,4 +1,4 @@
-sha: af626bc1832a33a99d0bbf372d1a661e45e96645
+sha: daab3787537cb75364f9317a8af727eb23bdd53a
 crashtest FileAPI/blob/Blob-stream-byob-crash.html
 crashtest FileAPI/blob/Blob-stream-sync-xhr-crash.html
 crashtest accessibility/crashtests/activedescendant-crash.html
@@ -472,6 +472,8 @@ crashtest css/css-content/crashtests/generated-quote.html
 crashtest css/css-content/crashtests/generated-text.html
 crashtest css/css-content/element-replacement-gradient-details-crash.html
 crashtest css/css-content/element-replacement-gradient-scale-root-crash.html
+crashtest css/css-counter-styles/crashtests/firefox-bug-2096640-1.html
+crashtest css/css-counter-styles/crashtests/firefox-bug-2096640-2.html
 crashtest css/css-display/display-contents-001-crash.html
 crashtest css/css-display/display-contents-svg-pseudo-crash.html
 crashtest css/css-display/display-none-root-hit-test-crash.html
@@ -910,6 +912,7 @@ crashtest css/css-position/crashtests/top-layer-dialog-crash.html
 crashtest css/css-position/crashtests/top-layer-slot-adopt-crash.html
 crashtest css/css-position/crashtests/top-layer-slot-remove-crash.html
 crashtest css/css-position/nested-positions-crash.html
+crashtest css/css-position/overlay/author-overlay-top-layer-removal-in-svg-crash.html
 crashtest css/css-position/overlay/overlay-popover-backdrop-crash.html
 crashtest css/css-position/position-absolute-in-inline-crash.html
 crashtest css/css-position/sticky/position-sticky-continuation-crash.html
@@ -953,7 +956,6 @@ crashtest css/css-pseudo/placeholder-input-dynamic-crash.html
 crashtest css/css-pseudo/spelling-error-004-crash.html
 crashtest css/css-pseudo/spelling-error-005-crash.html
 crashtest css/css-ruby/break-within-bases/break-spaces-crash.html
-crashtest css/css-ruby/crashtests/animated-oof-in-ruby-button.html
 crashtest css/css-ruby/crashtests/bidi.html
 crashtest css/css-ruby/crashtests/fragmented-float-in-ruby.html
 crashtest css/css-ruby/crashtests/huge-base.html
@@ -1124,6 +1126,7 @@ crashtest css/css-transforms/webkit-transform-origin-x-supports-crash.html
 crashtest css/css-transitions/crashtests/clear-duration-in-transitionend.html
 crashtest css/css-transitions/crashtests/delete-image-set.html
 crashtest css/css-transitions/crashtests/firefox-bug-1941855.html
+crashtest css/css-transitions/crashtests/interrupted-currentcolor-transition.html
 crashtest css/css-transitions/crashtests/size-container-transition-crash.html
 crashtest css/css-transitions/crashtests/transition-asan.html
 crashtest css/css-transitions/crashtests/transition-during-style-attr-mutation.html
@@ -6846,6 +6849,14 @@ reftest css/CSS2/box/ltr-basic.xht
 reftest css/CSS2/box/ltr-ib.xht
 reftest css/CSS2/box/ltr-span-only-ib.xht
 reftest css/CSS2/box/ltr-span-only.xht
+reftest css/CSS2/box/negative-margin-end-inline-block-no-wrap.html
+reftest css/CSS2/box/negative-margin-inline-001.html
+reftest css/CSS2/box/negative-margin-inline-002.html
+reftest css/CSS2/box/negative-margin-inline-003.html
+reftest css/CSS2/box/negative-margin-inline-004.html
+reftest css/CSS2/box/negative-margin-inline-005.html
+reftest css/CSS2/box/negative-margin-inline-006.html
+reftest css/CSS2/box/negative-margin-inline-007.html
 reftest css/CSS2/box/rtl-basic.xht
 reftest css/CSS2/box/rtl-ib.xht
 reftest css/CSS2/box/rtl-linebreak.xht
@@ -21062,6 +21073,8 @@ reftest css/css-lists/counter-001.html
 reftest css/css-lists/counter-002.html
 reftest css/css-lists/counter-003.html
 reftest css/css-lists/counter-004.html
+reftest css/css-lists/counter-increment-box-generated-before-counter.html
+reftest css/css-lists/counter-increment-box-generated-update.html
 reftest css/css-lists/counter-increment-inside-display-contents.html
 reftest css/css-lists/counter-invalid.htm
 reftest css/css-lists/counter-list-item-2.html
@@ -23331,7 +23344,6 @@ reftest css/css-position/sticky/position-sticky-flex-item-002.html
 reftest css/css-position/sticky/position-sticky-flex-item-003.html
 reftest css/css-position/sticky/position-sticky-flex-item-004.html
 reftest css/css-position/sticky/position-sticky-flexbox.html
-reftest css/css-position/sticky/position-sticky-fractional-offset-snapping.html
 reftest css/css-position/sticky/position-sticky-fractional-offset.html
 reftest css/css-position/sticky/position-sticky-grid.html
 reftest css/css-position/sticky/position-sticky-hyperlink.html
@@ -24650,6 +24662,7 @@ reftest css/css-sizing/fit-content-length-percentage-contribution-margins-001.ht
 reftest css/css-sizing/fit-content-length-percentage-margins-001.html
 reftest css/css-sizing/fit-content-max-inline-size.tentative.html
 reftest css/css-sizing/fit-content-min-inline-size.html
+reftest css/css-sizing/fit-content-negative-margin-inline.html
 reftest css/css-sizing/float-clearance-with-margin-collapse-and-fit-content-and-padding-percentage-001.html
 reftest css/css-sizing/float-clearance-with-margin-collapse-and-fit-content-and-padding-percentage-002.html
 reftest css/css-sizing/float-clearance-with-margin-collapse-and-fit-content-and-padding-percentage-003.html
@@ -28922,6 +28935,7 @@ reftest css/css-values/urls/integrity/url-image-integrity-negative.sub.html
 reftest css/css-values/urls/integrity/url-image-integrity-no-cors-negative.sub.html
 reftest css/css-values/urls/integrity/url-image-integrity-same-origin-negative.html
 reftest css/css-values/urls/integrity/url-image-integrity-same-origin.html
+reftest css/css-values/urls/integrity/url-image-integrity-style-image-cache.html
 reftest css/css-values/urls/integrity/url-image-integrity.sub.html
 reftest css/css-values/urls/integrity/url-import-integrity-negative.sub.html
 reftest css/css-values/urls/integrity/url-import-integrity.sub.html
@@ -29989,6 +30003,8 @@ reftest css/css-writing-modes/bidi-isolate-override-009.html
 reftest css/css-writing-modes/bidi-isolate-override-010.html
 reftest css/css-writing-modes/bidi-isolate-override-011.html
 reftest css/css-writing-modes/bidi-isolate-override-012.html
+reftest css/css-writing-modes/bidi-nested-inline-padding-001.html
+reftest css/css-writing-modes/bidi-nested-inline-padding-002.html
 reftest css/css-writing-modes/bidi-normal-001.html
 reftest css/css-writing-modes/bidi-normal-002.html
 reftest css/css-writing-modes/bidi-normal-003.html
@@ -32682,6 +32698,7 @@ reftest html/rendering/bindings/the-textarea-element-0/rows-default.html
 reftest html/rendering/bindings/the-textarea-element-0/rows-zero.html
 reftest html/rendering/cdata-001.xhtml
 reftest html/rendering/cdata-002.xhtml
+reftest html/rendering/non-replaced-elements/documentElement-replaced-renders.html
 reftest html/rendering/non-replaced-elements/flow-content-0/div-align.html
 reftest html/rendering/non-replaced-elements/flow-content-0/figure.html
 reftest html/rendering/non-replaced-elements/form-controls/align-content.tentative.html
@@ -32960,6 +32977,8 @@ reftest html/rendering/widgets/field-sizing-textarea-relayout.html
 reftest html/rendering/widgets/input-checkbox-disabled-checked.html
 reftest html/rendering/widgets/input-checkbox-no-centering.html
 reftest html/rendering/widgets/input-checkbox-subpixel-paint-size.html
+reftest html/rendering/widgets/input-checkbox-switch-appearance-base.tentative.html
+reftest html/rendering/widgets/input-checkbox-switch-appearance-none.tentative.html
 reftest html/rendering/widgets/input-checkbox-switch-indeterminate.html
 reftest html/rendering/widgets/input-checkbox-switch-other-types.html
 reftest html/rendering/widgets/input-checkbox-switch-states-checked-disabled.html
@@ -32997,6 +33016,8 @@ reftest html/rendering/widgets/the-select-element/option-add-label.html
 reftest html/rendering/widgets/the-select-element/option-checked-styling.html
 reftest html/rendering/widgets/the-select-element/option-empty-label-to-empty-string.html
 reftest html/rendering/widgets/the-select-element/option-empty-label.html
+reftest html/rendering/widgets/the-select-element/option-image-alt.html
+reftest html/rendering/widgets/the-select-element/option-image-descendants.html
 reftest html/rendering/widgets/the-select-element/option-label-and-text.html
 reftest html/rendering/widgets/the-select-element/option-only-label.html
 reftest html/rendering/widgets/the-select-element/option-rm-label.html
@@ -37211,6 +37232,7 @@ testharness content-security-policy/securitypolicyviolation/targeting-for-inline
 testharness content-security-policy/securitypolicyviolation/upgrade-insecure-requests-reporting.https.html
 testharness content-security-policy/securitypolicyviolation/worklet-import-nested-cross-origin-blocked.https.sub.html
 testharness content-security-policy/securitypolicyviolation/worklet-import-report-only.https.sub.html
+testharness content-security-policy/strict-dynamic-url/tentative/strict-dynamic-url.https.window.js
 testharness content-security-policy/style-src-attr-elem/style-src-attr-allowed-src-blocked.html
 testharness content-security-policy/style-src-attr-elem/style-src-attr-blocked-src-allowed.html
 testharness content-security-policy/style-src-attr-elem/style-src-elem-allowed-attr-blocked.html
@@ -37311,6 +37333,12 @@ testharness content-security-policy/unsafe-hashes/script_event_handlers_denied_w
 testharness content-security-policy/unsafe-hashes/style_attribute_allowed.html
 testharness content-security-policy/unsafe-hashes/style_attribute_denied_missing_unsafe_hashes.html
 testharness content-security-policy/unsafe-hashes/style_attribute_denied_wrong_hash.html
+testharness content-security-policy/url-hashes/tentative/header-and-meta.https.window.js
+testharness content-security-policy/url-hashes/tentative/policy.https.window.js
+testharness content-security-policy/url-hashes/tentative/report.https.window.js
+testharness content-security-policy/url-hashes/tentative/strict-dynamic-url.https.window.js
+testharness content-security-policy/url-hashes/tentative/svg.https.window.js
+testharness content-security-policy/url-hashes/tentative/url-strings.https.window.js
 testharness content-security-policy/wasm-unsafe-eval/default-src-blocks-wasm-streaming.any.js
 testharness content-security-policy/wasm-unsafe-eval/default-src-blocks-wasm.any.js
 testharness content-security-policy/wasm-unsafe-eval/default-src-unsafe-eval-allows-wasm.any.js
@@ -38146,6 +38174,7 @@ testharness css/css-anchor-position/transform-017.html
 testharness css/css-anchor-position/transform-019.html
 testharness css/css-anchor-position/transform-021.html
 testharness css/css-anchor-position/transform-023.html
+testharness css/css-anchor-position/transform-025.html
 testharness css/css-anchor-position/try-tactic-alignment.html
 testharness css/css-anchor-position/try-tactic-anchor.html
 testharness css/css-anchor-position/try-tactic-back-to-base.html
@@ -38277,6 +38306,7 @@ testharness css/css-animations/parsing/keyframes-allowed-properties.html
 testharness css/css-animations/parsing/keyframes-name-invalid.html
 testharness css/css-animations/parsing/keyframes-name-valid.html
 testharness css/css-animations/pending-style-changes-001.html
+testharness css/css-animations/position-relative-to-static-z-index.html
 testharness css/css-animations/responsive/column-rule-color-001.html
 testharness css/css-animations/responsive/column-width-001.html
 testharness css/css-animations/responsive/fill-forwards-viewport-units.html
@@ -41850,6 +41880,7 @@ testharness css/css-rhythm/parsing/block-step-size-computed.html
 testharness css/css-rhythm/parsing/block-step-size-invalid.html
 testharness css/css-rhythm/parsing/block-step-size-valid.html
 testharness css/css-rhythm/parsing/block-step-valid.html
+testharness css/css-ruby/animated-position-in-ruby.html
 testharness css/css-ruby/br-clear-all-000.html
 testharness css/css-ruby/br-clear-all-001.html
 testharness css/css-ruby/br-clear-all-002.html
@@ -41995,6 +42026,10 @@ testharness css/css-scroll-snap/parsing/scroll-snap-type-invalid.html
 testharness css/css-scroll-snap/parsing/scroll-snap-type-pair.html
 testharness css/css-scroll-snap/parsing/scroll-snap-type-valid.html
 testharness css/css-scroll-snap/resnap-on-layout-is-immediate.html
+testharness css/css-scroll-snap/resnap-on-layout-smooth-is-immediate.html
+testharness css/css-scroll-snap/resnap-on-snap-alignment-change-smooth-advanced.html
+testharness css/css-scroll-snap/resnap-on-snap-alignment-change-smooth-root.html
+testharness css/css-scroll-snap/resnap-on-snap-alignment-change-smooth.html
 testharness css/css-scroll-snap/resnap-on-snap-alignment-change.html
 testharness css/css-scroll-snap/scroll-initial-target/parsing/scroll-initial-target-computed.html
 testharness css/css-scroll-snap/scroll-initial-target/parsing/scroll-initial-target-invalid.html
@@ -42553,6 +42588,7 @@ testharness css/css-sizing/parsing/stretch-function.html
 testharness css/css-sizing/parsing/width-invalid.html
 testharness css/css-sizing/parsing/width-valid.html
 testharness css/css-sizing/percentage-height-in-flexbox.html
+testharness css/css-sizing/percentage-height-inside-grid-item.html
 testharness css/css-sizing/percentage-height-replaced-content-in-auto-cb.html
 testharness css/css-sizing/percentage-min-width.html
 testharness css/css-sizing/replaced-element-max-content-contribution-transferred-size.html
@@ -43216,6 +43252,7 @@ testharness css/css-text/text-transform/math/text-transform-math-auto-003.html
 testharness css/css-text/text-transform/text-transform-capitalize-036.html
 testharness css/css-text/text-transform/text-transform-full-size-kana-009.html
 testharness css/css-text/text-transform/text-transform-georgian.html
+testharness css/css-text/text-transform/text-transform-uppercase-dynamic-001.html
 testharness css/css-text/text-transform/text-transform-upperlower-107.html
 testharness css/css-text/white-space/append-whitespace-only-node-crash-001.html
 testharness css/css-text/white-space/seg-break-transformation-000.tentative.html
@@ -43396,6 +43433,7 @@ testharness css/css-transitions/changing-while-transition-002.html
 testharness css/css-transitions/changing-while-transition-003.html
 testharness css/css-transitions/changing-while-transition-004.html
 testharness css/css-transitions/currentcolor-animation-001.html
+testharness css/css-transitions/currentcolor-interrupted-transition.html
 testharness css/css-transitions/custom-property-and-allow-discrete.html
 testharness css/css-transitions/disconnected-element-001.html
 testharness css/css-transitions/display-none-no-animations.html
@@ -43909,7 +43947,6 @@ testharness css/css-ui/outline-width-rounding.tentative.html
 testharness css/css-ui/parsing/box-sizing-computed.html
 testharness css/css-ui/parsing/box-sizing-invalid.html
 testharness css/css-ui/parsing/box-sizing-valid.html
-testharness css/css-ui/parsing/canonical-order-outline-sub-properties-001.html
 testharness css/css-ui/parsing/caret-color-computed.html
 testharness css/css-ui/parsing/caret-color-invalid.html
 testharness css/css-ui/parsing/caret-color-valid.html
@@ -43924,6 +43961,7 @@ testharness css/css-ui/parsing/interactivity.html
 testharness css/css-ui/parsing/outline-color-computed.html
 testharness css/css-ui/parsing/outline-color-invalid.html
 testharness css/css-ui/parsing/outline-color-valid.html
+testharness css/css-ui/parsing/outline-computed.html
 testharness css/css-ui/parsing/outline-invalid.html
 testharness css/css-ui/parsing/outline-offset-computed.html
 testharness css/css-ui/parsing/outline-offset-invalid.html
@@ -45878,6 +45916,8 @@ testharness custom-elements/perform-microtask-checkpoint-before-construction.htm
 testharness custom-elements/pseudo-class-defined-customized-builtins.html
 testharness custom-elements/pseudo-class-defined.html
 testharness custom-elements/range-and-constructors.html
+testharness custom-elements/reaction-enqueued-after-nested-reactions-customized-builtins.html
+testharness custom-elements/reaction-order-with-nested-reactions.html
 testharness custom-elements/reaction-timing.html
 testharness custom-elements/reactions/Animation.html
 testharness custom-elements/reactions/AriaMixin-element-attributes.html
@@ -46877,6 +46917,7 @@ testharness dom/xpath-evaluation-detached-nodes.html
 testharness dom/xpath-result-single-node-value-nullable.html
 testharness domparsing/Comment-serialization-double-hyphen.html
 testharness domparsing/DOMParser-parseFromString-encoding.html
+testharness domparsing/DOMParser-parseFromString-html-quirks.window.js
 testharness domparsing/DOMParser-parseFromString-html.html
 testharness domparsing/DOMParser-parseFromString-stylesheets.html
 testharness domparsing/DOMParser-parseFromString-url-base-about.window.js
@@ -48613,6 +48654,7 @@ testharness html-aam/heading/invalid-nesting.html
 testharness html-aam/hidden-names.html
 testharness html-aam/img-src-srcset-roles.tentative.html
 testharness html-aam/names.html
+testharness html-aam/optgroup-name.tentative.html
 testharness html-aam/optgroup-role.tentative.html
 testharness html-aam/roles-contextual.html
 testharness html-aam/roles-contextual.tentative.html
@@ -54809,6 +54851,7 @@ testharness html/semantics/embedded-content/the-img-element/invalid-src.html
 testharness html/semantics/embedded-content/the-img-element/invisible-image.html
 testharness html/semantics/embedded-content/the-img-element/list-of-available-images-does-not-coalesce-in-flight-requests.sub.tentative.html
 testharness html/semantics/embedded-content/the-img-element/list-of-available-images-matching.https.html
+testharness html/semantics/embedded-content/the-img-element/many-same-src.html
 testharness html/semantics/embedded-content/the-img-element/move-element-and-scroll.html
 testharness html/semantics/embedded-content/the-img-element/natural-size-orientation.html
 testharness html/semantics/embedded-content/the-img-element/naturalWidth-naturalHeight-width-height.html
@@ -55238,6 +55281,7 @@ testharness html/semantics/forms/the-legend-element/HTMLLegendElement.html
 testharness html/semantics/forms/the-legend-element/legend-form.html
 testharness html/semantics/forms/the-meter-element/meter-leading-plus-sign.html
 testharness html/semantics/forms/the-meter-element/meter.html
+testharness html/semantics/forms/the-optgroup-element/optgroup-label-legend.html
 testharness html/semantics/forms/the-optgroup-element/optgroup-removal.window.js
 testharness html/semantics/forms/the-option-element/option-element-constructor.html
 testharness html/semantics/forms/the-option-element/option-form.html
@@ -55245,6 +55289,7 @@ testharness html/semantics/forms/the-option-element/option-index.html
 testharness html/semantics/forms/the-option-element/option-label.html
 testharness html/semantics/forms/the-option-element/option-selected.html
 testharness html/semantics/forms/the-option-element/option-text-backslash.html
+testharness html/semantics/forms/the-option-element/option-text-image.html
 testharness html/semantics/forms/the-option-element/option-text-label.html
 testharness html/semantics/forms/the-option-element/option-text-recurse.html
 testharness html/semantics/forms/the-option-element/option-text-setter.html
@@ -56876,6 +56921,7 @@ testharness html/webappapis/dynamic-markup-insertion/document-writeln/document.w
 testharness html/webappapis/dynamic-markup-insertion/document-writeln/document.writeln-02.html
 testharness html/webappapis/dynamic-markup-insertion/document-writeln/document.writeln-03.html
 testharness html/webappapis/dynamic-markup-insertion/html-unsafe-methods/Document-parseHTMLUnsafe-encoding.html
+testharness html/webappapis/dynamic-markup-insertion/html-unsafe-methods/Document-parseHTMLUnsafe-quirks.window.js
 testharness html/webappapis/dynamic-markup-insertion/html-unsafe-methods/Document-parseHTMLUnsafe-style-attribute.html
 testharness html/webappapis/dynamic-markup-insertion/html-unsafe-methods/Document-parseHTMLUnsafe-url-base-pushstate.html
 testharness html/webappapis/dynamic-markup-insertion/html-unsafe-methods/Document-parseHTMLUnsafe-url-base.html
@@ -57872,6 +57918,7 @@ testharness long-animation-frame/loaf-script-detached-window.html
 testharness long-animation-frame/loaf-script-nested-callback.html
 testharness long-animation-frame/loaf-script-window-attribution.html
 testharness long-animation-frame/loaf-source-location-redirect.html
+testharness long-animation-frame/loaf-source-location-sourceurl.html
 testharness long-animation-frame/loaf-source-location.html
 testharness long-animation-frame/loaf-stream-source-location.tentative.html
 testharness long-animation-frame/loaf-stream.html
@@ -59654,6 +59701,7 @@ testharness permissions-policy/bluetooth-allowed-by-permissions-policy.https.sub
 testharness permissions-policy/bluetooth-default-permissions-policy.https.sub.html
 testharness permissions-policy/bluetooth-disabled-by-permissions-policy.https.sub.html
 testharness permissions-policy/dedicated-worker-permissions-policy-allow-option.https.tentative.html
+testharness permissions-policy/dedicated-worker-permissions-policy-header.https.tentative.window.js
 testharness permissions-policy/experimental-features/focus-without-user-activation-click-handler.tentative.html
 testharness permissions-policy/experimental-features/focus-without-user-activation-default-permissions-policy.https.sub.html
 testharness permissions-policy/experimental-features/focus-without-user-activation-disabled-by-permissions-policy-cross-origin.https.sub.html
@@ -63545,6 +63593,7 @@ testharness storage/storagemanager-persist-persisted-match.https.window.js
 testharness storage/storagemanager-persist.https.window.js
 testharness storage/storagemanager-persist.https.worker.js
 testharness storage/storagemanager-persisted.https.any.js
+testharness streams/callback-incumbent.html
 testharness streams/idlharness.any.js
 testharness streams/piping/abort.any.js
 testharness streams/piping/close-propagation-backward.any.js
@@ -64318,6 +64367,7 @@ testharness svg/struct/scripted/use-iframe-onload.html
 testharness svg/struct/scripted/use-inline-event-handlers.tentative.html
 testharness svg/struct/scripted/use-load-error-events.tentative.html
 testharness svg/struct/scripted/use-script-not-executed.html
+testharness svg/struct/systemLanguage-dom.html
 testharness svg/struct/systemLanguage-matching.html
 testharness svg/struct/systemLanguage-parsing.html
 testharness svg/struct/use-getComputedStyle.html
@@ -65553,6 +65603,7 @@ testharness wasm/webapi/contenttype.any.js
 testharness wasm/webapi/empty-body.any.js
 testharness wasm/webapi/esm-integration/execute-start.tentative.html
 testharness wasm/webapi/esm-integration/exported-names.tentative.html
+testharness wasm/webapi/esm-integration/importscripts-wasm-mime.tentative.any.js
 testharness wasm/webapi/esm-integration/invalid-bytecode.tentative.html
 testharness wasm/webapi/esm-integration/js-wasm-cycle-errors.tentative.html
 testharness wasm/webapi/esm-integration/js-wasm-cycle.tentative.html
