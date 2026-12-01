@@ -1,4 +1,4 @@
-sha: daab3787537cb75364f9317a8af727eb23bdd53a
+sha: d25f07773f52d5105e3d40893404b788d04b61f0
 crashtest FileAPI/blob/Blob-stream-byob-crash.html
 crashtest FileAPI/blob/Blob-stream-sync-xhr-crash.html
 crashtest accessibility/crashtests/activedescendant-crash.html
@@ -1423,6 +1423,7 @@ crashtest editing/crashtests/execCommand-without-selection-ranges.html
 crashtest editing/crashtests/first-letter-crossing-engine-boundary.html
 crashtest editing/crashtests/format-block-selection-containing-non-editable-list.html
 crashtest editing/crashtests/formatblock-when-root-is-editing-host.html
+crashtest editing/crashtests/formatblock-when-selection-is-collapsed-between-head-and-body.html
 crashtest editing/crashtests/forwarddelete-after-editable-slot-element-outside-body.html
 crashtest editing/crashtests/forwarddelete-at-empty-text-node-in-body.html
 crashtest editing/crashtests/forwarddelete-delete-after-justifyleft-indent.html
@@ -1432,6 +1433,7 @@ crashtest editing/crashtests/indent-in-inline-editing-host-outside-body.html
 crashtest editing/crashtests/indent-in-textarea-in-designMode-during-outdent.html
 crashtest editing/crashtests/insert-image-with-joining-header-element-and-body.html
 crashtest editing/crashtests/insert-nodes-into-meta-element.html
+crashtest editing/crashtests/insert-paragraph-after-lineboundary-with-inline-block-after-pseudo.html
 crashtest editing/crashtests/insert-rich-content-in-comment.html
 crashtest editing/crashtests/insert-rich-content-in-processing-instruction.html
 crashtest editing/crashtests/insertAdjacentElement-beforeBegin-first-br-in-video.html
@@ -20172,9 +20174,11 @@ reftest css/css-highlight-api/painting/custom-highlight-painting-invalidation-00
 reftest css/css-highlight-api/painting/custom-highlight-painting-line-wrap-001.html
 reftest css/css-highlight-api/painting/custom-highlight-painting-overlapping-highlights-001.html
 reftest css/css-highlight-api/painting/custom-highlight-painting-overlapping-highlights-002.html
+reftest css/css-highlight-api/painting/custom-highlight-painting-overlapping-highlights-003.html
 reftest css/css-highlight-api/painting/custom-highlight-painting-prioritization-001.html
 reftest css/css-highlight-api/painting/custom-highlight-painting-prioritization-002.html
 reftest css/css-highlight-api/painting/custom-highlight-painting-prioritization-003.html
+reftest css/css-highlight-api/painting/custom-highlight-painting-prioritization-004.html
 reftest css/css-highlight-api/painting/custom-highlight-painting-priority-text-decoration-001.html
 reftest css/css-highlight-api/painting/custom-highlight-painting-selection-text-decoration-currentcolor.html
 reftest css/css-highlight-api/painting/custom-highlight-painting-staticrange-001.html
@@ -20593,6 +20597,7 @@ reftest css/css-images/object-fit-none-svg-006e.html
 reftest css/css-images/object-fit-none-svg-006i.html
 reftest css/css-images/object-fit-none-svg-006o.html
 reftest css/css-images/object-fit-none-svg-006p.html
+reftest css/css-images/object-fit-none-svg-cross-origin-001o.sub.html
 reftest css/css-images/object-fit-none-svg-width-only.html
 reftest css/css-images/object-fit-scale-down-png-001c.html
 reftest css/css-images/object-fit-scale-down-png-001e.html
@@ -22380,6 +22385,7 @@ reftest css/css-overflow/line-clamp/discard/discard-multicol-001.html
 reftest css/css-overflow/line-clamp/discard/discard-multicol-002.html
 reftest css/css-overflow/line-clamp/discard/discard-multicol-003.html
 reftest css/css-overflow/line-clamp/discard/discard-multicol-004.html
+reftest css/css-overflow/line-clamp/discard/line-clamp-056.html
 reftest css/css-overflow/line-clamp/line-clamp-001.html
 reftest css/css-overflow/line-clamp/line-clamp-002.html
 reftest css/css-overflow/line-clamp/line-clamp-003.html
@@ -22430,6 +22436,9 @@ reftest css/css-overflow/line-clamp/line-clamp-048.html
 reftest css/css-overflow/line-clamp/line-clamp-049.html
 reftest css/css-overflow/line-clamp/line-clamp-050.html
 reftest css/css-overflow/line-clamp/line-clamp-051.html
+reftest css/css-overflow/line-clamp/line-clamp-053.html
+reftest css/css-overflow/line-clamp/line-clamp-054.html
+reftest css/css-overflow/line-clamp/line-clamp-055.html
 reftest css/css-overflow/line-clamp/line-clamp-auto-001.html
 reftest css/css-overflow/line-clamp/line-clamp-auto-002.tentative.html
 reftest css/css-overflow/line-clamp/line-clamp-auto-003.tentative.html
@@ -22532,6 +22541,8 @@ reftest css/css-overflow/line-clamp/line-clamp-form-button-003.tentative.html
 reftest css/css-overflow/line-clamp/line-clamp-form-button-004.tentative.html
 reftest css/css-overflow/line-clamp/line-clamp-form-button-005.html
 reftest css/css-overflow/line-clamp/line-clamp-form-button-006.tentative.html
+reftest css/css-overflow/line-clamp/line-clamp-form-button-007.html
+reftest css/css-overflow/line-clamp/line-clamp-form-button-008.html
 reftest css/css-overflow/line-clamp/line-clamp-form-fieldset-001.tentative.html
 reftest css/css-overflow/line-clamp/line-clamp-form-fieldset-002.tentative.html
 reftest css/css-overflow/line-clamp/line-clamp-form-fieldset-003.tentative.html
@@ -24860,8 +24871,10 @@ reftest css/css-sizing/stretch/positioned-replaced-3.html
 reftest css/css-sizing/stretch/replaced-next-to-float-1.html
 reftest css/css-sizing/stretch/replaced-next-to-float-2.html
 reftest css/css-sizing/stretch/stretch-anonymous-block-001.html
+reftest css/css-sizing/stretch/stretch-float-replaced-next-to-float.html
 reftest css/css-sizing/stretch/stretch-float-with-sibling.html
 reftest css/css-sizing/stretch/stretch-float.html
+reftest css/css-sizing/stretch/stretch-inline-block-next-to-float.html
 reftest css/css-sizing/stretch/stretch-quirk-001.html
 reftest css/css-sizing/stretch/stretch-quirk-002.html
 reftest css/css-sizing/svg-intrinsic-size-005.html
@@ -26618,6 +26631,7 @@ reftest css/css-text/white-space/text-wrap-balance-float-003.html
 reftest css/css-text/white-space/text-wrap-balance-float-004.html
 reftest css/css-text/white-space/text-wrap-balance-float-005.html
 reftest css/css-text/white-space/text-wrap-balance-float-006.html
+reftest css/css-text/white-space/text-wrap-balance-inline-block-001.html
 reftest css/css-text/white-space/text-wrap-balance-line-clamp-001.html
 reftest css/css-text/white-space/text-wrap-balance-line-clamp-002.html
 reftest css/css-text/white-space/text-wrap-balance-line-clamp-003.html
@@ -37333,6 +37347,7 @@ testharness content-security-policy/unsafe-hashes/script_event_handlers_denied_w
 testharness content-security-policy/unsafe-hashes/style_attribute_allowed.html
 testharness content-security-policy/unsafe-hashes/style_attribute_denied_missing_unsafe_hashes.html
 testharness content-security-policy/unsafe-hashes/style_attribute_denied_wrong_hash.html
+testharness content-security-policy/url-hashes/tentative/base.https.window.js
 testharness content-security-policy/url-hashes/tentative/header-and-meta.https.window.js
 testharness content-security-policy/url-hashes/tentative/policy.https.window.js
 testharness content-security-policy/url-hashes/tentative/report.https.window.js
@@ -40784,6 +40799,7 @@ testharness css/css-images/image-orientation/image-orientation-none-computed-sty
 testharness css/css-images/image-set/image-set-computed.sub.html
 testharness css/css-images/image-set/image-set-parsing.html
 testharness css/css-images/inheritance.html
+testharness css/css-images/object-fit-svg-cross-origin-intersection-observer.sub.html
 testharness css/css-images/object-fit-svg-intersection-observer.sub.html
 testharness css/css-images/object-fit-svg-pointer-events.html
 testharness css/css-images/object-fit-svg-scroll-into-view.html
@@ -42129,6 +42145,7 @@ testharness css/css-scroll-snap/snap-after-relayout/two-consecutive-resnaps.html
 testharness css/css-scroll-snap/snap-after-style-change-respects-scroll-behavior.html
 testharness css/css-scroll-snap/snap-area-capturing-add-scroll-container.html
 testharness css/css-scroll-snap/snap-area-capturing-remove-scroll-container.html
+testharness css/css-scroll-snap/snap-area-clipped-by-ancestor.html
 testharness css/css-scroll-snap/snap-at-user-scroll-end.html
 testharness css/css-scroll-snap/snap-events/scrollsnapchange/scrollsnapchange-after-layout-change.tentative.html
 testharness css/css-scroll-snap/snap-events/scrollsnapchange/scrollsnapchange-on-interrupted-scroll.tentative.html
@@ -42236,6 +42253,7 @@ testharness css/css-shadow/keyframes-003.html
 testharness css/css-shadow/keyframes-004.html
 testharness css/css-shadow/keyframes-005.html
 testharness css/css-shadow/keyframes-006.html
+testharness css/css-shadow/nth-child-of-invalidation-across-slots.html
 testharness css/css-shadow/part/all-hosts.html
 testharness css/css-shadow/part/both-part-and-exportparts.html
 testharness css/css-shadow/part/chaining-invalid-selector.html
@@ -45903,6 +45921,7 @@ testharness custom-elements/parser/parser-custom-element-in-foreign-content.html
 testharness custom-elements/parser/parser-fallsback-to-unknown-element.html
 testharness custom-elements/parser/parser-sets-attributes-after-autonomous-constructor.html
 testharness custom-elements/parser/parser-sets-attributes-after-built-in-constructor.html
+testharness custom-elements/parser/parser-sets-attributes-after-built-in-html-script-constructor.html
 testharness custom-elements/parser/parser-sets-attributes-and-children.html
 testharness custom-elements/parser/parser-uses-constructed-element.html
 testharness custom-elements/parser/parser-uses-create-an-element-for-a-token-svg.svg
@@ -46712,6 +46731,7 @@ testharness dom/nodes/insertion-removing-steps/later-script-removed-by-earlier-s
 testharness dom/nodes/insertion-removing-steps/script-does-not-run-on-child-removal.window.js
 testharness dom/nodes/live-collections-batched-mutations.window.js
 testharness dom/nodes/moveBefore/Node-moveBefore.html
+testharness dom/nodes/moveBefore/active-style-update.html
 testharness dom/nodes/moveBefore/child-style-preserve.html
 testharness dom/nodes/moveBefore/continue-css-animation-left.html
 testharness dom/nodes/moveBefore/continue-css-animation-transform.html
@@ -49487,6 +49507,7 @@ testharness html/canvas/element/canvas-context/2d.canvas.context.type.extend.htm
 testharness html/canvas/element/canvas-context/2d.canvas.context.type.prototype.html
 testharness html/canvas/element/canvas-context/2d.canvas.context.type.replace.html
 testharness html/canvas/element/canvas-context/2d.canvas.context.unique.html
+testharness html/canvas/element/canvas-context/getContext-options-reentrancy.window.js
 testharness html/canvas/element/canvas-host/2d.canvas.host.initial.color.html
 testharness html/canvas/element/canvas-host/2d.canvas.host.initial.reset.2dstate.html
 testharness html/canvas/element/canvas-host/2d.canvas.host.initial.reset.clip.html
@@ -50870,6 +50891,7 @@ testharness html/canvas/offscreen/canvas-context/2d.canvas.context.type.replace.
 testharness html/canvas/offscreen/canvas-context/2d.canvas.context.unique.html
 testharness html/canvas/offscreen/canvas-context/2d.canvas.context.unique.worker.js
 testharness html/canvas/offscreen/canvas-context/2d.getContext.options.any.js
+testharness html/canvas/offscreen/canvas-context/getContext-options-reentrancy.any.js
 testharness html/canvas/offscreen/canvas-host/2d.canvas.host.initial.color.html
 testharness html/canvas/offscreen/canvas-host/2d.canvas.host.initial.color.worker.js
 testharness html/canvas/offscreen/canvas-host/2d.canvas.host.initial.reset.2dstate.html
@@ -52989,6 +53011,7 @@ testharness html/cross-origin-embedder-policy/credentialless/reporting-subresour
 testharness html/cross-origin-embedder-policy/credentialless/script.https.window.js
 testharness html/cross-origin-embedder-policy/credentialless/service-worker-coep-credentialless-proxy.https.window.js
 testharness html/cross-origin-embedder-policy/credentialless/service-worker-coep-none-proxy.https.window.js
+testharness html/cross-origin-embedder-policy/credentialless/service-worker-race-network-and-fetch-handler.https.window.js
 testharness html/cross-origin-embedder-policy/credentialless/service-worker.https.window.js
 testharness html/cross-origin-embedder-policy/credentialless/shared-worker.https.window.js
 testharness html/cross-origin-embedder-policy/credentialless/video.https.window.js
@@ -54045,7 +54068,6 @@ testharness html/rendering/widgets/textarea-scrollbar-sizing-001.html
 testharness html/rendering/widgets/textarea-scrollbar-sizing-002.html
 testharness html/rendering/widgets/the-select-element/select-as-listbox-default-styles.tentative.html
 testharness html/semantics/disabled-elements/disabled-checkbox-click.html
-testharness html/semantics/disabled-elements/disabled-event-dispatch-additional.tentative.html
 testharness html/semantics/disabled-elements/disabled-event-dispatch.tentative.html
 testharness html/semantics/disabled-elements/disabledElement.html
 testharness html/semantics/disabled-elements/event-propagate-disabled-keyboard.tentative.html
@@ -55759,6 +55781,7 @@ testharness html/semantics/permission-element/usermedia/usermedia-cancel-prompt.
 testharness html/semantics/permission-element/usermedia/usermedia-iframe.https.html
 testharness html/semantics/permission-element/usermedia/usermedia-set-constraints-sanitization.https.html
 testharness html/semantics/permission-element/usermedia/usermedia-untrusted-click.https.html
+testharness html/semantics/permission-element/view-transition-pseudo-element.tentative.html
 testharness html/semantics/popovers/button-type-popovertarget.html
 testharness html/semantics/popovers/hide-other-popover-side-effects.html
 testharness html/semantics/popovers/imperative-invokers.html
@@ -58436,6 +58459,7 @@ testharness mediacapture-streams/MediaStreamTrack-MediaElement-disabled-audio-is
 testharness mediacapture-streams/MediaStreamTrack-MediaElement-disabled-video-is-black.https.html
 testharness mediacapture-streams/MediaStreamTrack-applyConstraints.https.html
 testharness mediacapture-streams/MediaStreamTrack-getCapabilities.https.html
+testharness mediacapture-streams/MediaStreamTrack-getSettings-ended.https.html
 testharness mediacapture-streams/MediaStreamTrack-getSettings.https.html
 testharness mediacapture-streams/MediaStreamTrack-id.https.html
 testharness mediacapture-streams/MediaStreamTrack-iframe-audio-transfer.https.html
