@@ -1543,6 +1543,7 @@
     "AcquireReadableStreamDefaultReader",
     "AcquireWritableStreamDefaultWriter",
     "Action",
+    "Action recognition",
     "Actions",
     "Activate",
     "Activate a sensor object",
@@ -3621,6 +3622,7 @@
     "EnterCriticalSection(waiterList)",
     "Entities",
     "Entity",
+    "Entity recognition",
     "EntityReference",
     "Entries",
     "Entry",
@@ -9613,6 +9615,9 @@
     "XREquirectLayer",
     "XREquirectLayerInit",
     "XREye",
+    "XRFisheyeLayer",
+    "XRFisheyeLens",
+    "XRFisheyeModel",
     "XRFrame",
     "XRFrameRequestCallback",
     "XRGPUBinding",
@@ -9654,6 +9659,7 @@
     "XRMediaBinding",
     "XRMediaCylinderLayerInit",
     "XRMediaEquirectLayerInit",
+    "XRMediaFisheyeLayerInit",
     "XRMediaLayerInit",
     "XRMediaQuadLayerInit",
     "XRMesh",
@@ -12558,6 +12564,7 @@
     "convert header names to a sorted-lowercase set",
     "convert line endings to native",
     "convert nodes into a node",
+    "convert rendering context options",
     "convert request protocol",
     "convert the temporary buffer to a comment",
     "convert to a list of name-value pairs",
@@ -14822,6 +14829,7 @@
     "first-party-site context",
     "first-person observer view",
     "first-valid()",
+    "fisheye projection",
     "fit-content block size",
     "fit-content inline size",
     "fit-content size",
@@ -17607,6 +17615,7 @@
     "maximum cross-site lookups",
     "maximum epsilon",
     "maximum far clip plane",
+    "maximum field of view",
     "maximum height",
     "maximum histogram size",
     "maximum inline field of view",
@@ -20632,6 +20641,7 @@
     "rendered text collection steps",
     "rendered text fragment",
     "rendered with base appearance",
+    "rendering context",
     "rendering opportunity",
     "rendering task source",
     "rendering thread",
@@ -21509,6 +21519,7 @@
     "select",
     "select a CSS style sheet set",
     "select a mapping",
+    "select a model source",
     "select a presentation display",
     "select an account",
     "select an alternate resource",
@@ -23066,7 +23077,6 @@
     "tel",
     "telephone type strings",
     "template",
-    "template code",
     "template contents",
     "template list",
     "template parameters",
@@ -23746,6 +23756,7 @@
     "update the interaction context for a node and its descendants",
     "update the interaction contexts for an event",
     "update the model entity transform",
+    "update the model source",
     "update the navigation API entries for a same-document navigation",
     "update the navigation API entries for reactivation",
     "update the negotiation-needed flag",
@@ -24022,6 +24033,7 @@
     "validate a CSSNumberish time",
     "validate a URL-based payment method identifier",
     "validate a bucket name",
+    "validate a fisheye lens",
     "validate a partial response",
     "validate a payment method identifier",
     "validate a standardized payment method identifier",
@@ -51762,13 +51774,11 @@
   ],
   "SVGAElement": [
     "download",
-    "hreflang",
     "ping",
     "referrerPolicy",
     "rel",
     "relList",
-    "target",
-    "type"
+    "target"
   ],
   "SVGAngle": [
     "SVG_ANGLETYPE_DEG",
@@ -59241,6 +59251,7 @@
     "destroy()",
     "destroyed",
     "forceMonoPresentation",
+    "invertStereo",
     "isStatic",
     "layout",
     "list of texture sets",
@@ -59346,6 +59357,37 @@
     "\"left\"",
     "\"none\"",
     "\"right\""
+  ],
+  "XRFisheyeLayer": [
+    "lens",
+    "onredraw",
+    "right lens",
+    "space",
+    "transform",
+    "visibleFieldOfView"
+  ],
+  "XRFisheyeLens": [
+    "centerX",
+    "centerY",
+    "coefficients",
+    "fieldOfView",
+    "focalX",
+    "focalY",
+    "model",
+    "radialDistortion",
+    "skew",
+    "tangentialDistortion",
+    "xi"
+  ],
+  "XRFisheyeModel": [
+    "\"equidistant\"",
+    "\"equisolid\"",
+    "\"omnidirectional\"",
+    "\"polynomial\"",
+    "equidistant",
+    "equisolid",
+    "omnidirectional",
+    "polynomial"
   ],
   "XRFrame": [
     "active",
@@ -59758,6 +59800,7 @@
     "createCylinderLayer(video, init)",
     "createEquirectLayer(video)",
     "createEquirectLayer(video, init)",
+    "createFisheyeLayer(video, init)",
     "createQuadLayer(video)",
     "createQuadLayer(video, init)",
     "session"
@@ -59784,6 +59827,10 @@
     "init",
     "video"
   ],
+  "XRMediaBinding/createFisheyeLayer(video, init)": [
+    "init",
+    "video"
+  ],
   "XRMediaBinding/createQuadLayer(video)": [
     "init",
     "video"
@@ -59804,6 +59851,12 @@
     "radius",
     "transform",
     "upperVerticalAngle"
+  ],
+  "XRMediaFisheyeLayerInit": [
+    "lens",
+    "rightLens",
+    "transform",
+    "visibleFieldOfView"
   ],
   "XRMediaLayerInit": [
     "invertStereo",
@@ -64204,6 +64257,10 @@
     "upgrade transaction",
     "version"
   ],
+  "datagram": [
+    "receive",
+    "send"
+  ],
   "declarative push message parser result": [
     "mutable",
     "notification"
@@ -68528,6 +68585,7 @@
     "loop",
     "poster",
     "poster frame",
+    "selected source URL",
     "src",
     "stagemode",
     "width"
@@ -68540,7 +68598,7 @@
   ],
   "model context": [
     "local pending tool executions map",
-    "pending tool readiness promises",
+    "pending tool readiness count",
     "tool map",
     "unregister a tool"
   ],
@@ -70376,6 +70434,7 @@
     "scoped to the sub-tree"
   ],
   "protocol": [
+    "WebTransport datagram",
     "WebTransport session",
     "WebTransport stream"
   ],
