@@ -1,4 +1,4 @@
-sha: 6378c76acce18661a1d0c5412952cb4c40787979
+sha: e89c6eba56c9e2032ef643b0f89f326a33dfa02d
 crashtest FileAPI/blob/Blob-stream-byob-crash.html
 crashtest FileAPI/blob/Blob-stream-sync-xhr-crash.html
 crashtest accessibility/crashtests/activedescendant-crash.html
@@ -349,6 +349,7 @@ crashtest css/css-conditional/container-queries/crashtests/chrome-bug-372358471-
 crashtest css/css-conditional/container-queries/crashtests/chrome-bug-385317081-crash.html
 crashtest css/css-conditional/container-queries/crashtests/chrome-bug-439886903-crash.html
 crashtest css/css-conditional/container-queries/crashtests/chrome-bug-491994185-crash.html
+crashtest css/css-conditional/container-queries/crashtests/chrome-bug-589815788-crash.html
 crashtest css/css-conditional/container-queries/crashtests/chrome-custom-highlight-crash.html
 crashtest css/css-conditional/container-queries/crashtests/chrome-layout-root-crash.html
 crashtest css/css-conditional/container-queries/crashtests/chrome-quotes-crash.html
@@ -968,6 +969,7 @@ crashtest css/css-ruby/crashtests/oof-display-contents.html
 crashtest css/css-ruby/crashtests/oof-in-nested-ruby.html
 crashtest css/css-ruby/crashtests/overhang.html
 crashtest css/css-ruby/crashtests/rt-margin.html
+crashtest css/css-ruby/crashtests/ruby-overflow-rewind-duplicate-annotation.html
 crashtest css/css-ruby/crashtests/unpositioned-float-in-ruby-text.html
 crashtest css/css-ruby/crashtests/whitespace-reframe.html
 crashtest css/css-ruby/crashtests/zero-width-base.html
@@ -1653,6 +1655,7 @@ crashtest html/semantics/forms/textfieldselection/textarea-setRangeText-utf16-co
 crashtest html/semantics/forms/the-button-element/button-form-refers-to-elements-with-duplicate-ids-crash.html
 crashtest html/semantics/forms/the-datalist-element/list-id-insertion-crash.html
 crashtest html/semantics/forms/the-datalist-element/remove-datalist-crash.html
+crashtest html/semantics/forms/the-fieldset-element/remove-child-with-focused-disabled-legend-control-crash.html
 crashtest html/semantics/forms/the-form-element/form-action-in-inactive-document-crash.html
 crashtest html/semantics/forms/the-form-element/form-check-validity-crash.html
 crashtest html/semantics/forms/the-form-element/form-controls-id-removal-crash.html
@@ -1948,6 +1951,7 @@ crashtest selection/crashtests/find-soft-hyphen-crash.html
 crashtest selection/crashtests/find-whole-word-crash.html
 crashtest selection/crashtests/find-with-moving-iframe.html
 crashtest selection/crashtests/focus-change-with-dirty-slot-assignment-crash.html
+crashtest selection/crashtests/marquee-ua-shadow-slot-range-crash.html
 crashtest selection/crashtests/move-track-from-video-after-selection-setBaseAndExtent-from-outside-video-to-before-track.html
 crashtest selection/crashtests/selectall-and-find-svg-text-on-selectstart.html
 crashtest selection/crashtests/selection-add-range-collapsed-in-unassigned-node-and-shadow-has-no-content.html
@@ -5741,6 +5745,13 @@ reftest compat/webkit-text-fill-color-property-003.html
 reftest compat/webkit-text-fill-color-property-004.html
 reftest compat/webkit-text-fill-color-property-005.html
 reftest compat/webkit-text-fill-color-property-006.html
+reftest compat/webkit-text-stroke-colr-foreground-color-001.html
+reftest compat/webkit-text-stroke-colr-foreground-color-002.html
+reftest compat/webkit-text-stroke-colr-foreground-color-003.html
+reftest compat/webkit-text-stroke-colr-foreground-color-004.html
+reftest compat/webkit-text-stroke-colr-foreground-color-005.html
+reftest compat/webkit-text-stroke-colr-foreground-color-006.html
+reftest compat/webkit-text-stroke-colr-foreground-color-007.html
 reftest content-dpr/content-dpr-various-elements.html
 reftest content-dpr/image-pseudo-element-content-dpr.html
 reftest content-dpr/image-with-content-dpr-and-explicit-dimensions.html
@@ -12409,6 +12420,7 @@ reftest css/css-align/baseline-rules/overflow-hidden-block-in-inline-baseline.ht
 reftest css/css-align/baseline-rules/synthesized-baseline-table-cell-001.html
 reftest css/css-align/blocks/align-content-block-001.html
 reftest css/css-align/blocks/align-content-block-012.html
+reftest css/css-align/blocks/align-content-block-and-update-baselines.html
 reftest css/css-align/blocks/align-content-block-break-content-010.html
 reftest css/css-align/blocks/align-content-block-break-content-020.html
 reftest css/css-align/blocks/align-content-block-break-overflow-010.html
@@ -12642,6 +12654,7 @@ reftest css/css-anchor-position/position-visibility-anchor-visible-dynamic-ancho
 reftest css/css-anchor-position/position-visibility-anchor-visible-in-overflow.html
 reftest css/css-anchor-position/position-visibility-anchor-visible-inline-cb.html
 reftest css/css-anchor-position/position-visibility-anchor-visible-non-intervening-container.html
+reftest css/css-anchor-position/position-visibility-anchor-visible-popover.html
 reftest css/css-anchor-position/position-visibility-anchor-visible-position-fixed.html
 reftest css/css-anchor-position/position-visibility-anchor-visible-stacked-child.html
 reftest css/css-anchor-position/position-visibility-anchor-visible-stacked-child.tentative.html
@@ -17357,6 +17370,8 @@ reftest css/css-fonts/ascent-descent-override.html
 reftest css/css-fonts/cluster-matching-canonical-equivalence-001.html
 reftest css/css-fonts/cluster-matching-canonical-equivalence-002.html
 reftest css/css-fonts/cluster-matching-canonical-equivalence-003.html
+reftest css/css-fonts/colr-foreground-color-alpha-001.html
+reftest css/css-fonts/colr-foreground-color-alpha-002.html
 reftest css/css-fonts/downloadable-font-scoped-to-document.html
 reftest css/css-fonts/first-available-font-001.html
 reftest css/css-fonts/first-available-font-002.html
@@ -17836,6 +17851,7 @@ reftest css/css-gaps/flex/flex-gap-decorations-multi-value-width-flex-direction-
 reftest css/css-gaps/flex/flex-gap-decorations-multi-value-wrap-reverse-uneven-lines.html
 reftest css/css-gaps/flex/flex-gap-decorations-multi-value-wrap-reverse.html
 reftest css/css-gaps/flex/flex-gap-decorations-multi-value-writing-mode.html
+reftest css/css-gaps/flex/flex-gap-decorations-overlap-join-wrap-reverse.html
 reftest css/css-gaps/flex/flex-gap-decorations-repaint-on-child-resize.html
 reftest css/css-gaps/flex/flex-gap-decorations-repaint-on-container-shift.html
 reftest css/css-gaps/flex/flex-gap-decorations-writing-mode.html
@@ -17873,6 +17889,7 @@ reftest css/css-gaps/flex/fragmentation/flex-gap-decorations-fragmentation-032.h
 reftest css/css-gaps/flex/fragmentation/flex-gap-decorations-fragmentation-033.html
 reftest css/css-gaps/flex/fragmentation/flex-gap-decorations-fragmentation-034.html
 reftest css/css-gaps/flex/fragmentation/flex-gap-decorations-fragmentation-035.html
+reftest css/css-gaps/flex/fragmentation/flex-gap-decorations-fragmentation-overlap-join.html
 reftest css/css-gaps/flex/webkit-box.tentative.html
 reftest css/css-gaps/grid-lanes/column-gap-decorations-001.html
 reftest css/css-gaps/grid-lanes/column-gap-decorations-002.html
@@ -17926,6 +17943,7 @@ reftest css/css-gaps/grid-lanes/column-gap-decorations-inset-cap-vs-junction.htm
 reftest css/css-gaps/grid-lanes/column-gap-decorations-inset-negative-cap.html
 reftest css/css-gaps/grid-lanes/column-gap-decorations-inset-negative-junction.html
 reftest css/css-gaps/grid-lanes/column-gap-decorations-inset-non-overlapping-gutter-percentage.html
+reftest css/css-gaps/grid-lanes/column-gap-decorations-inset-overlap-join-fill-reverse.tentative.html
 reftest css/css-gaps/grid-lanes/column-gap-decorations-inset-overlap-join-multi-width.html
 reftest css/css-gaps/grid-lanes/column-gap-decorations-inset-overlap-join.html
 reftest css/css-gaps/grid-lanes/column-gap-decorations-inset-overlap-negative.html
@@ -18045,6 +18063,7 @@ reftest css/css-gaps/grid-lanes/row-gap-decorations-auto-fit-collapsed-middle.ht
 reftest css/css-gaps/grid-lanes/row-gap-decorations-auto-fit-visibility-items.html
 reftest css/css-gaps/grid-lanes/row-gap-decorations-break-normal.html
 reftest css/css-gaps/grid-lanes/row-gap-decorations-inset-cap-vs-junction.html
+reftest css/css-gaps/grid-lanes/row-gap-decorations-inset-overlap-join-track-reverse.tentative.html
 reftest css/css-gaps/grid-lanes/row-gap-decorations-inset-overlap-join.html
 reftest css/css-gaps/grid-lanes/row-gap-decorations-inset-overlap-negative.html
 reftest css/css-gaps/grid-lanes/row-gap-decorations-inset-overlapping-gutters-percentage.html
@@ -18130,6 +18149,7 @@ reftest css/css-gaps/grid/fragmentation/grid-gap-decorations-fragmentation-038.h
 reftest css/css-gaps/grid/fragmentation/grid-gap-decorations-fragmentation-039.html
 reftest css/css-gaps/grid/fragmentation/grid-gap-decorations-fragmentation-040.html
 reftest css/css-gaps/grid/fragmentation/grid-gap-decorations-fragmentation-041.html
+reftest css/css-gaps/grid/fragmentation/grid-gap-decorations-fragmentation-overlap-join.html
 reftest css/css-gaps/grid/grid-gap-decorations-001.html
 reftest css/css-gaps/grid/grid-gap-decorations-002.html
 reftest css/css-gaps/grid/grid-gap-decorations-003.html
@@ -18277,6 +18297,7 @@ reftest css/css-gaps/multicol/fragmentation/multicol-gap-decorations-fragmentati
 reftest css/css-gaps/multicol/fragmentation/multicol-gap-decorations-fragmentation-002.html
 reftest css/css-gaps/multicol/fragmentation/multicol-gap-decorations-fragmentation-003.html
 reftest css/css-gaps/multicol/fragmentation/multicol-gap-decorations-fragmentation-004.html
+reftest css/css-gaps/multicol/fragmentation/multicol-gap-decorations-fragmentation-overlap-join.html
 reftest css/css-gaps/multicol/multicol-column-rule-final-row-overflow.html
 reftest css/css-gaps/multicol/multicol-column-rule-fixed-row-shorter-than-container.html
 reftest css/css-gaps/multicol/multicol-gap-decorations-001.html
@@ -18322,6 +18343,7 @@ reftest css/css-gaps/multicol/multicol-gap-decorations-040.html
 reftest css/css-gaps/multicol/multicol-gap-decorations-direction-inset.html
 reftest css/css-gaps/multicol/multicol-gap-decorations-multi-value-direction.html
 reftest css/css-gaps/multicol/multicol-gap-decorations-multi-value-writing-mode.html
+reftest css/css-gaps/multicol/multicol-gap-decorations-overlap-join-spanner.html
 reftest css/css-gaps/multicol/multicol-gap-decorations-repaint-on-content-resize.html
 reftest css/css-gaps/multicol/multicol-gap-decorations-visibility-all-empty-columns.html
 reftest css/css-gaps/multicol/multicol-gap-decorations-writing-mode.html
@@ -18793,6 +18815,8 @@ reftest css/css-grid/grid-items/grid-item-overflow-auto-max-height-percentage.ht
 reftest css/css-grid/grid-items/grid-item-overflow-offscreen-painting-001.html
 reftest css/css-grid/grid-items/grid-item-overflow-paint-001.html
 reftest css/css-grid/grid-items/grid-item-paddings-and-writing-modes-001.html
+reftest css/css-grid/grid-items/grid-item-percentage-margins-intrinsic-tracks-001.html
+reftest css/css-grid/grid-items/grid-item-percentage-margins-intrinsic-tracks-002.html
 reftest css/css-grid/grid-items/grid-item-percentage-padding-auto-row-001.html
 reftest css/css-grid/grid-items/grid-item-percentage-size-in-positioned-grid-001.html
 reftest css/css-grid/grid-items/grid-item-percentage-sizes-001.html
@@ -18936,6 +18960,8 @@ reftest css/css-grid/grid-lanes/abspos/column-grid-lanes-out-of-flow-002.html
 reftest css/css-grid/grid-lanes/abspos/column-grid-lanes-out-of-flow-003.html
 reftest css/css-grid/grid-lanes/abspos/column-grid-lanes-out-of-flow-004.html
 reftest css/css-grid/grid-lanes/abspos/column-grid-lanes-positioned-item-dynamic-change.html
+reftest css/css-grid/grid-lanes/abspos/grid-lanes-stretch-oof-container-query-dynamic.html
+reftest css/css-grid/grid-lanes/abspos/grid-lanes-stretch-oof-container-query.html
 reftest css/css-grid/grid-lanes/abspos/row-grid-lanes-alignment.html
 reftest css/css-grid/grid-lanes/abspos/row-grid-lanes-intrinsic-sizing-oof.html
 reftest css/css-grid/grid-lanes/abspos/row-grid-lanes-oof-align-content-001.html
@@ -19123,6 +19149,7 @@ reftest css/css-grid/grid-lanes/baseline/column-grid-lanes-item-baseline-cyclic-
 reftest css/css-grid/grid-lanes/baseline/column-grid-lanes-item-baseline-cyclic-dependency-003.html
 reftest css/css-grid/grid-lanes/baseline/column-grid-lanes-item-baseline-synthesized-001.html
 reftest css/css-grid/grid-lanes/baseline/column-grid-lanes-item-baseline-synthesized-002.html
+reftest css/css-grid/grid-lanes/baseline/grid-lanes-baseline-min-max-container-query.html
 reftest css/css-grid/grid-lanes/baseline/grid-lanes-grid-item-content-baseline-001.html
 reftest css/css-grid/grid-lanes/baseline/grid-lanes-grid-item-self-baseline-001.html
 reftest css/css-grid/grid-lanes/baseline/grid-lanes-grid-item-self-baseline-002a.html
@@ -19387,12 +19414,20 @@ reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid-lanes/line
 reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid-lanes/line-names/column-line-names-004.html
 reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid-lanes/line-names/column-line-names-005.html
 reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid-lanes/line-names/column-line-names-006.html
+reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid-lanes/line-names/column-line-names-010.html
+reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid-lanes/line-names/column-line-names-013.html
+reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid-lanes/line-names/column-line-names-014.html
+reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid-lanes/line-names/column-line-names-015.html
 reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid-lanes/line-names/row-line-names-001.html
 reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid-lanes/line-names/row-line-names-002.html
 reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid-lanes/line-names/row-line-names-003.html
 reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid-lanes/line-names/row-line-names-004.html
 reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid-lanes/line-names/row-line-names-005.html
 reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid-lanes/line-names/row-line-names-006.html
+reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid-lanes/line-names/row-line-names-010.html
+reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid-lanes/line-names/row-line-names-013.html
+reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid-lanes/line-names/row-line-names-014.html
+reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid-lanes/line-names/row-line-names-015.html
 reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid-lanes/row/grid-lanes-subgrid-001a.html
 reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid-lanes/row/grid-lanes-subgrid-002a.html
 reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid-lanes/row/grid-lanes-subgrid-002c.html
@@ -19430,12 +19465,18 @@ reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid-lanes/trac
 reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid-lanes/track-sizing/row-subgrid-with-different-borders-padding-and-gaps-001.html
 reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid-lanes/track-sizing/row-subgrid-with-margin-001.html
 reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid-lanes/track-sizing/row-subgrid-with-scrollbar-001.html
+reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid/alignment/alignment-left-right-writing-modes.html
 reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid/column/grid-lanes-subgrid-001a.html
 reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid/column/grid-lanes-subgrid-002a.html
+reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid/column/grid-lanes-subgrid-003.html
+reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid/column/grid-lanes-subgrid-004.html
+reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid/column/grid-lanes-subgrid-005.html
 reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid/column/independent-formatting-context.html
 reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid/row/grid-lanes-subgrid-001a.html
 reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid/row/grid-lanes-subgrid-002a.html
+reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid/row/grid-lanes-subgrid-003.html
 reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid/row/independent-formatting-context.html
+reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid/track-sizing/grid-lanes-subgrid-001.html
 reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid/track-sizing/grid-lanes-subgrid-flex.html
 reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid/track-sizing/grid-lanes-subgrid-intrinsic-sizing.html
 reftest css/css-grid/grid-lanes/subgrid/grid-lanes-subgridded-to-grid/track-sizing/grid-lanes-subgrid.html
@@ -20227,6 +20268,7 @@ reftest css/css-highlight-api/painting/custom-highlight-painting-staticrange-002
 reftest css/css-highlight-api/painting/custom-highlight-painting-staticrange-003.html
 reftest css/css-highlight-api/painting/custom-highlight-painting-staticrange-004.html
 reftest css/css-highlight-api/painting/custom-highlight-painting-staticrange-005.html
+reftest css/css-highlight-api/painting/custom-highlight-painting-staticrange-006.html
 reftest css/css-highlight-api/painting/custom-highlight-painting-text-decoration-001.html
 reftest css/css-highlight-api/painting/custom-highlight-painting-text-decoration-dynamic-001.html
 reftest css/css-highlight-api/painting/custom-highlight-painting-text-shadow-invalidation.html
@@ -20385,6 +20427,7 @@ reftest css/css-images/image-color-background-repeat.html
 reftest css/css-images/image-color-background-size.html
 reftest css/css-images/image-color-basic.html
 reftest css/css-images/image-color-cross-fade.html
+reftest css/css-images/image-color-currentcolor.html
 reftest css/css-images/image-color-layered.html
 reftest css/css-images/image-light-dark.html
 reftest css/css-images/image-orientation/image-orientation-background-image.html
@@ -25768,6 +25811,8 @@ reftest css/css-text/letter-spacing/letter-spacing-trim-end-008.html
 reftest css/css-text/letter-spacing/letter-spacing-trim-end-009.html
 reftest css/css-text/letter-spacing/letter-spacing-trim-end-010.html
 reftest css/css-text/letter-spacing/letter-spacing-trim-start-001.html
+reftest css/css-text/letter-spacing/letter-spacing-trim-start-003.html
+reftest css/css-text/letter-spacing/letter-spacing-trim-start-004.html
 reftest css/css-text/line-break/line-break-anywhere-001.html
 reftest css/css-text/line-break/line-break-anywhere-002.html
 reftest css/css-text/line-break/line-break-anywhere-003.html
@@ -36393,6 +36438,7 @@ testharness connection-allowlist/tentative/early_hints_preconnect_allow.sub.wind
 testharness connection-allowlist/tentative/early_hints_preconnect_deny.sub.window.js
 testharness connection-allowlist/tentative/early_hints_preload_allow.sub.window.js
 testharness connection-allowlist/tentative/early_hints_preload_deny.sub.window.js
+testharness connection-allowlist/tentative/fedcm-reporting.https.sub.html
 testharness connection-allowlist/tentative/fetch-keepalive-redirect.sub.window.js
 testharness connection-allowlist/tentative/fetch-keepalive.sub.window.js
 testharness connection-allowlist/tentative/fetch-redirect-allow.sub.window.js
@@ -37412,6 +37458,8 @@ testharness content-security-policy/unsafe-hashes/style_attribute_denied_missing
 testharness content-security-policy/unsafe-hashes/style_attribute_denied_wrong_hash.html
 testharness content-security-policy/url-hashes/tentative/base.https.window.js
 testharness content-security-policy/url-hashes/tentative/header-and-meta.https.window.js
+testharness content-security-policy/url-hashes/tentative/import-maps.https.window.js
+testharness content-security-policy/url-hashes/tentative/modules.https.window.js
 testharness content-security-policy/url-hashes/tentative/policy.https.window.js
 testharness content-security-policy/url-hashes/tentative/report.https.window.js
 testharness content-security-policy/url-hashes/tentative/strict-dynamic-url.https.window.js
@@ -39013,6 +39061,7 @@ testharness css/css-conditional/container-queries/multicol-container-001.html
 testharness css/css-conditional/container-queries/multiple-size-containers-comma-separated-queries.html
 testharness css/css-conditional/container-queries/multiple-style-containers-comma-separated-queries.html
 testharness css/css-conditional/container-queries/nested-query-containers.html
+testharness css/css-conditional/container-queries/nested-size-container-box-tree-changes.html
 testharness css/css-conditional/container-queries/nested-size-style-container-invalidation.html
 testharness css/css-conditional/container-queries/nested-style-size-container.html
 testharness css/css-conditional/container-queries/never-match-container.html
@@ -39621,6 +39670,7 @@ testharness css/css-flexbox/getcomputedstyle/flexbox_computedstyle_justify-conte
 testharness css/css-flexbox/getcomputedstyle/flexbox_computedstyle_justify-content-flex-start.html
 testharness css/css-flexbox/getcomputedstyle/flexbox_computedstyle_justify-content-space-around.html
 testharness css/css-flexbox/getcomputedstyle/flexbox_computedstyle_justify-content-space-between.html
+testharness css/css-flexbox/getcomputedstyle/flexbox_computedstyle_min-auto-size-animated.html
 testharness css/css-flexbox/getcomputedstyle/flexbox_computedstyle_min-auto-size.html
 testharness css/css-flexbox/getcomputedstyle/flexbox_computedstyle_min-height-auto.html
 testharness css/css-flexbox/getcomputedstyle/flexbox_computedstyle_min-width-auto.html
@@ -40487,6 +40537,7 @@ testharness css/css-grid/grid-items/grid-item-min-width-height-auto-001.html
 testharness css/css-grid/grid-items/grid-item-min-width-margin-box-001.html
 testharness css/css-grid/grid-items/grid-item-minimum-size-single-axis-scroll-container.html
 testharness css/css-grid/grid-items/grid-item-percentage-height-auto-height-grid-001.html
+testharness css/css-grid/grid-items/grid-item-percentage-margins-computed-style-001.html
 testharness css/css-grid/grid-items/grid-item-percentage-resolution-writing-modes-001.html
 testharness css/css-grid/grid-items/grid-item-percentage-resolution-writing-modes-quirks-001.html
 testharness css/css-grid/grid-items/grid-items-minimum-height-orthogonal-001.html
@@ -44464,6 +44515,7 @@ testharness css/css-variables/variables-animation-math-functions.html
 testharness css/css-variables/variables-substitute-guaranteed-invalid.html
 testharness css/css-variables/vars-border-shorthand-serialize.html
 testharness css/css-view-transitions/auto-name-get-animations.html
+testharness css/css-view-transitions/caret-position-from-point-pseudo-element.html
 testharness css/css-view-transitions/clear-pseudo-elements-nested-style-update.html
 testharness css/css-view-transitions/composite-accumulate.html
 testharness css/css-view-transitions/computed-style-no-active-transition.html
@@ -44675,6 +44727,7 @@ testharness css/css-viewport/zoom/translate-matrix-zoom-anim-accumulated-compute
 testharness css/css-viewport/zoom/translate-zoom-anim-computed.html
 testharness css/css-viewport/zoom/widget.html
 testharness css/css-viewport/zoom/word-spacing-inherited-computed.html
+testharness css/css-viewport/zoom/zoom-computed-with-same-effective-zoom.html
 testharness css/css-viewport/zoom/zoom-iframe-dynamic.html
 testharness css/css-viewport/zoom/zoom-with-sign-function.html
 testharness css/css-will-change/inheritance.html
@@ -45186,6 +45239,7 @@ testharness css/cssom/getComputedStyle-pseudo-picker.html
 testharness css/cssom/getComputedStyle-pseudo-shadow.html
 testharness css/cssom/getComputedStyle-pseudo-with-argument.html
 testharness css/cssom/getComputedStyle-pseudo.html
+testharness css/cssom/getComputedStyle-realm.html
 testharness css/cssom/getComputedStyle-resolved-colors.html
 testharness css/cssom/getComputedStyle-resolved-min-max-clamping.html
 testharness css/cssom/getComputedStyle-resolved-min-size-auto.html
@@ -46904,6 +46958,7 @@ testharness dom/observable/tentative/observable-constructor.any.js
 testharness dom/observable/tentative/observable-constructor.window.js
 testharness dom/observable/tentative/observable-drop.any.js
 testharness dom/observable/tentative/observable-event-target-incumbent.html
+testharness dom/observable/tentative/observable-event-target-window-realm.window.js
 testharness dom/observable/tentative/observable-event-target.any.js
 testharness dom/observable/tentative/observable-event-target.window.js
 testharness dom/observable/tentative/observable-every.any.js
@@ -47166,6 +47221,7 @@ testharness editing/edit-context/edit-context-paste-html.tentative.html
 testharness editing/edit-context/edit-context-property.tentative.html
 testharness editing/edit-context/edit-context-selection-outside-host.tentative.html
 testharness editing/edit-context/edit-context-textformat.tentative.html
+testharness editing/edit-context/edit-context-undo-redo-native-history.tentative.html
 testharness editing/edit-context/edit-context-undo-redo.tentative.html
 testharness editing/event.html
 testharness editing/other/body-should-not-deleted-even-if-empty.html
@@ -48609,6 +48665,7 @@ testharness fullscreen/api/element-request-fullscreen-and-exit-iframe.html
 testharness fullscreen/api/element-request-fullscreen-and-move-to-iframe.html
 testharness fullscreen/api/element-request-fullscreen-and-move.html
 testharness fullscreen/api/element-request-fullscreen-and-remove-iframe.html
+testharness fullscreen/api/element-request-fullscreen-and-remove-in-beforetoggle.tentative.html
 testharness fullscreen/api/element-request-fullscreen-and-remove.html
 testharness fullscreen/api/element-request-fullscreen-consume-user-activation.html
 testharness fullscreen/api/element-request-fullscreen-cross-origin.sub.html
@@ -50305,6 +50362,7 @@ testharness html/canvas/element/manual/draw-element-image/privacy/visited-link/v
 testharness html/canvas/element/manual/draw-element-image/privacy/visited-link/visited-link-currentcolor-ignored.tentative.html
 testharness html/canvas/element/manual/draw-element-image/privacy/visited-link/visited-link-custom-selection-color-ignored.tentative.html
 testharness html/canvas/element/manual/draw-element-image/privacy/visited-link/visited-link-decoration-color-ignored.tentative.html
+testharness html/canvas/element/manual/draw-element-image/privacy/visited-link/visited-link-image-currentcolor-ignored.tentative.html
 testharness html/canvas/element/manual/draw-element-image/privacy/visited-link/visited-link-slotted-color-ignored.tentative.html
 testharness html/canvas/element/manual/draw-element-image/privacy/visited-link/visited-link-svg-fill-stroke-color-ignored.tentative.html
 testharness html/canvas/element/manual/draw-element-image/privacy/visited-link/visited-link-svg-linear-gradiant-ignored.tentative.html
@@ -54262,6 +54320,7 @@ testharness html/semantics/document-metadata/the-style-element/non-parser-style.
 testharness html/semantics/document-metadata/the-style-element/sheet-with-disconnected-style.html
 testharness html/semantics/document-metadata/the-style-element/sheet-with-empty-style.html
 testharness html/semantics/document-metadata/the-style-element/style-error-01.html
+testharness html/semantics/document-metadata/the-style-element/style-hash-collision.html
 testharness html/semantics/document-metadata/the-style-element/style-load-after-mutate.html
 testharness html/semantics/document-metadata/the-style-element/style-load-mutate-while-parsing.xhtml
 testharness html/semantics/document-metadata/the-style-element/style_disabled.html
@@ -54543,6 +54602,7 @@ testharness html/semantics/embedded-content/media-elements/track/track-element/t
 testharness html/semantics/embedded-content/media-elements/track/track-element/track-cues-add-new-track.html
 testharness html/semantics/embedded-content/media-elements/track/track-element/track-cues-cuechange-dynamically-created-track-element.html
 testharness html/semantics/embedded-content/media-elements/track/track-element/track-cues-cuechange.html
+testharness html/semantics/embedded-content/media-elements/track/track-element/track-cues-end-time.html
 testharness html/semantics/embedded-content/media-elements/track/track-element/track-cues-enter-exit.html
 testharness html/semantics/embedded-content/media-elements/track/track-element/track-cues-enter-seeking.html
 testharness html/semantics/embedded-content/media-elements/track/track-element/track-cues-missed-no-immediate-events.html
@@ -54893,6 +54953,7 @@ testharness html/semantics/embedded-content/the-img-element/available-images-onl
 testharness html/semantics/embedded-content/the-img-element/below-viewport-image-loading-lazy-load-event.html
 testharness html/semantics/embedded-content/the-img-element/current-pixel-density/basic.html
 testharness html/semantics/embedded-content/the-img-element/current-pixel-density/error.html
+testharness html/semantics/embedded-content/the-img-element/current-pixel-density/pixel-density-lifecycle.html
 testharness html/semantics/embedded-content/the-img-element/currentSrc-blob-cache.html
 testharness html/semantics/embedded-content/the-img-element/data-url.html
 testharness html/semantics/embedded-content/the-img-element/decode/image-decode-iframe.html
@@ -55412,6 +55473,11 @@ testharness html/semantics/forms/the-progress-element/progress-max-setting.html
 testharness html/semantics/forms/the-progress-element/progress.html
 testharness html/semantics/forms/the-progress-element/progress.window.js
 testharness html/semantics/forms/the-progress-element/serialization-regression-test.html
+testharness html/semantics/forms/the-rangegroup-element/rangegroup-disabled-state.tentative.html
+testharness html/semantics/forms/the-rangegroup-element/rangegroup-element.tentative.html
+testharness html/semantics/forms/the-rangegroup-element/rangegroup-form-controls-disabled.tentative.html
+testharness html/semantics/forms/the-rangegroup-element/rangegroup-insertion-script.tentative.html
+testharness html/semantics/forms/the-rangegroup-element/rangegroup-legend-disabled.tentative.html
 testharness html/semantics/forms/the-select-element/common-HTMLOptionsCollection-add.html
 testharness html/semantics/forms/the-select-element/common-HTMLOptionsCollection-namedItem.html
 testharness html/semantics/forms/the-select-element/common-HTMLOptionsCollection.html
@@ -58195,6 +58261,7 @@ testharness mathml/presentation-markup/tables/table-cell-mrow-layout.html
 testharness mathml/presentation-markup/tables/table-default-styles-001.html
 testharness mathml/presentation-markup/tokens/mtext-non-text-child-ink-overflow.html
 testharness mathml/presentation-markup/tokens/tokens-rendering-from-in-flow.html
+testharness mathml/relations/css-styling/animated-display-mtd.html
 testharness mathml/relations/css-styling/attribute-mapping-001.html
 testharness mathml/relations/css-styling/attribute-mapping-002.html
 testharness mathml/relations/css-styling/default-font-family.html
@@ -59020,6 +59087,7 @@ testharness navigation-api/navigate-event/cross-window/click-samedocument-sameor
 testharness navigation-api/navigate-event/cross-window/location-crossdocument-crossorigin-sameorigindomain.sub.html
 testharness navigation-api/navigate-event/cross-window/location-crossdocument-crossorigin.html
 testharness navigation-api/navigate-event/cross-window/location-crossdocument-sameorigin.html
+testharness navigation-api/navigate-event/cross-window/location-samedocument-crossorigin-detached-handler.tentative.html
 testharness navigation-api/navigate-event/cross-window/location-samedocument-crossorigin-sameorigindomain.sub.html
 testharness navigation-api/navigate-event/cross-window/location-samedocument-crossorigin.html
 testharness navigation-api/navigate-event/cross-window/location-samedocument-crosssite.html
@@ -59068,6 +59136,7 @@ testharness navigation-api/navigate-event/intercept-cross-origin-focus-without-u
 testharness navigation-api/navigate-event/intercept-cross-origin.html
 testharness navigation-api/navigate-event/intercept-detach-multiple.html
 testharness navigation-api/navigate-event/intercept-detach.html
+testharness navigation-api/navigate-event/intercept-handler-detached-iframe.tentative.html
 testharness navigation-api/navigate-event/intercept-handler-null-or-undefined.html
 testharness navigation-api/navigate-event/intercept-handler-returns-non-promise.html
 testharness navigation-api/navigate-event/intercept-handler-throws.html
@@ -59412,6 +59481,7 @@ testharness navigation-api/precommit-handler/precommitHandler-redirect-throws.ht
 testharness navigation-api/precommit-handler/precommitHandler-reload.html
 testharness navigation-api/precommit-handler/precommitHandler-replace.html
 testharness navigation-api/precommit-handler/precommitHandler-traversal-commit-new-navigation-before-commit.html
+testharness navigation-api/precommit-handler/precommitHandler-traversal-disposed-before-commit.html
 testharness navigation-api/precommit-handler/precommitHandler-traversal-window-stop-before-commit.html
 testharness navigation-api/precommit-handler/precommitHandler-traverse.html
 testharness navigation-api/precommit-handler/precommitHandler-uncancelable.html
@@ -62327,6 +62397,7 @@ testharness scroll-animations/scroll-timelines/intrinsic-iteration-duration.tent
 testharness scroll-animations/scroll-timelines/pause-animation.html
 testharness scroll-animations/scroll-timelines/play-animation.html
 testharness scroll-animations/scroll-timelines/play-state-unresolved-timeline.tentative.html
+testharness scroll-animations/scroll-timelines/pseudo-element-scroll-source.html
 testharness scroll-animations/scroll-timelines/reverse-animation.html
 testharness scroll-animations/scroll-timelines/scroll-animation-effect-fill-modes.tentative.html
 testharness scroll-animations/scroll-timelines/scroll-animation-effect-phases.tentative.html
@@ -63159,6 +63230,7 @@ testharness shadow-dom/reference-target/tentative/shadowrootreferencetarget-idl-
 testharness shadow-dom/scroll-restore-shadow.html
 testharness shadow-dom/scroll-to-the-fragment-in-shadow-tree.html
 testharness shadow-dom/shadow-root-clonable.html
+testharness shadow-dom/slot-moved-across-documents-style-recalc.html
 testharness shadow-dom/slot-reconciliation-at-node-removal.html
 testharness shadow-dom/slotchange-customelements.html
 testharness shadow-dom/slotchange-event.html
@@ -64711,6 +64783,7 @@ testharness trusted-types/HTMLScriptElement-in-xhtml-document.tentative.https.xh
 testharness trusted-types/HTMLScriptElement-internal-slot.html
 testharness trusted-types/Node-multiple-arguments-tt-enforced.html
 testharness trusted-types/Node-multiple-arguments.html
+testharness trusted-types/Range-createContextualFragment-createParserOptions-dom-mutations.html
 testharness trusted-types/Range-createContextualFragment.html
 testharness trusted-types/SVGScriptElement-internal-slot.html
 testharness trusted-types/ServiceWorker-block-eval-function-constructor.https.html
@@ -66612,6 +66685,9 @@ testharness webmcp/imperative/register_tool_toolchange.https.html
 testharness webmcp/imperative/register_tool_with_empty_annotation.https.html
 testharness webmcp/imperative/register_tool_with_schema.https.html
 testharness webmcp/imperative/same-origin-iframe-registerTool-regression.https.html
+testharness webmcp/imperative/tool-manager-detached-window.tentative.https.html
+testharness webmcp/imperative/tool-manager-events.tentative.https.html
+testharness webmcp/imperative/tool-manager-register-tool.tentative.https.html
 testharness webmcp/imperative/tool-re-registration-race.https.html
 testharness webmcp/imperative/unregister-during-executeTool.https.html
 testharness webmcp/imperative/wait-for-tools-until.https.html
@@ -66789,6 +66865,7 @@ testharness webnn/conformance_tests/gather-cast-int8-table.https.any.js
 testharness webnn/conformance_tests/gather.https.any.js
 testharness webnn/conformance_tests/gatherElements.https.any.js
 testharness webnn/conformance_tests/gatherND.https.any.js
+testharness webnn/conformance_tests/gelu-negative-tails.https.any.js
 testharness webnn/conformance_tests/gelu.https.any.js
 testharness webnn/conformance_tests/gemm.https.any.js
 testharness webnn/conformance_tests/graph_devices.https.any.js
@@ -66820,6 +66897,7 @@ testharness webnn/conformance_tests/logical_or.https.any.js
 testharness webnn/conformance_tests/logical_xor.https.any.js
 testharness webnn/conformance_tests/lstm.https.any.js
 testharness webnn/conformance_tests/lstm_cell.https.any.js
+testharness webnn/conformance_tests/matmul-constant-weight-branches.https.any.js
 testharness webnn/conformance_tests/matmul.https.any.js
 testharness webnn/conformance_tests/max.https.any.js
 testharness webnn/conformance_tests/maxPool2d.https.any.js
@@ -66835,6 +66913,7 @@ testharness webnn/conformance_tests/pow.https.any.js
 testharness webnn/conformance_tests/prelu.https.any.js
 testharness webnn/conformance_tests/qdq_subgraph.https.any.js
 testharness webnn/conformance_tests/quantizeLinear.https.any.js
+testharness webnn/conformance_tests/quantizeLinear_boundaries.https.any.js
 testharness webnn/conformance_tests/reciprocal.https.any.js
 testharness webnn/conformance_tests/reduce-log-sum-small-values.https.any.js
 testharness webnn/conformance_tests/reduce_l1.https.any.js
@@ -68277,6 +68356,7 @@ testharness xhr/close-worker-with-xhr-in-progress.html
 testharness xhr/content-type-unmodified.any.js
 testharness xhr/cookies.http.html
 testharness xhr/cors-expose-star.sub.any.js
+testharness xhr/cors-upload-listener-preflight.any.js
 testharness xhr/cors-upload-listener-timing.any.js
 testharness xhr/cors-upload.any.js
 testharness xhr/data-uri.htm
@@ -68544,6 +68624,7 @@ testharness xml/xslt/document-element.window.js
 testharness xml/xslt/document-function.window.js
 testharness xml/xslt/fetch/xslt.https.sub.html
 testharness xml/xslt/functions.tentative.window.js
+testharness xml/xslt/import-stylesheet-child-load-reentrancy.html
 testharness xml/xslt/transformToDocument-xml-scripting-support-disabled.html
 testharness xml/xslt/transformToFragment.tentative.window.js
 visual css/CSS1/list-marker-inside-whitespace-001.xml
