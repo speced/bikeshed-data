@@ -1,4 +1,4 @@
-sha: 611d90a0bd9dad46af8ee608a8f138d0142ebd74
+sha: bbf1ef9b12495084c5e092f34a4b7174982552d5
 crashtest FileAPI/blob/Blob-stream-byob-crash.html
 crashtest FileAPI/blob/Blob-stream-sync-xhr-crash.html
 crashtest accessibility/crashtests/activedescendant-crash.html
@@ -63,6 +63,7 @@ crashtest accessibility/crashtests/validation-message.html
 crashtest ai/language_detection/availability-detached-crash.https.html
 crashtest background-sync/crashtests/detached-frame.https.html
 crashtest contenteditable/select-text-change-crash.html
+crashtest css/CSS2/abspos/crashtests/move-abspos-with-ol-list-item-into-new-anon.html
 crashtest css/CSS2/floats-clear/adjoining-float-new-fc-crash.html
 crashtest css/CSS2/floats-clear/clearance-containing-fragmented-float-crash.html
 crashtest css/CSS2/floats/crashtests/firefox-bug-1904409.html
@@ -5623,6 +5624,7 @@ print-reftest css/css-page/tentative/safe-printable-inset-003-print.html
 print-reftest css/css-page/tentative/safe-printable-inset-large-crash-print.html
 print-reftest css/css-position/position-fixed-overflow-print.html
 print-reftest css/css-position/position-fixed-video-controls-print.html
+print-reftest css/css-position/sticky/position-sticky-fixed-ancestor-001-print.html
 print-reftest css/css-position/sticky/position-sticky-offset-print.html
 print-reftest css/css-tables/collapsed-border-fragmentation-001-print.html
 print-reftest css/css-tables/collapsed-border-fragmentation-002-print.html
@@ -12587,6 +12589,7 @@ reftest css/css-anchor-position/anchored-c-v-hidden.html
 reftest css/css-anchor-position/anchored-transition-display-none-001.html
 reftest css/css-anchor-position/anchored-transition-display-none-002.html
 reftest css/css-anchor-position/auto-margins-position-area.html
+reftest css/css-anchor-position/chained-anchor-through-ancestor-scrolled.html
 reftest css/css-anchor-position/container-queries/anchored-fallback-color-change.html
 reftest css/css-anchor-position/container-queries/anchored-fallback-style-containment.html
 reftest css/css-anchor-position/grid-lanes-position-area-basic.html
@@ -23511,6 +23514,8 @@ reftest css/css-position/sticky/position-sticky-escape-scroller-003.html
 reftest css/css-position/sticky/position-sticky-escape-scroller-004.html
 reftest css/css-position/sticky/position-sticky-fixed-ancestor-002.html
 reftest css/css-position/sticky/position-sticky-fixed-ancestor-003.html
+reftest css/css-position/sticky/position-sticky-fixed-ancestor-004.html
+reftest css/css-position/sticky/position-sticky-fixed-ancestor-005.html
 reftest css/css-position/sticky/position-sticky-fixed-ancestor-iframe.html
 reftest css/css-position/sticky/position-sticky-fixed-ancestor.html
 reftest css/css-position/sticky/position-sticky-flex-item-001.html
@@ -23958,6 +23963,7 @@ reftest css/css-ruby/ruby-line-break-suppression-002.html
 reftest css/css-ruby/ruby-line-break-suppression-003.html
 reftest css/css-ruby/ruby-line-break-suppression-004.html
 reftest css/css-ruby/ruby-line-break-suppression-005.html
+reftest css/css-ruby/ruby-line-break-suppression-006.tentative.html
 reftest css/css-ruby/ruby-line-breaking-001.html
 reftest css/css-ruby/ruby-line-breaking-002.html
 reftest css/css-ruby/ruby-line-breaking-003.html
@@ -26796,6 +26802,7 @@ reftest css/css-text/white-space/tab-stop-threshold-004.html
 reftest css/css-text/white-space/tab-stop-threshold-005.html
 reftest css/css-text/white-space/tab-stop-threshold-006.html
 reftest css/css-text/white-space/tab-stop-threshold-007.html
+reftest css/css-text/white-space/tab-stop-threshold-008.html
 reftest css/css-text/white-space/tab-stop-with-float-001.html
 reftest css/css-text/white-space/text-wrap-balance-002.html
 reftest css/css-text/white-space/text-wrap-balance-003.html
@@ -37280,6 +37287,7 @@ testharness content-security-policy/reporting/report-blocked-uri.html
 testharness content-security-policy/reporting/report-clips-sample.https.html
 testharness content-security-policy/reporting/report-cross-origin-no-cookies.sub.html
 testharness content-security-policy/reporting/report-frame-ancestors-no-parent-cookies.sub.html
+testharness content-security-policy/reporting/report-frame-ancestors-no-referer.window.js
 testharness content-security-policy/reporting/report-frame-ancestors-with-x-frame-options.sub.html
 testharness content-security-policy/reporting/report-frame-ancestors.sub.html
 testharness content-security-policy/reporting/report-multiple-violations-01.html
@@ -42045,6 +42053,7 @@ testharness css/css-properties-values-api/at-property-cssom.html
 testharness css/css-properties-values-api/at-property-media-query.html
 testharness css/css-properties-values-api/at-property-optional-initial-value.html
 testharness css/css-properties-values-api/at-property-shadow.html
+testharness css/css-properties-values-api/at-property-shorthand.html
 testharness css/css-properties-values-api/at-property-stylesheets.html
 testharness css/css-properties-values-api/at-property-typedom.html
 testharness css/css-properties-values-api/at-property-viewport-units-dynamic.html
@@ -45060,6 +45069,7 @@ testharness css/cssom-view/elementsFromPoint-svg-text.html
 testharness css/cssom-view/elementsFromPoint-svg.html
 testharness css/cssom-view/elementsFromPoint-table.html
 testharness css/cssom-view/elementsFromPoint.html
+testharness css/cssom-view/focused-text-field-resize-does-not-scroll-viewport.html
 testharness css/cssom-view/getBoundingClientRect-content-visibility-hidden.html
 testharness css/cssom-view/getBoundingClientRect-empty-inline-002.html
 testharness css/cssom-view/getBoundingClientRect-empty-inline.html
@@ -45872,6 +45882,7 @@ testharness css/selectors/invalidation/not-001.html
 testharness css/selectors/invalidation/not-002.html
 testharness css/selectors/invalidation/not-pseudo-containing-complex-in-has.html
 testharness css/selectors/invalidation/not-pseudo-containing-sibling-relationship-in-has.html
+testharness css/selectors/invalidation/nth-child-of-checked.html
 testharness css/selectors/invalidation/nth-child-whole-subtree.html
 testharness css/selectors/invalidation/open-pseudo-class-in-has.html
 testharness css/selectors/invalidation/option-disabled-when-ancestor-changes.html
@@ -46341,6 +46352,7 @@ testharness custom-elements/registries/valid-custom-element-names.html
 testharness custom-elements/shadow-descendant-lifecycle-order.html
 testharness custom-elements/state/ElementInternals-states.html
 testharness custom-elements/state/custom-state-set-strong-ref.html
+testharness custom-elements/state/state-css-selector-invalidation.html
 testharness custom-elements/state/state-css-selector-nth-of.html
 testharness custom-elements/state/state-css-selector-shadow-dom.html
 testharness custom-elements/state/state-css-selector.html
@@ -46415,17 +46427,20 @@ testharness digital-credentials/concurrent-requests.https.html
 testharness digital-credentials/create-enabled-on-self-origin-by-permissions-policy.https.sub.html
 testharness digital-credentials/create-non-fully-active.https.html
 testharness digital-credentials/create.disabled-by-permissions-policy.https.sub.html
+testharness digital-credentials/create.https.html
 testharness digital-credentials/create.tentative.https.html
 testharness digital-credentials/default-permissions-policy.https.sub.html
 testharness digital-credentials/digital-credential-user-agent-allows-protocol.https.html
 testharness digital-credentials/digital-credentials-static-methods.tentative.https.html
 testharness digital-credentials/get-enabled-on-self-origin-by-permissions-policy.https.sub.html
 testharness digital-credentials/get-mdoc-request-validation.https.html
+testharness digital-credentials/get-mdoc.https.html
 testharness digital-credentials/get-non-fully-active.https.html
 testharness digital-credentials/get-opaque-origin-combinations.https.html
 testharness digital-credentials/get-opaque-origin-top-level-allow-same-origin.https.html
 testharness digital-credentials/get-opaque-origin-top-level.https.html
 testharness digital-credentials/get-openid4vp-request-validation.https.html
+testharness digital-credentials/get-openid4vp.https.html
 testharness digital-credentials/get.disabled-by-permissions-policy.https.sub.html
 testharness digital-credentials/get.https.html
 testharness digital-credentials/historical.any.js
@@ -46438,9 +46453,6 @@ testharness digital-credentials/removed-iframe-next-request.https.html
 testharness digital-credentials/user-activation-create.tentative.https.html
 testharness digital-credentials/user-activation-get.https.html
 testharness digital-credentials/user-agent-allows-protocol.https.html
-testharness digital-credentials/webdriver/create.https.html
-testharness digital-credentials/webdriver/get-mdoc.https.html
-testharness digital-credentials/webdriver/get-openid4vp.https.html
 testharness direct-sockets/disabled-by-permissions-policy.https.sub.html
 testharness direct-sockets/tcp_socket.https.html
 testharness direct-sockets/udp_socket.https.html
@@ -48939,6 +48951,7 @@ testharness hr-time/basic.any.js
 testharness hr-time/clamped-time-origin-isolated.https.html
 testharness hr-time/clamped-time-origin.html
 testharness hr-time/cross-origin-isolated-audioworklet-timing-attack.https.html
+testharness hr-time/cross-origin-isolated-timing-attack-frames.https.html
 testharness hr-time/cross-origin-isolated-timing-attack.https.html
 testharness hr-time/idlharness.any.js
 testharness hr-time/monotonic-clock.any.js
@@ -53325,6 +53338,8 @@ testharness html/cross-origin-embedder-policy/credentialless/shared-worker.https
 testharness html/cross-origin-embedder-policy/credentialless/video.https.window.js
 testharness html/cross-origin-embedder-policy/credentialless/websocket.https.window.js
 testharness html/cross-origin-embedder-policy/cross-origin-iframe-navigates-to-own-blob.https.html
+testharness html/cross-origin-embedder-policy/cross-origin-isolated-detached-iframe.https.html
+testharness html/cross-origin-embedder-policy/cross-origin-isolated-no-violation-report.https.html
 testharness html/cross-origin-embedder-policy/cross-origin-isolated-permission-iframe.https.window.js
 testharness html/cross-origin-embedder-policy/cross-origin-isolated-permission-worker.https.window.js
 testharness html/cross-origin-embedder-policy/data.https.html
@@ -68333,6 +68348,7 @@ testharness workers/data-url-shared.html
 testharness workers/data-url.html
 testharness workers/dedicated-worker-from-blob-url.window.js
 testharness workers/dedicated-worker-in-data-url-context.window.js
+testharness workers/dedicated-worker-in-shared-worker.window.js
 testharness workers/dedicated-worker-parse-error-failure.html
 testharness workers/dedicated-worker-runtime-error-is-not-parse-error.html
 testharness workers/detach-iframe-during-postmessage-serialization.window.js
