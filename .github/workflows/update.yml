@@ -12,6 +12,8 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    permissions:
+      contents: write
     steps:
     - name: checkout
       uses: actions/checkout@v7
@@ -31,6 +33,8 @@ jobs:
         git checkout main
     - name: update channels
       shell: bash
+      env:
+        GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       run: |
         python - <<'PY'
         import os
@@ -47,6 +51,7 @@ jobs:
             subprocess.run([sys.executable, "-m", "venv", str(venv_dir)], check=True)
             venv_python = str(venv_dir / "bin" / "python")
             subprocess.run([venv_python, "-m", "pip", "install", ch("package")], check=True)
+            mode = ch.getEntry("mode", "git")
             cmd = [
                 venv_python,
                 "update.py",
@@ -56,7 +61,12 @@ jobs:
                 ch("manifest"),
                 "--expected-version",
                 str(ch("version")),
+                "--mode",
+                mode,
             ]
+            retain_days = ch.getEntry("retainDays", None)
+            if retain_days is not None:
+                cmd.extend(["--retain-days", str(retain_days)])
             if ch.getEntry("overlaySource", False):
                 cmd.append("--overlay-source")
             subprocess.run(cmd, check=True)
