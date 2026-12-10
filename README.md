@@ -26,14 +26,30 @@ that are relevant for web browsers.
 If your spec isn't on [the list](https://github.com/speced/bikeshed-data/blob/main/data/specs.json) but you think it fits that bill,
 [file an issue on Browser Specs](https://github.com/w3c/browser-specs/issues/new).
 
+## Canonical Source Files (`source/`)
+
+Hand-maintained `languages.json` (used for Bikeshed's `Translation` metadata)
+and `link-defaults.infotree` (curated cross-spec autolink defaults) live under `source/`.
+Submit PRs modifying either file there rather than inside the generated channel directories.
+
+## Versioned Channels (`channels.kdl`)
+
+Each active datafile schema version lives in its own directory (`data/` for legacy v1, `data-v2/` for v2, etc.)
+and is driven by a pinned Bikeshed release declared in `channels.kdl`.
+The scheduled workflow builds each channel inside an isolated virtualenv and verifies that the generated manifest matches `version` before pushing.
+
+- **Non-breaking Bikeshed releases:** no change needed here.
+- **Breaking datafile format change:** bump `DATA_FORMAT_VERSION` in Bikeshed, publish the release, and append a new `channel` node (e.g. `channel "data-v2" manifest="data-v2/manifest.txt" package="bikeshed==<version>" version=2`) in `channels.kdl`.
+- **Sunsetting an old channel:** remove its entry from `channels.kdl` and replace its manifest with a stub carrying `sunset="Please upgrade Bikeshed."` (or delete the directory).
+
 ## Running Manually
 
 Normally this project is updated automatically several times a day.
 However, if the update process falls over,
 it can be run manually.
-To do so, install [Bikeshed](https://github.com/tabatkins/bikeshed) normally,
-then clone this repository
-and run `python update.py` in the folder.
+To do so, install the channel's pinned version of [Bikeshed](https://github.com/speced/bikeshed),
+clone this repository,
+and run `python update.py --dir <dir> --expected-version <N>` (pass `--no-git` to skip git operations, and `--overlay-source` for the legacy v1 `data` channel).
 
 This will invoke `git` on your system,
 so it'll only work if you have commit rights to this project;

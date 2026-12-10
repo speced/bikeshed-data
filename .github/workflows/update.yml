@@ -5,6 +5,7 @@ on:
 
 concurrency:
   group: update-data
+  cancel-in-progress: false
 
 name: update
 jobs:
@@ -13,20 +14,50 @@ jobs:
     timeout-minutes: 30
     steps:
     - name: checkout
-      uses: actions/checkout@master
+      uses: actions/checkout@v7
       with:
         fetch-depth: 1
     - name: setup python
-      uses: actions/setup-python@master
+      uses: actions/setup-python@v7
       with:
-        python-version: 3.12
-    - name: install bikeshed
-      run: pip install bikeshed
+        python-version: '3.12'
+    - name: install kdl parser
+      run: pip install kdl-py==1.5.1
     - name: git config
       run: |
         git config user.name "bikeshed-bot"
         git config user.email "<>"
-        git remote set-url --push origin https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/$GITHUB_REPOSITORY
+        git remote set-url --push origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/$GITHUB_REPOSITORY"
         git checkout main
-    - name: update
-      run: python update.py
+    - name: update channels
+      shell: bash
+      run: |
+        python - <<'PY'
+        import os
+        import subprocess
+        import sys
+        from pathlib import Path
+
+        import kdl
+
+        doc = kdl.parse(Path("channels.kdl").read_text(encoding="utf-8"), kdl.ParseConfig(version=2))
+        temp_root = Path(os.environ["RUNNER_TEMP"])
+        for idx, ch in enumerate(doc.getAll("channel")):
+            venv_dir = temp_root / f"bikeshed-venv-{idx}"
+            subprocess.run([sys.executable, "-m", "venv", str(venv_dir)], check=True)
+            venv_python = str(venv_dir / "bin" / "python")
+            subprocess.run([venv_python, "-m", "pip", "install", ch("package")], check=True)
+            cmd = [
+                venv_python,
+                "update.py",
+                "--dir",
+                ch(0),
+                "--manifest",
+                ch("manifest"),
+                "--expected-version",
+                str(ch("version")),
+            ]
+            if ch.getEntry("overlaySource", False):
+                cmd.append("--overlay-source")
+            subprocess.run(cmd, check=True)
+        PY
