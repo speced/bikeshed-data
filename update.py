@@ -11,7 +11,10 @@ import sys
 from pathlib import Path
 
 import bikeshed
+from bikeshed.update import manifest as bs_manifest
 from bikeshed.update import updateManifest
+
+_DEFAULT_MANIFEST_FILENAME: str = getattr(bs_manifest, "MANIFEST_FILENAME", "manifest.txt")
 
 _SUNSET_RE = re.compile(r"(?:^|\s)sunset=")
 _SOURCE_FILES = ("languages.json", "link-defaults.infotree")
@@ -23,7 +26,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument(
         "--manifest",
         default=None,
-        help="Manifest path relative to repo root (default: <dir>/manifest.txt).",
+        help=f"Manifest path relative to repo root (default: <dir>/{_DEFAULT_MANIFEST_FILENAME}).",
     )
     parser.add_argument(
         "--expected-version",
@@ -89,7 +92,7 @@ def overlay_source_files(repo_root: Path, data_path: Path) -> None:
 def update_and_commit(args: argparse.Namespace) -> None:
     repo_root = Path(__file__).resolve().parent
     rel_dir = Path(args.dir).as_posix().rstrip("/")
-    rel_manifest = Path(args.manifest).as_posix() if args.manifest else f"{rel_dir}/manifest.txt"
+    rel_manifest = Path(args.manifest).as_posix() if args.manifest else f"{rel_dir}/{_DEFAULT_MANIFEST_FILENAME}"
     data_path = repo_root / rel_dir
     manifest_path = repo_root / rel_manifest
 
@@ -113,7 +116,7 @@ def update_and_commit(args: argparse.Namespace) -> None:
     if args.overlay_source:
         overlay_source_files(repo_root, data_path)
 
-    generated_manifest_path = data_path / "manifest.txt"
+    generated_manifest_path = data_path / _DEFAULT_MANIFEST_FILENAME
     if manifest_path != generated_manifest_path:
         manifest_path.parent.mkdir(parents=True, exist_ok=True)
         shutil.move(str(generated_manifest_path), str(manifest_path))

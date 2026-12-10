@@ -39,7 +39,7 @@ and is driven by a pinned Bikeshed release declared in `channels.kdl`.
 The scheduled workflow builds each channel inside an isolated virtualenv and verifies that the generated manifest matches `version` before pushing.
 
 - **Non-breaking Bikeshed releases:** no change needed here.
-- **Breaking datafile format change:** bump `DATA_FORMAT_VERSION` in Bikeshed, publish the release, and append a new `channel` node (e.g. `channel "data-v2" manifest="data-v2/manifest.txt" package="bikeshed==<version>" version=2`) in `channels.kdl`.
+- **Breaking datafile format change:** bump `DATA_FORMAT_VERSION` in Bikeshed, publish the release, and append a new `channel` node (e.g. `channel "data-v2" manifest="data-v2/manifest.kdl" package="bikeshed==<version>" version=2`) in `channels.kdl`.
 - **Sunsetting an old channel:** remove its entry from `channels.kdl` and replace its manifest with a stub carrying `sunset="Please upgrade Bikeshed."` (or delete the directory).
 
 ## Running Manually
