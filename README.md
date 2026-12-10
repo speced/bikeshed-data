@@ -18,6 +18,8 @@ feel free to file an issue,
 as the updater process may have fallen over
 and be in need of manual restarting.
 
+If you need to clone this repository, use a shallow checkout (e.g. `git clone --depth=1 https://github.com/speced/bikeshed-data.git`) to avoid pulling in years of frequent automated updates.
+
 ## My Spec Is Missing From Bikeshed?
 
 Bikeshed draws most of its data from [Browser Specs](https://github.com/w3c/browser-specs),
