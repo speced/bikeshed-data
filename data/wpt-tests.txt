@@ -1,4 +1,4 @@
-sha: ccf3e9021292e4d778b3f8f5bb7c9f0bfc2e29ba
+sha: 3b4fb9a7be6faa134406686d3f002c3bf9e924e0
 crashtest FileAPI/blob/Blob-stream-byob-crash.html
 crashtest FileAPI/blob/Blob-stream-sync-xhr-crash.html
 crashtest accessibility/crashtests/activedescendant-crash.html
@@ -1375,6 +1375,7 @@ crashtest dom/nodes/crashtests/attribute-index-when-no-attributes.html
 crashtest dom/nodes/crashtests/childNodes-last_visited-unwrap-crash.html
 crashtest dom/nodes/crashtests/document-replaceChild-input-documentElement.html
 crashtest dom/nodes/crashtests/documentElement-remove-descendant-query.html
+crashtest dom/nodes/crashtests/insertBefore-blur-adoptNode-crash.html
 crashtest dom/nodes/crashtests/multiple-append-mutated-in-unload-document.https.html
 crashtest dom/nodes/crashtests/multiple-append-mutated-in-unload.https.html
 crashtest dom/nodes/crashtests/replaceChild-host-including-ancestor-crash.html
@@ -18264,6 +18265,11 @@ reftest css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentati
 reftest css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-007.html
 reftest css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-008.html
 reftest css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-009.html
+reftest css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-010.html
+reftest css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-011.html
+reftest css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-012.html
+reftest css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-013.html
+reftest css/css-gaps/grid-lanes/fragmentation/column-gap-decorations-fragmentation-014.html
 reftest css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-001.html
 reftest css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-002.html
 reftest css/css-gaps/grid-lanes/fragmentation/row-gap-decorations-fragmentation-003.html
@@ -22578,6 +22584,11 @@ reftest css/css-multicol/spanner-in-child-after-parallel-flow-001.html
 reftest css/css-multicol/spanner-in-child-after-parallel-flow-002.html
 reftest css/css-multicol/spanner-in-child-after-parallel-flow-003.html
 reftest css/css-multicol/spanner-in-child-after-parallel-flow-004.html
+reftest css/css-multicol/spanner-in-inline-filter-001.html
+reftest css/css-multicol/spanner-in-inline-filter-002.html
+reftest css/css-multicol/spanner-in-inline-filter-003.html
+reftest css/css-multicol/spanner-in-inline-filter-004.html
+reftest css/css-multicol/spanner-in-inline-filter-005.html
 reftest css/css-multicol/spanner-in-opacity.html
 reftest css/css-multicol/subpixel-column-rule-width.tentative.html
 reftest css/css-multicol/table/multicol-table-cell-001.xht
@@ -23616,6 +23627,9 @@ reftest css/css-position/position-absolute-semi-replaced-stretch-button.html
 reftest css/css-position/position-absolute-semi-replaced-stretch-input.html
 reftest css/css-position/position-absolute-semi-replaced-stretch-other.html
 reftest css/css-position/position-absolute-under-non-containing-stacking-context.html
+reftest css/css-position/position-change-after-display-change.html
+reftest css/css-position/position-change-after-width-change.html
+reftest css/css-position/position-change-in-nested-containing-blocks.html
 reftest css/css-position/position-change.html
 reftest css/css-position/position-fixed-dynamic-transformed-sibling.html
 reftest css/css-position/position-fixed-root-element-flex.html
@@ -23805,6 +23819,7 @@ reftest css/css-pseudo/active-selection-057.html
 reftest css/css-pseudo/active-selection-063.html
 reftest css/css-pseudo/backdrop-animate-002.html
 reftest css/css-pseudo/before-after-dynamic-custom-property-001.html
+reftest css/css-pseudo/before-after-marker-sheet-dynamic.html
 reftest css/css-pseudo/before-as-flex-container.html
 reftest css/css-pseudo/before-dynamic-display-none.html
 reftest css/css-pseudo/before-preceding-whitespace-dynamic.html
@@ -31528,7 +31543,7 @@ reftest css/filter-effects/filter-url-cross-origin-iframe-003.tentative.html
 reftest css/filter-effects/filter-url-cross-origin-iframe-004.tentative.sub.html
 reftest css/filter-effects/filter-url-cross-origin-iframe-005.tentative.sub.html
 reftest css/filter-effects/filter-url-cross-origin-iframe-006.tentative.sub.html
-reftest css/filter-effects/filter-url-cross-origin-iframe-007.tentative.sub.html
+reftest css/filter-effects/filter-url-cross-origin-iframe-007.tentative.html
 reftest css/filter-effects/filter-url-cross-origin-iframe-008.tentative.sub.html
 reftest css/filter-effects/filter-url-cross-origin-iframe-009.tentative.sub.html
 reftest css/filter-effects/filter-url-cross-origin-iframe-010.tentative.sub.html
@@ -34758,9 +34773,11 @@ reftest svg/painting/marker-009.svg
 reftest svg/painting/marker-orient-001.svg
 reftest svg/painting/mask-containing-image-with-clip-path.svg
 reftest svg/painting/negative-dashoffset-odd-dasharray.html
+reftest svg/painting/reftests/closed-subpath-join.html
 reftest svg/painting/reftests/display-none-mask.html
 reftest svg/painting/reftests/fallback-001.svg
 reftest svg/painting/reftests/fallback-002.svg
+reftest svg/painting/reftests/fill-local-url-with-base-001.html
 reftest svg/painting/reftests/gradient-external-reference.svg
 reftest svg/painting/reftests/large-transform-001.html
 reftest svg/painting/reftests/marker-context-fill-transform.html
@@ -34799,6 +34816,9 @@ reftest svg/painting/reftests/non-scaling-stroke-paint-server-transform.html
 reftest svg/painting/reftests/non-scaling-stroke-precision-loss.html
 reftest svg/painting/reftests/non-scaling-stroke-text-css-transform.html
 reftest svg/painting/reftests/non-scaling-stroke-with-none-preserve-aspect-ratio.html
+reftest svg/painting/reftests/open-subpath-ends-meet-butt-cap.tentative.html
+reftest svg/painting/reftests/open-subpath-ends-meet-round-cap.tentative.html
+reftest svg/painting/reftests/open-subpath-ends-meet-square-cap.tentative.html
 reftest svg/painting/reftests/paint-context-001.svg
 reftest svg/painting/reftests/paint-context-002.svg
 reftest svg/painting/reftests/paint-context-003.svg
@@ -35020,7 +35040,6 @@ reftest svg/struct/reftests/use-data-url-set-attributeName.tentative.svg
 reftest svg/struct/reftests/use-data-url-setAttribute.tentative.html
 reftest svg/struct/reftests/use-data-url.tentative.svg
 reftest svg/struct/reftests/use-encoding.svg
-reftest svg/struct/reftests/use-event-handler-no-loss-of-events.html
 reftest svg/struct/reftests/use-external-html-resource-with-content-type-svg.html
 reftest svg/struct/reftests/use-external-html-resource-with-doctype.html
 reftest svg/struct/reftests/use-external-html-resource.html
@@ -36840,6 +36859,7 @@ testharness connection-allowlist/tentative/reporting-navigation-report-only.http
 testharness connection-allowlist/tentative/reporting-report-only.https.sub.html
 testharness connection-allowlist/tentative/reporting-speculation-rules-prefetch-blocked.https.sub.html
 testharness connection-allowlist/tentative/service-worker-dedicated-worker.https.sub.window.js
+testharness connection-allowlist/tentative/service-worker-navigation-preload.https.window.js
 testharness connection-allowlist/tentative/service-worker-navigation.sub.https.window.js
 testharness connection-allowlist/tentative/service-worker-reporting-url-sanitization.https.sub.window.js
 testharness connection-allowlist/tentative/service-worker-reporting.sub.https.window.js
@@ -39348,6 +39368,7 @@ testharness css/css-conditional/container-queries/backdrop-invalidation.html
 testharness css/css-conditional/container-queries/calc-evaluation.html
 testharness css/css-conditional/container-queries/canvas-as-container-005.html
 testharness css/css-conditional/container-queries/canvas-as-container-006.html
+testharness css/css-conditional/container-queries/collapsed-text-minmax-abspos-relayout.html
 testharness css/css-conditional/container-queries/column-spanner-in-container.html
 testharness css/css-conditional/container-queries/comma-separated-invalidation.html
 testharness css/css-conditional/container-queries/comma-separated-skip-invalid.html
@@ -41567,6 +41588,7 @@ testharness css/css-masking/clip-path/clip-path-with-transform-and-zoom-hittest.
 testharness css/css-masking/clip-path/interpolation.html
 testharness css/css-masking/clip-rule/clip-rule-no-interpolation.html
 testharness css/css-masking/clip.html
+testharness css/css-masking/hit-test/clip-path-attribute-local-url-with-base-001.html
 testharness css/css-masking/hit-test/clip-path-element-objectboundingbox-001.html
 testharness css/css-masking/hit-test/clip-path-element-objectboundingbox-002.html
 testharness css/css-masking/hit-test/clip-path-element-pointer-events-bounding-box-text.html
@@ -46069,6 +46091,7 @@ testharness css/selectors/invalidation/attribute.html
 testharness css/selectors/invalidation/child-indexed-pseudo-classes-in-has.html
 testharness css/selectors/invalidation/defined-in-has.html
 testharness css/selectors/invalidation/defined.html
+testharness css/selectors/invalidation/empty-pseudo-child-changes.html
 testharness css/selectors/invalidation/empty-pseudo-in-has-display-none.html
 testharness css/selectors/invalidation/empty-pseudo-in-has.html
 testharness css/selectors/invalidation/enabled-disabled.html
@@ -46139,6 +46162,7 @@ testharness css/selectors/invalidation/part-lang.html
 testharness css/selectors/invalidation/placeholder-shown.html
 testharness css/selectors/invalidation/quirks-mode-stylesheet-dynamic-add-001.html
 testharness css/selectors/invalidation/selectorText-dynamic-001.html
+testharness css/selectors/invalidation/sheet-attribute-selector.html
 testharness css/selectors/invalidation/sheet-going-away-001.html
 testharness css/selectors/invalidation/sibling.html
 testharness css/selectors/invalidation/state-in-has.html
@@ -50331,6 +50355,9 @@ testharness html/canvas/element/fill-and-stroke-styles/2d.fillStyle.get.solid.ht
 testharness html/canvas/element/fill-and-stroke-styles/2d.fillStyle.get.transparent.html
 testharness html/canvas/element/fill-and-stroke-styles/2d.fillStyle.invalidstring.html
 testharness html/canvas/element/fill-and-stroke-styles/2d.fillStyle.invalidtype.html
+testharness html/canvas/element/fill-and-stroke-styles/2d.fillStyle.lightdark.colorscheme.html
+testharness html/canvas/element/fill-and-stroke-styles/2d.fillStyle.lightdark.html
+testharness html/canvas/element/fill-and-stroke-styles/2d.fillStyle.lightdark.invalid.html
 testharness html/canvas/element/fill-and-stroke-styles/2d.fillStyle.parse.css-color-4-hsl-1.html
 testharness html/canvas/element/fill-and-stroke-styles/2d.fillStyle.parse.css-color-4-hsl-2.html
 testharness html/canvas/element/fill-and-stroke-styles/2d.fillStyle.parse.css-color-4-hsl-3.html
@@ -50480,6 +50507,8 @@ testharness html/canvas/element/fill-and-stroke-styles/2d.gradient.interpolate.z
 testharness html/canvas/element/fill-and-stroke-styles/2d.gradient.interpolate.zerosize.stroke.html
 testharness html/canvas/element/fill-and-stroke-styles/2d.gradient.interpolate.zerosize.strokeRect.html
 testharness html/canvas/element/fill-and-stroke-styles/2d.gradient.interpolate.zerosize.strokeText.html
+testharness html/canvas/element/fill-and-stroke-styles/2d.gradient.lightdark.html
+testharness html/canvas/element/fill-and-stroke-styles/2d.gradient.lightdark.invalid.html
 testharness html/canvas/element/fill-and-stroke-styles/2d.gradient.linear.nonfinite.html
 testharness html/canvas/element/fill-and-stroke-styles/2d.gradient.linear.transform.1.html
 testharness html/canvas/element/fill-and-stroke-styles/2d.gradient.linear.transform.2.html
@@ -50577,6 +50606,7 @@ testharness html/canvas/element/fill-and-stroke-styles/2d.strokeStyle.colorObjec
 testharness html/canvas/element/fill-and-stroke-styles/2d.strokeStyle.colorObject.transparency.html
 testharness html/canvas/element/fill-and-stroke-styles/2d.strokeStyle.colormix.html
 testharness html/canvas/element/fill-and-stroke-styles/2d.strokeStyle.default.html
+testharness html/canvas/element/fill-and-stroke-styles/2d.strokeStyle.lightdark.html
 testharness html/canvas/element/fill-and-stroke-styles/2d.strokeStyle.parse.current.notcached.html
 testharness html/canvas/element/fill-and-stroke-styles/2d.strokeStyle.relativecolor.html
 testharness html/canvas/element/filters/2d.filter.canvasFilterObject.blur.exceptions.tentative.html
@@ -51898,6 +51928,12 @@ testharness html/canvas/offscreen/fill-and-stroke-styles/2d.fillStyle.invalidstr
 testharness html/canvas/offscreen/fill-and-stroke-styles/2d.fillStyle.invalidstring.worker.js
 testharness html/canvas/offscreen/fill-and-stroke-styles/2d.fillStyle.invalidtype.html
 testharness html/canvas/offscreen/fill-and-stroke-styles/2d.fillStyle.invalidtype.worker.js
+testharness html/canvas/offscreen/fill-and-stroke-styles/2d.fillStyle.lightdark.dependent.html
+testharness html/canvas/offscreen/fill-and-stroke-styles/2d.fillStyle.lightdark.dependent.worker.js
+testharness html/canvas/offscreen/fill-and-stroke-styles/2d.fillStyle.lightdark.html
+testharness html/canvas/offscreen/fill-and-stroke-styles/2d.fillStyle.lightdark.invalid.html
+testharness html/canvas/offscreen/fill-and-stroke-styles/2d.fillStyle.lightdark.invalid.worker.js
+testharness html/canvas/offscreen/fill-and-stroke-styles/2d.fillStyle.lightdark.worker.js
 testharness html/canvas/offscreen/fill-and-stroke-styles/2d.fillStyle.parse.css-color-4-hsl-1.html
 testharness html/canvas/offscreen/fill-and-stroke-styles/2d.fillStyle.parse.css-color-4-hsl-1.worker.js
 testharness html/canvas/offscreen/fill-and-stroke-styles/2d.fillStyle.parse.css-color-4-hsl-2.html
@@ -52216,6 +52252,10 @@ testharness html/canvas/offscreen/fill-and-stroke-styles/2d.gradient.interpolate
 testharness html/canvas/offscreen/fill-and-stroke-styles/2d.gradient.interpolate.zerosize.strokeRect.worker.js
 testharness html/canvas/offscreen/fill-and-stroke-styles/2d.gradient.interpolate.zerosize.strokeText.html
 testharness html/canvas/offscreen/fill-and-stroke-styles/2d.gradient.interpolate.zerosize.strokeText.worker.js
+testharness html/canvas/offscreen/fill-and-stroke-styles/2d.gradient.lightdark.html
+testharness html/canvas/offscreen/fill-and-stroke-styles/2d.gradient.lightdark.invalid.html
+testharness html/canvas/offscreen/fill-and-stroke-styles/2d.gradient.lightdark.invalid.worker.js
+testharness html/canvas/offscreen/fill-and-stroke-styles/2d.gradient.lightdark.worker.js
 testharness html/canvas/offscreen/fill-and-stroke-styles/2d.gradient.linear.nonfinite.html
 testharness html/canvas/offscreen/fill-and-stroke-styles/2d.gradient.linear.nonfinite.worker.js
 testharness html/canvas/offscreen/fill-and-stroke-styles/2d.gradient.linear.transform.1.html
@@ -52369,6 +52409,8 @@ testharness html/canvas/offscreen/fill-and-stroke-styles/2d.pattern.transform.in
 testharness html/canvas/offscreen/fill-and-stroke-styles/2d.strokeStyle.colormix.html
 testharness html/canvas/offscreen/fill-and-stroke-styles/2d.strokeStyle.default.html
 testharness html/canvas/offscreen/fill-and-stroke-styles/2d.strokeStyle.default.worker.js
+testharness html/canvas/offscreen/fill-and-stroke-styles/2d.strokeStyle.lightdark.html
+testharness html/canvas/offscreen/fill-and-stroke-styles/2d.strokeStyle.lightdark.worker.js
 testharness html/canvas/offscreen/fill-and-stroke-styles/2d.strokeStyle.relativecolor.html
 testharness html/canvas/offscreen/fill-and-stroke-styles/2d.strokeStyle.relativecolor.worker.js
 testharness html/canvas/offscreen/filters/2d.filter.canvasFilterObject.blur.exceptions.tentative.html
@@ -55495,6 +55537,7 @@ testharness html/semantics/embedded-content/the-img-element/img.complete-2.html
 testharness html/semantics/embedded-content/the-img-element/img.complete.html
 testharness html/semantics/embedded-content/the-img-element/invalid-src.html
 testharness html/semantics/embedded-content/the-img-element/invisible-image.html
+testharness html/semantics/embedded-content/the-img-element/list-of-available-images-copied-between-controlled-documents.https.optional.html
 testharness html/semantics/embedded-content/the-img-element/list-of-available-images-does-not-coalesce-in-flight-requests.sub.tentative.html
 testharness html/semantics/embedded-content/the-img-element/list-of-available-images-matching.https.html
 testharness html/semantics/embedded-content/the-img-element/many-same-src.html
@@ -64559,6 +64602,7 @@ testharness svg/animations/animateMotion-from-to-rotate-auto.html
 testharness svg/animations/animateMotion-keyPoints-001.html
 testharness svg/animations/animateMotion-keyPoints-002.html
 testharness svg/animations/animateMotion-line.html
+testharness svg/animations/animateMotion-mpath-with-base-001.html
 testharness svg/animations/animateMotion-mpath.html
 testharness svg/animations/animateMotion-multiple.html
 testharness svg/animations/animateMotion-path-accumulate-large-repeat.html
@@ -64903,6 +64947,7 @@ testharness svg/interact/scripted/text-hittest-002.html
 testharness svg/interact/scripted/text-hittest-003.html
 testharness svg/interact/scripted/transformed-group-hittest.html
 testharness svg/linking/scripted/a-download-click.svg
+testharness svg/linking/scripted/a-href-fragment-with-base-001.html
 testharness svg/linking/scripted/a-hyperlinkutils-getter-setter.html
 testharness svg/linking/scripted/a-hyperlinkutils-getter.html
 testharness svg/linking/scripted/a-hyperlinkutils-setter-href-xlink-href.html
@@ -65103,11 +65148,16 @@ testharness svg/struct/scripted/svg-getIntersectionList-005.svg
 testharness svg/struct/scripted/svg-getIntersectionList-006.svg
 testharness svg/struct/scripted/switch_reentrant_removal.html
 testharness svg/struct/scripted/use-composedpath-closed-shadow-tree.html
+testharness svg/struct/scripted/use-event-handler-no-loss-of-events.html
+testharness svg/struct/scripted/use-event-handler.tentative.html
+testharness svg/struct/scripted/use-event-listener-no-loss-of-events.html
+testharness svg/struct/scripted/use-event-listener.tentative.html
 testharness svg/struct/scripted/use-external-reload-in-iframe.html
 testharness svg/struct/scripted/use-iframe-onload.html
 testharness svg/struct/scripted/use-inline-event-handlers.tentative.html
 testharness svg/struct/scripted/use-load-error-events.tentative.html
 testharness svg/struct/scripted/use-script-not-executed.html
+testharness svg/struct/scripted/use-with-base-001.html
 testharness svg/struct/systemLanguage-dom.html
 testharness svg/struct/systemLanguage-matching.html
 testharness svg/struct/systemLanguage-parsing.html
@@ -65241,6 +65291,8 @@ testharness svg/types/scripted/SVGGeometryElement.getTotalLength-02.html
 testharness svg/types/scripted/SVGGeometryElement.isPointInFill-01.svg
 testharness svg/types/scripted/SVGGeometryElement.isPointInStroke-01.svg
 testharness svg/types/scripted/SVGGeometryElement.isPointInStroke-02.svg
+testharness svg/types/scripted/SVGGeometryElement.isPointInStroke-closed-subpath-join.html
+testharness svg/types/scripted/SVGGeometryElement.isPointInStroke-open-subpath-ends-meet.tentative.html
 testharness svg/types/scripted/SVGGraphicsElement-clone.svg
 testharness svg/types/scripted/SVGGraphicsElement-padding.svg
 testharness svg/types/scripted/SVGGraphicsElement.getBBox-01.html
@@ -67103,6 +67155,7 @@ testharness webcodecs/videoFrame-svg-view-fragment.html
 testharness webcodecs/videoFrame-texImage.any.js
 testharness webcodecs/vp9-codec-string-profile-constraints.https.any.js
 testharness webdriver/tests/classic/idlharness.window.js
+testharness webgl/attached-shaders-after-delete.html
 testharness webgl/bufferSubData.html
 testharness webgl/compressed-tex-sub-image-2d-without-base-image.html
 testharness webgl/compressedTexImage2D.html
