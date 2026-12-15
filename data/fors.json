@@ -2891,6 +2891,7 @@
     "ContentVisibilityAutoStateChangeEventInit",
     "ContentVisibilityAutoStateChangedEvent",
     "ContentVisibilityAutoStateChangedEventInit",
+    "ContentfulPaint",
     "ContextParams",
     "Contexts in which this element can be used",
     "ContinueDynamicImport",
@@ -3866,7 +3867,6 @@
     "First Contentful Paint",
     "First Paint",
     "First Public Working Draft",
-    "First paint",
     "First-strong detection",
     "FlacEncoderConfig",
     "Flags Data Type",
@@ -5807,8 +5807,6 @@
     "ModelContext",
     "ModelContextExecuteToolOptions",
     "ModelContextGetToolOptions",
-    "ModelContextRegisterToolOptions",
-    "ModelContextTool",
     "Modifiers Population Algorithm",
     "Module",
     "ModuleBody",
@@ -5930,6 +5928,7 @@
     "NativeFunctionAccessor",
     "Natural",
     "Natural Language",
+    "NaturalLanguageProperties",
     "Navigate To",
     "NavigateEvent",
     "NavigateEventInit",
@@ -8590,6 +8589,9 @@
     "ToolCancelEventInit",
     "ToolExecuteCallback",
     "ToolExecuteCallbackOptions",
+    "ToolManager",
+    "ToolManagerRegisterToolOptions",
+    "ToolManagerTool",
     "Tooltip attribute",
     "Top-level collections",
     "Torch",
@@ -14801,6 +14803,7 @@
     "finish()",
     "finished",
     "finished promise",
+    "finite math violation",
     "finite range",
     "fire a DND event",
     "fire a background fetch click event",
@@ -17689,7 +17692,6 @@
     "maybe collect network request body",
     "maybe collect network response body",
     "maybe show context menu",
-    "maybe update the last new painted area",
     "maybeReadFrame",
     "mc",
     "me",
@@ -17965,7 +17967,6 @@
     "mode",
     "model",
     "model content is available",
-    "model context",
     "model fit algorithm",
     "model renderer",
     "model resource loading is permitted",
@@ -18165,6 +18166,7 @@
     "natural dimensions of a cross-fade()",
     "natural end-point",
     "natural height",
+    "natural language properties",
     "natural resolution",
     "natural size",
     "natural width",
@@ -20140,6 +20142,8 @@
     "quads",
     "qualified name",
     "qualifiers",
+    "qualifies to be a view transition scope",
+    "qualify to be a view transition scope",
     "quality",
     "query",
     "query a permission",
@@ -23377,6 +23381,7 @@
     "tool execute steps",
     "tool execution error",
     "tool is exposed to an origin",
+    "tool manager",
     "tools",
     "top",
     "top accent attachment",
@@ -23807,6 +23812,7 @@
     "update speculation rules",
     "update style attribute for",
     "update text layout mode override",
+    "update the Container Timing Record",
     "update the assigned access key",
     "update the battery status and notify",
     "update the canvas size",
@@ -32355,11 +32361,18 @@
   ],
   "Container Timing Record": [
     "Container Timing Record",
+    "firstContentfulPaint",
+    "framePaintedRegion",
     "hasPendingChanges",
     "identifier",
-    "lastNewPaintedAreaElement",
+    "largestContentfulPaint",
+    "largestContentfulPaintCandidate",
+    "largestNewElement",
+    "largestNewElementImageRecord",
+    "largestNewElementNewArea",
+    "largestNewElementSize",
     "lastNewPaintedAreaPaintTimingInfo",
-    "lastNewPaintedAreaSize",
+    "latestEntry",
     "paintTimingInfo",
     "paintedRegion"
   ],
@@ -32370,11 +32383,10 @@
     "query"
   ],
   "ContainerTiming": [
-    "firstRenderTime",
+    "firstContentfulPaint",
     "identifier",
-    "intersectionRect",
-    "lastPaintedElement",
-    "renderTime",
+    "largestContentfulPaint",
+    "largestNewElementPaint",
     "rootElement",
     "size"
   ],
@@ -32472,6 +32484,25 @@
   ],
   "ContentVisibilityAutoStateChangedEventInit": [
     "skipped"
+  ],
+  "ContentfulPaint": [
+    "element",
+    "id",
+    "loadTime",
+    "naturalHeight",
+    "naturalWidth",
+    "size",
+    "toJSON()",
+    "url"
+  ],
+  "ContentfulPaintConcept": [
+    "element",
+    "id",
+    "loadTime",
+    "naturalHeight",
+    "naturalWidth",
+    "size",
+    "url"
   ],
   "ContextParams": [
     "context"
@@ -34671,6 +34702,7 @@
     "anchors",
     "applets",
     "associated ModelContext",
+    "associated ToolManager",
     "automatic beacon data mapping",
     "automatic beacons allowed",
     "base URL override",
@@ -45821,16 +45853,8 @@
     "executeTool(tool, inputObject, options)",
     "getTools()",
     "getTools(options)",
-    "internal context",
-    "ontoolactivated",
-    "ontoolcancel",
     "ontoolchange",
-    "registerTool(tool)",
-    "registerTool(tool, options)",
-    "toolactivated",
-    "toolcancel",
-    "toolchange",
-    "waitForToolsUntil(promise)"
+    "toolchange"
   ],
   "ModelContext/executeTool(tool)": [
     "inputObject",
@@ -45853,35 +45877,11 @@
   "ModelContext/getTools(options)": [
     "options"
   ],
-  "ModelContext/registerTool(tool)": [
-    "options",
-    "tool"
-  ],
-  "ModelContext/registerTool(tool, options)": [
-    "options",
-    "tool"
-  ],
-  "ModelContext/waitForToolsUntil(promise)": [
-    "promise"
-  ],
   "ModelContextExecuteToolOptions": [
     "signal"
   ],
   "ModelContextGetToolOptions": [
     "fromOrigins"
-  ],
-  "ModelContextRegisterToolOptions": [
-    "exposedTo",
-    "signal"
-  ],
-  "ModelContextTool": [
-    "annotations",
-    "description",
-    "execute",
-    "inputSchema",
-    "name",
-    "outputSchema",
-    "title"
   ],
   "Module": [
     "Module(bytes)",
@@ -46195,6 +46195,13 @@
   "NativeError": [
     "message",
     "name"
+  ],
+  "NaturalLanguageProperties": [
+    "annotations",
+    "description",
+    "inputSchema",
+    "outputSchema",
+    "title"
   ],
   "NavigateEvent": [
     "canIntercept",
@@ -47930,6 +47937,7 @@
     "copy secondary buffer",
     "eventCounts",
     "fire a buffer full event",
+    "getContainerTiming(element)",
     "getEntries()",
     "getEntriesByName()",
     "getEntriesByName(name)",
@@ -47971,6 +47979,9 @@
   "Performance/clearMeasures(measureName)": [
     "measureName"
   ],
+  "Performance/getContainerTiming(element)": [
+    "element"
+  ],
   "Performance/getEntriesByName(name)": [
     "name",
     "type"
@@ -48009,10 +48020,10 @@
     "maxSize"
   ],
   "PerformanceContainerTiming": [
-    "firstRenderTime",
+    "firstContentfulPaint",
     "identifier",
-    "intersectionRect",
-    "lastPaintedElement",
+    "largestContentfulPaint",
+    "largestNewElementPaint",
     "rootElement",
     "size",
     "toJSON()"
@@ -55535,6 +55546,37 @@
   "ToolExecuteCallbackOptions": [
     "signal"
   ],
+  "ToolManager": [
+    "associated Document",
+    "internal context",
+    "ontoolactivated",
+    "ontoolcancel",
+    "registerTool(tool)",
+    "registerTool(tool, options)",
+    "toolactivated",
+    "toolcancel",
+    "waitForToolsUntil(promise)"
+  ],
+  "ToolManager/registerTool(tool)": [
+    "options",
+    "tool"
+  ],
+  "ToolManager/registerTool(tool, options)": [
+    "options",
+    "tool"
+  ],
+  "ToolManager/waitForToolsUntil(promise)": [
+    "promise"
+  ],
+  "ToolManagerRegisterToolOptions": [
+    "exposedTo",
+    "signal"
+  ],
+  "ToolManagerTool": [
+    "execute",
+    "name",
+    "naturalLanguageProperties"
+  ],
   "Touch": [
     "altitudeAngle",
     "azimuthAngle",
@@ -57486,6 +57528,7 @@
   ],
   "ViewTransition": [
     "active types",
+    "captured root inner size",
     "finished",
     "finished promise",
     "initial snapshot containing block size",
@@ -58422,6 +58465,7 @@
     "statusbar",
     "stop()",
     "storage",
+    "toolManager",
     "toolbar",
     "top",
     "trusted type policy factory",
@@ -68750,12 +68794,6 @@
     "currently supports",
     "supports"
   ],
-  "model context": [
-    "local pending tool executions map",
-    "pending tool readiness count",
-    "tool map",
-    "unregister a tool"
-  ],
   "model/stagemode": [
     "none",
     "orbit"
@@ -68805,6 +68843,13 @@
   "munderover": [
     "accent",
     "accentunder"
+  ],
+  "natural language properties": [
+    "annotations",
+    "description",
+    "input schema",
+    "output schema",
+    "title"
   ],
   "navigable": [
     "[[ActivationBlockableElements]]",
@@ -70769,6 +70814,9 @@
     "flex-flow",
     "flex-visual",
     "grid-columns",
+    "grid-lanes-flow",
+    "grid-lanes-order",
+    "grid-lanes-track",
     "grid-order",
     "grid-rows",
     "normal",
@@ -74097,14 +74145,10 @@
     "token list"
   ],
   "tool definition": [
-    "annotations",
-    "description",
     "execute steps",
     "exposed origins",
-    "input schema",
     "name",
-    "output schema",
-    "title",
+    "natural language properties",
     "tool id"
   ],
   "tool execution error": [
@@ -74113,6 +74157,12 @@
     "tool not found",
     "tool rejected",
     "unserializable result"
+  ],
+  "tool manager": [
+    "local pending tool executions map",
+    "pending tool readiness count",
+    "tool map",
+    "unregister a tool"
   ],
   "top": [
     "<length>",
