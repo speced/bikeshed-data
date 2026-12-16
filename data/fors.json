@@ -11253,6 +11253,9 @@
     "browser.DownloadBehavior",
     "browser.DownloadBehaviorAllowed",
     "browser.DownloadBehaviorDenied",
+    "browser.FileDialogBehavior",
+    "browser.FileDialogBehaviorAccept",
+    "browser.FileDialogBehaviorDismiss",
     "browser.GetClientWindows",
     "browser.GetClientWindowsResult",
     "browser.GetUserContexts",
@@ -11266,6 +11269,9 @@
     "browser.SetDownloadBehavior",
     "browser.SetDownloadBehaviorParameters",
     "browser.SetDownloadBehaviorResult",
+    "browser.SetFileDialogBehavior",
+    "browser.SetFileDialogBehaviorParameters",
+    "browser.SetFileDialogBehaviorResult",
     "browser.UserContext",
     "browser.UserContextInfo",
     "browser_bound_map",
@@ -11888,6 +11894,7 @@
     "clock",
     "clockwise quad",
     "clone",
+    "clone a description",
     "clone a language model",
     "clone a node",
     "clone a policy container",
@@ -14679,6 +14686,8 @@
     "figure",
     "figure caption",
     "file",
+    "file dialog behavior configuration",
+    "file dialog behavior struct",
     "file entry",
     "file extension",
     "file field",
@@ -20392,6 +20401,7 @@
     "record pause duration",
     "record redemption timestamp",
     "record rendering time",
+    "record scoped root overflow clipping",
     "record snapshot",
     "record task end time",
     "record task start time",
@@ -43070,7 +43080,6 @@
     "element",
     "id",
     "loadTime",
-    "renderTime",
     "size",
     "toJSON()",
     "url"
@@ -47499,7 +47508,8 @@
   "PaintTimingMixin": [
     "paint timing info",
     "paintTime",
-    "presentationTime"
+    "presentationTime",
+    "renderTime"
   ],
   "PaintWorkletGlobalScope": [
     "devicePixelRatio",
@@ -48036,7 +48046,6 @@
     "loadTime",
     "naturalHeight",
     "naturalWidth",
-    "renderTime",
     "toJSON()",
     "url"
   ],
@@ -57781,7 +57790,8 @@
     "error"
   ],
   "WebDriver BiDi file picker options": [
-    "multiple"
+    "multiple",
+    "type"
   ],
   "WebDriver BiDi navigation status": [
     "downloadResponse",
@@ -62465,6 +62475,24 @@
     "\"denied\"",
     "denied"
   ],
+  "browser.FileDialogBehaviorAccept": [
+    "\"paths\"",
+    "\"type\"",
+    "paths",
+    "type"
+  ],
+  "browser.FileDialogBehaviorAccept/type": [
+    "\"accept\"",
+    "accept"
+  ],
+  "browser.FileDialogBehaviorDismiss": [
+    "\"type\"",
+    "type"
+  ],
+  "browser.FileDialogBehaviorDismiss/type": [
+    "\"dismiss\"",
+    "dismiss"
+  ],
   "browser.GetClientWindows": [
     "\"method\"",
     "\"params\"",
@@ -62535,6 +62563,22 @@
     "\"downloadBehavior\"",
     "\"userContexts\"",
     "downloadBehavior",
+    "userContexts"
+  ],
+  "browser.SetFileDialogBehavior": [
+    "\"method\"",
+    "\"params\"",
+    "method",
+    "params"
+  ],
+  "browser.SetFileDialogBehavior/method": [
+    "\"browser.setFileDialogBehavior\"",
+    "browser.setFileDialogBehavior"
+  ],
+  "browser.SetFileDialogBehaviorParameters": [
+    "\"fileDialogBehavior\"",
+    "\"userContexts\"",
+    "fileDialogBehavior",
     "userContexts"
   ],
   "browser.UserContextInfo": [
@@ -63504,9 +63548,12 @@
   ],
   "captured element": [
     "class list",
+    "clips overflow x",
+    "clips overflow y",
     "containing group name",
     "duplicate",
     "group animation name rule",
+    "group children overflow rule",
     "group keyframes",
     "group styles rule",
     "image animation name rule",
@@ -63759,6 +63806,7 @@
     "browser.getUserContexts",
     "browser.removeUserContext",
     "browser.setClientWindowState",
+    "browser.setFileDialogBehavior",
     "browsingContext.activate",
     "browsingContext.captureScreenshot",
     "browsingContext.close",
@@ -66088,6 +66136,10 @@
   ],
   "file": [
     "name"
+  ],
+  "file dialog behavior struct": [
+    "accepted",
+    "paths"
   ],
   "file entry": [
     "binary data",
