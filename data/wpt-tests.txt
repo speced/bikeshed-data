@@ -1,4 +1,4 @@
-sha: d86d515640bf6a6721575865ff112bab29da9952
+sha: ddae91d17efdf101774dc54dd75086b36b11d1c9
 crashtest FileAPI/blob/Blob-stream-byob-crash.html
 crashtest FileAPI/blob/Blob-stream-sync-xhr-crash.html
 crashtest accessibility/crashtests/activedescendant-crash.html
@@ -1345,12 +1345,14 @@ crashtest css/selectors/chrome-40257746-crash.html
 crashtest css/selectors/crashtests/chrome-bug-565742178.html
 crashtest css/selectors/crashtests/chrome-bug-594481666.html
 crashtest css/selectors/crashtests/empty-pseudo-with-first-line.html
+crashtest css/selectors/crashtests/has-sibling-shadow-root-crash.html
 crashtest css/selectors/eof-right-after-selector-crash.html
 crashtest css/selectors/eof-some-after-selector-crash.html
 crashtest css/selectors/has-nth-of-crash.html
 crashtest css/selectors/has-sibling-chrome-crash.html
 crashtest css/selectors/invalidation/crashtests/has-pseudoclass-only-crash.html
 crashtest css/selectors/invalidation/crashtests/nth-child-of-attribute-crash.html
+crashtest css/selectors/invalidation/has-custom-state-crash.html
 crashtest css/selectors/invalidation/has-nested-pseudo-001-crash.html
 crashtest css/selectors/invalidation/has-nested-pseudo-002-crash.html
 crashtest css/selectors/invalidation/has-nested-pseudo-003-crash.html
@@ -5683,6 +5685,8 @@ print-reftest css/css-tables/collapsed-border-fragmentation-002-print.html
 print-reftest css/css-tables/table-cell-percent-height-row-groups-print.html
 print-reftest css/css-tables/table-cell-percent-height-rowspan-fragmented-print.html
 print-reftest css/css-tables/table-continuation-border-model-crash-print.html
+print-reftest css/css-tables/table-header-after-filled-page-crash-print.html
+print-reftest css/css-tables/table-header-after-forced-break-crash-print.html
 print-reftest css/css-tables/tfoot-crash-print.html
 print-reftest css/css-values/viewport-page-print.html
 print-reftest css/css-values/viewport-units-001-print.html
@@ -13753,6 +13757,7 @@ reftest css/css-box/margin-trim/multicol-spanner-004.html
 reftest css/css-box/margin-trim/multicol-spanner-005.html
 reftest css/css-box/margin-trim/multicol-spanner-006.html
 reftest css/css-box/margin-trim/multicol-spanner-007.html
+reftest css/css-box/margin-trim/multicol-spanner-008.html
 reftest css/css-break/abspos-in-offset-relpos.html
 reftest css/css-break/abspos-in-opacity-000.html
 reftest css/css-break/abspos-in-opacity-001.html
@@ -23168,6 +23173,7 @@ reftest css/css-overflow/line-clamp/line-clamp-with-floats-014.html
 reftest css/css-overflow/line-clamp/line-clamp-with-floats-015.html
 reftest css/css-overflow/line-clamp/line-clamp-with-floats-016.html
 reftest css/css-overflow/line-clamp/line-clamp-with-floats-017.html
+reftest css/css-overflow/line-clamp/line-clamp-with-floats-018.html
 reftest css/css-overflow/line-clamp/line-clamp-with-popover-001.html
 reftest css/css-overflow/line-clamp/line-clamp-with-text-overflow-bidi-001.html
 reftest css/css-overflow/line-clamp/line-clamp-with-text-overflow-first-character-001.html
@@ -32106,6 +32112,7 @@ reftest css/selectors/focus-within-shadow-006.html
 reftest css/selectors/focus-within-shadow-007.html
 reftest css/selectors/focus-within-shadow-008.html
 reftest css/selectors/has-display-none-checked.html
+reftest css/selectors/has-featureless-mixed.html
 reftest css/selectors/has-style-sharing-001.html
 reftest css/selectors/has-style-sharing-002.html
 reftest css/selectors/has-style-sharing-003.html
@@ -38489,6 +38496,8 @@ testharness css/css-align/animation/column-gap-interpolation.html
 testharness css/css-align/animation/justify-no-interpolation.html
 testharness css/css-align/animation/row-gap-composition.html
 testharness css/css-align/animation/row-gap-interpolation.html
+testharness css/css-align/baseline-of-overflow-clip.html
+testharness css/css-align/baseline-of-scrollable-004.html
 testharness css/css-align/baseline-of-single-axis-scroll-container.html
 testharness css/css-align/baseline-rules/first-baseline-block-in-inline-001.html
 testharness css/css-align/baseline-rules/synthesized-baseline-flexbox-001.html
@@ -39014,6 +39023,8 @@ testharness css/css-animations/dialog-backdrop-animation.html
 testharness css/css-animations/display-contents-animates.html
 testharness css/css-animations/display-interpolation.html
 testharness css/css-animations/display-none-animation-finished.html
+testharness css/css-animations/display-none-base-style-cancels.tentative.html
+testharness css/css-animations/display-none-cancels-finished-animation.tentative.html
 testharness css/css-animations/display-none-dont-cancel-pseudo.tentative.html
 testharness css/css-animations/display-none-dont-cancel.tentative.html
 testharness css/css-animations/display-none-prevents-starting-in-subtree.html
@@ -39506,6 +39517,7 @@ testharness css/css-cascade/scope-pseudo-element-matching.html
 testharness css/css-cascade/scope-rule-attr-with-colons.html
 testharness css/css-cascade/scope-shadow-host-outer-and-inner-scope.html
 testharness css/css-cascade/scope-shadow.html
+testharness css/css-cascade/scope-sheet-invalidation.html
 testharness css/css-cascade/scope-specificity.html
 testharness css/css-cascade/scope-start-mixed-case-type-selector.html
 testharness css/css-cascade/scope-starting-style.html
@@ -39915,6 +39927,7 @@ testharness css/css-contain/content-visibility/content-visibility-animation-with
 testharness css/css-contain/content-visibility/content-visibility-animation-with-scroll-timeline-in-hidden-subtree.html
 testharness css/css-contain/content-visibility/content-visibility-auto-first-observation-immediate.html
 testharness css/css-contain/content-visibility/content-visibility-auto-focus-node-moves.html
+testharness css/css-contain/content-visibility/content-visibility-auto-in-cross-origin-iframe.sub.html
 testharness css/css-contain/content-visibility/content-visibility-auto-parent-resize-simplified-layout.html
 testharness css/css-contain/content-visibility/content-visibility-auto-relevancy-updates.html
 testharness css/css-contain/content-visibility/content-visibility-auto-state-changed-first-observation.html
@@ -40842,6 +40855,7 @@ testharness css/css-grid/alignment/grid-align-baseline-001.html
 testharness css/css-grid/alignment/grid-align-baseline-002.html
 testharness css/css-grid/alignment/grid-align-baseline-003.html
 testharness css/css-grid/alignment/grid-align-baseline-004.html
+testharness css/css-grid/alignment/grid-align-baseline-dynamic-resize-001.html
 testharness css/css-grid/alignment/grid-align-baseline-fieldset-001.html
 testharness css/css-grid/alignment/grid-align-baseline-fieldset-002.html
 testharness css/css-grid/alignment/grid-align-baseline-fieldset-003.html
@@ -42480,12 +42494,14 @@ testharness css/css-position/position-relative-016.html
 testharness css/css-position/position-relative-aspect-ratio-001.html
 testharness css/css-position/position-relative-aspect-ratio-002.html
 testharness css/css-position/position-relative-dynamic-percentage-inset-auto-height.html
+testharness css/css-position/position-relative-float-clearance-dynamic.html
 testharness css/css-position/position-sticky-dynamic-ancestor-001.html
 testharness css/css-position/static-position/inline-containing-block-with-border.html
 testharness css/css-position/static-position/static-position-through-absolute-in-inline-containing-block.html
 testharness css/css-position/sticky-dialog.html
 testharness css/css-position/sticky/position-sticky-block-in-sticky-inline.html
 testharness css/css-position/sticky/position-sticky-bottom.html
+testharness css/css-position/sticky/position-sticky-float-clearance-dynamic.html
 testharness css/css-position/sticky/position-sticky-get-bounding-client-rect.html
 testharness css/css-position/sticky/position-sticky-horizontal-rtl-overconstrained.html
 testharness css/css-position/sticky/position-sticky-inflow-position.html
@@ -43318,6 +43334,7 @@ testharness css/css-sizing/aspect-ratio-affects-container-width-when-height-chan
 testharness css/css-sizing/aspect-ratio/abspos-aspect-ratio-border.html
 testharness css/css-sizing/aspect-ratio/abspos-intrinsic-block-size.html
 testharness css/css-sizing/aspect-ratio/aspect-ratio-automatic-minimum.html
+testharness css/css-sizing/aspect-ratio/aspect-ratio-minimum-size-overflow-clip.html
 testharness css/css-sizing/aspect-ratio/aspect-ratio-minimum-size-single-axis-scroll-container.html
 testharness css/css-sizing/aspect-ratio/box-sizing-aspect-ratio-positioned.html
 testharness css/css-sizing/aspect-ratio/box-sizing-dimensions.html
@@ -44291,6 +44308,8 @@ testharness css/css-transitions/currentcolor-animation-001.html
 testharness css/css-transitions/currentcolor-interrupted-transition.html
 testharness css/css-transitions/custom-property-and-allow-discrete.html
 testharness css/css-transitions/disconnected-element-001.html
+testharness css/css-transitions/display-none-cancels-finished-transition.tentative.html
+testharness css/css-transitions/display-none-exit-transition-not-cancelled.tentative.html
 testharness css/css-transitions/display-none-no-animations.html
 testharness css/css-transitions/display-none-transition-finished.html
 testharness css/css-transitions/dynamic-root-element.html
@@ -44310,6 +44329,7 @@ testharness css/css-transitions/inert-while-transitioning-to-display-none.html
 testharness css/css-transitions/inherit-height-transition.html
 testharness css/css-transitions/inheritance.html
 testharness css/css-transitions/no-transition-for-unchanged-pointer-valued-properties.html
+testharness css/css-transitions/no-transition-from-css-animations.html
 testharness css/css-transitions/non-rendered-element-001.html
 testharness css/css-transitions/non-rendered-element-002.html
 testharness css/css-transitions/non-rendered-element-004.tentative.html
@@ -45573,6 +45593,7 @@ testharness css/cssom-view/cssom-geometryutils-convertPointFromNode.html
 testharness css/cssom-view/cssom-geometryutils-convertQuadFromNode.html
 testharness css/cssom-view/cssom-geometryutils-convertRectFromNode.html
 testharness css/cssom-view/cssom-geometryutils-cross-origin-path.https.html
+testharness css/cssom-view/cssom-geometryutils-document-domain.html
 testharness css/cssom-view/cssom-geometryutils-element-types.html
 testharness css/cssom-view/cssom-geometryutils-fragmentation.html
 testharness css/cssom-view/cssom-geometryutils-getBoxQuads-options.html
@@ -48442,6 +48463,7 @@ testharness encoding/legacy-mb-tchinese/big5/big5-encode-href-errors-misc.html
 testharness encoding/legacy-mb-tchinese/big5/big5-encode-href.html
 testharness encoding/remove-only-one-bom.html
 testharness encoding/replacement-encodings.any.js
+testharness encoding/sharedarraybuffer-chunk-boundaries.https.html
 testharness encoding/sharedarraybuffer.https.html
 testharness encoding/single-byte-decoder-iframe.window.js
 testharness encoding/single-byte-decoder.any.js
@@ -49830,6 +49852,7 @@ testharness html/browsers/browsing-the-web/navigating-across-documents/refresh/j
 testharness html/browsers/browsing-the-web/navigating-across-documents/refresh/navigate.window.js
 testharness html/browsers/browsing-the-web/navigating-across-documents/refresh/same-document-refresh.html
 testharness html/browsers/browsing-the-web/navigating-across-documents/refresh/subresource.any.js
+testharness html/browsers/browsing-the-web/navigating-across-documents/reload-vs-form-submission-timing.tentative.html
 testharness html/browsers/browsing-the-web/navigating-across-documents/replace-before-load/a-click-during-load.html
 testharness html/browsers/browsing-the-web/navigating-across-documents/replace-before-load/a-click-during-pageshow.html
 testharness html/browsers/browsing-the-web/navigating-across-documents/replace-before-load/a-click.html
@@ -61228,6 +61251,7 @@ testharness pointerevents/pointerevent_touch-action-span-none-test_touch.html
 testharness pointerevents/pointerevent_touch-action-svg-none-test_touch.html
 testharness pointerevents/pointerevent_touch-action-table-none-test_touch.html
 testharness pointerevents/pointerevent_touch-action-verification.html
+testharness pointerevents/pointerevent_touch-action-visibility_touch.html
 testharness pointerevents/pointerevent_touch-adjustment_click_target.html
 testharness pointerevents/pointerevent_touch-propagates-when-target-is-video_touch.html
 testharness pointerevents/pointerlock/pointerevent_coordinates_when_locked.html
@@ -61327,6 +61351,7 @@ testharness preload/preload-time-to-fetch.https.html
 testharness preload/preload-type-match.html
 testharness preload/preload-with-type.html
 testharness preload/preload-with-unsupported-type.html
+testharness preload/preload-xhr-redirect.html
 testharness preload/preload-xhr.html
 testharness preload/reflected-as-value.html
 testharness preload/single-download-late-used-preload.html
@@ -63153,6 +63178,7 @@ testharness sanitizer-api/sethtml-quirks-mode.html
 testharness sanitizer-api/sethtml-replace-with-children.html
 testharness sanitizer-api/sethtml-safety.html
 testharness sanitizer-api/sethtml-scoped-custom-element-registry.html
+testharness sanitizer-api/sethtml-template-contents-no-upgrade.html
 testharness sanitizer-api/sethtml-tree-construction.html
 testharness sanitizer-api/sethtml-with-custom-elements.html
 testharness sanitizer-api/sethtml-with-declarative-shadow-root.html
@@ -63269,6 +63295,7 @@ testharness scroll-animations/animation-trigger/animation-trigger-animation-targ
 testharness scroll-animations/animation-trigger/animation-trigger-calc-with-zoom.tentative.html
 testharness scroll-animations/animation-trigger/animation-trigger-cancel.tentative.html
 testharness scroll-animations/animation-trigger/animation-trigger-disarmed-by-apis.tentative.html
+testharness scroll-animations/animation-trigger/animation-trigger-held-at-start-events.tentative.html
 testharness scroll-animations/animation-trigger/animation-trigger-late-attached-timeline.tentative.html
 testharness scroll-animations/animation-trigger/animation-trigger-multiple-animations.tentative.html
 testharness scroll-animations/animation-trigger/animation-trigger-multiple-triggers.tentative.html
