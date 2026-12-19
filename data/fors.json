@@ -5805,7 +5805,6 @@
     "MockCapturePromptResultConfiguration",
     "MockMicrophoneConfiguration",
     "ModelContext",
-    "ModelContextExecuteToolOptions",
     "ModelContextGetToolOptions",
     "Modifiers Population Algorithm",
     "Module",
@@ -8587,6 +8586,7 @@
     "ToolCancelEventInit",
     "ToolExecuteCallback",
     "ToolExecuteCallbackOptions",
+    "ToolExecuteOptions",
     "ToolManager",
     "ToolManagerRegisterToolOptions",
     "ToolManagerTool",
@@ -45869,37 +45869,16 @@
   ],
   "ModelContext": [
     "associated Document",
-    "executeTool(tool)",
-    "executeTool(tool, inputObject)",
-    "executeTool(tool, inputObject, options)",
     "getTools()",
     "getTools(options)",
     "ontoolchange",
     "toolchange"
-  ],
-  "ModelContext/executeTool(tool)": [
-    "inputObject",
-    "options",
-    "tool"
-  ],
-  "ModelContext/executeTool(tool, inputObject)": [
-    "inputObject",
-    "options",
-    "tool"
-  ],
-  "ModelContext/executeTool(tool, inputObject, options)": [
-    "inputObject",
-    "options",
-    "tool"
   ],
   "ModelContext/getTools()": [
     "options"
   ],
   "ModelContext/getTools(options)": [
     "options"
-  ],
-  "ModelContextExecuteToolOptions": [
-    "signal"
   ],
   "ModelContextGetToolOptions": [
     "fromOrigins"
@@ -55492,6 +55471,9 @@
   "Tool": [
     "annotations",
     "description",
+    "execute()",
+    "execute(inputObject)",
+    "execute(inputObject, options)",
     "input schema",
     "inputSchema",
     "name",
@@ -55501,6 +55483,18 @@
     "source",
     "title",
     "tool id"
+  ],
+  "Tool/execute()": [
+    "inputObject",
+    "options"
+  ],
+  "Tool/execute(inputObject)": [
+    "inputObject",
+    "options"
+  ],
+  "Tool/execute(inputObject, options)": [
+    "inputObject",
+    "options"
   ],
   "ToolActivatedEvent": [
     "ToolActivatedEvent(type)",
@@ -55565,6 +55559,9 @@
     "options"
   ],
   "ToolExecuteCallbackOptions": [
+    "signal"
+  ],
+  "ToolExecuteOptions": [
     "signal"
   ],
   "ToolManager": [
@@ -61081,6 +61078,7 @@
   ],
   "animation-range-center": [
     "<timeline-range-center-subject> <length-percentage>?",
+    "<timeline-range-name> <length-percentage>?",
     "normal"
   ],
   "animation-range-end": [
