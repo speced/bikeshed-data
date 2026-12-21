@@ -1,4 +1,4 @@
-sha: 9eaea202c51043e5d77ed1e7f5916f5090d2f6d9
+sha: 9916a2c700cbfefe6321b85cc2cc9417da1e474a
 crashtest FileAPI/blob/Blob-stream-byob-crash.html
 crashtest FileAPI/blob/Blob-stream-sync-xhr-crash.html
 crashtest accessibility/crashtests/activedescendant-crash.html
@@ -1287,6 +1287,7 @@ crashtest css/css-writing-modes/crashtests/orthogonal-percent-height-multicol-cr
 crashtest css/css-writing-modes/crashtests/orthogonal-scroll-percent-height-crash.html
 crashtest css/css-writing-modes/crashtests/orthogonal-table-in-flex-crash.html
 crashtest css/css-writing-modes/crashtests/table-root-direction-propagation-crash.html
+crashtest css/css-writing-modes/crashtests/text-combine-upright-br-float-recalc-crash.html
 crashtest css/css-writing-modes/crashtests/unicode-bidi-select-crash.html
 crashtest css/css-writing-modes/crashtests/wm-body-propagation-crash.html
 crashtest css/css-writing-modes/crashtests/wm-propagation-body-inline-position-try-crash.html
@@ -1629,6 +1630,8 @@ crashtest html/canvas/element/manual/draw-element-image/onpaint-scroll-crash.ten
 crashtest html/canvas/element/manual/draw-element-image/position-anchor-crash.tentative.html
 crashtest html/canvas/element/manual/draw-element-image/ruby-canvas-crash.tentative.html
 crashtest html/canvas/element/manual/draw-element-image/scroller-crash.tentative.html
+crashtest html/canvas/element/manual/drawing-images-to-the-canvas/drawimage_svg_image_huge_natural_size-001-crash.html
+crashtest html/canvas/element/manual/drawing-images-to-the-canvas/drawimage_svg_image_huge_natural_size-002-crash.html
 crashtest html/canvas/element/manual/drawing-paths-to-the-canvas/fill-path-with-uninvertible-transform-crash.html
 crashtest html/canvas/element/manual/filters/svg-filter-crash.html
 crashtest html/canvas/element/manual/wide-gamut-canvas/imagedata-no-color-settings-crash.html
@@ -1747,6 +1750,7 @@ crashtest html/semantics/forms/the-select-element/customizable-select/select-opt
 crashtest html/semantics/forms/the-select-element/customizable-select/selected-option-parser-crash.html
 crashtest html/semantics/forms/the-select-element/customizable-select/selectedcontent-in-option-crash.html
 crashtest html/semantics/forms/the-select-element/multiple-pickers-crash.html
+crashtest html/semantics/forms/the-select-element/optgroup-without-label-text-transform-capitalize-crash.html
 crashtest html/semantics/forms/the-select-element/option-fieldset-disabled-crash.html
 crashtest html/semantics/forms/the-select-element/select-add-optgroup-before-argument-is-select-crash.html
 crashtest html/semantics/forms/the-select-element/select-add-option-crash.html
@@ -2180,6 +2184,7 @@ crashtest svg/types/scripted/svglength-value-access-when-in-detached-document-cr
 crashtest touch-events/touch-action-document-crash.html
 crashtest trusted-types/navigate-to-javascript-url-007-crash.html
 crashtest uievents/mouse/crashtests/retrieve_coords_after_moving_target_outside_subdoc_and_hide_the_subdoc.html
+crashtest urlpattern/urlpattern-worker-shutdown-crash.html
 crashtest web-animations/animation-model/keyframe-effects/effect-in-removed-iframe-crash.html
 crashtest web-animations/animation-model/keyframe-effects/effect-on-marquee-parent-crash.html
 crashtest web-animations/crashtests/animate-shorthand-var.html
@@ -2249,6 +2254,7 @@ crashtest webgl/resize-larger-than-usize-crash.html
 crashtest webmcp/imperative/abort-signal-after-iframe-removal-crash.https.html
 crashtest webmcp/imperative/cancel-reentrancy-crash.https.html
 crashtest webmcp/imperative/executeTool-same-document-navigation-crash.https.html
+crashtest webmcp/imperative/executeTool-tool-execution-error-detach-crash.https.html
 crashtest webmcp/imperative/register-tool-input-schema-removes-iframe-crash.https.html
 crashtest webmcp/imperative/wait-for-tools-until-detach-crash.https.html
 crashtest webtransport/bidirectional-cancel-crash.https.html
@@ -38002,6 +38008,7 @@ testharness content-security-policy/script-src/worker-function-function-blocked.
 testharness content-security-policy/script-src/worker-importscripts.sub.html
 testharness content-security-policy/script-src/worker-script-src.sub.html
 testharness content-security-policy/script-src/worker-set-timeout.sub.html
+testharness content-security-policy/securitypolicyviolation/blocked-redirect-of-sync-xhr-should-report-document-url.sub.html
 testharness content-security-policy/securitypolicyviolation/blockeduri-eval.html
 testharness content-security-policy/securitypolicyviolation/blockeduri-inline.html
 testharness content-security-policy/securitypolicyviolation/blockeduri-ws-wss-scheme.html
@@ -39709,6 +39716,7 @@ testharness css/css-conditional/at-media-matches-002.html
 testharness css/css-conditional/at-supports-at-rule-serialization.html
 testharness css/css-conditional/at-supports-matches.html
 testharness css/css-conditional/at-supports-named-feature-001.html
+testharness css/css-conditional/at-supports-named-feature-002.html
 testharness css/css-conditional/at-supports-whitespace.html
 testharness css/css-conditional/container-queries-basic.html
 testharness css/css-conditional/container-queries/animation-container-size.html
@@ -39824,6 +39832,7 @@ testharness css/css-conditional/container-queries/pseudo-elements-013.html
 testharness css/css-conditional/container-queries/query-container-name-dynamic.html
 testharness css/css-conditional/container-queries/query-container-name.html
 testharness css/css-conditional/container-queries/query-content-box.html
+testharness css/css-conditional/container-queries/query-evaluation-style-range-negative.html
 testharness css/css-conditional/container-queries/query-evaluation-style.html
 testharness css/css-conditional/container-queries/query-evaluation.html
 testharness css/css-conditional/container-queries/query-style-color-powerless.html
@@ -45831,6 +45840,7 @@ testharness css/cssom-view/scrollIntoView-multiple-nested.html
 testharness css/cssom-view/scrollIntoView-multiple.html
 testharness css/cssom-view/scrollIntoView-nearest-oversized-element.html
 testharness css/cssom-view/scrollIntoView-nearest-visible-element.html
+testharness css/cssom-view/scrollIntoView-nested-scroller-partially-clipped-target.html
 testharness css/cssom-view/scrollIntoView-root-overflow-clip.html
 testharness css/cssom-view/scrollIntoView-scrollMargin.html
 testharness css/cssom-view/scrollIntoView-scrollPadding.html
@@ -49221,6 +49231,7 @@ testharness fetch/fetch-later/permissions-policy/deferred-fetch-default-permissi
 testharness fetch/fetch-later/permissions-policy/deferred-fetch-supported-by-permissions-policy.window.js
 testharness fetch/fetch-later/policies/csp-allowed.https.window.js
 testharness fetch/fetch-later/policies/csp-blocked.https.window.js
+testharness fetch/fetch-later/policies/csp-redirect-to-blocked-should-report-document-url.https.window.js
 testharness fetch/fetch-later/policies/csp-redirect-to-blocked.https.window.js
 testharness fetch/fetch-later/quota/accumulated-oversized-payload.https.window.js
 testharness fetch/fetch-later/quota/cross-origin-iframe/accumulated-oversized-payload.https.window.js
@@ -51344,6 +51355,7 @@ testharness html/canvas/element/manual/drawing-images-to-the-canvas/drawimage_cr
 testharness html/canvas/element/manual/drawing-images-to-the-canvas/drawimage_html_image.html
 testharness html/canvas/element/manual/drawing-images-to-the-canvas/drawimage_svg_image_1.html
 testharness html/canvas/element/manual/drawing-images-to-the-canvas/drawimage_svg_image_element_view_fragment.html
+testharness html/canvas/element/manual/drawing-images-to-the-canvas/drawimage_svg_image_no_natural_size.html
 testharness html/canvas/element/manual/drawing-images-to-the-canvas/drawimage_svg_image_nonuniform_scale.html
 testharness html/canvas/element/manual/drawing-images-to-the-canvas/drawimage_svg_image_view_fragment.html
 testharness html/canvas/element/manual/drawing-images-to-the-canvas/drawimage_svg_image_with_foreign_object_does_not_taint.html
@@ -58515,6 +58527,7 @@ testharness inert/inert-node-is-unfocusable.html
 testharness inert/inert-node-is-unselectable.html
 testharness inert/inert-on-non-html.html
 testharness inert/inert-on-slots.html
+testharness inert/inert-propagation-to-styled-descendants.html
 testharness inert/inert-pseudo-element-hittest.html
 testharness inert/inert-resize-handle.html
 testharness inert/inert-scrollbar-hittest.html
@@ -61380,6 +61393,7 @@ testharness preload/prefetch-load-event.html
 testharness preload/prefetch-time-to-fetch.https.html
 testharness preload/prefetch-types.https.html
 testharness preload/preload-connect-to-doc.html
+testharness preload/preload-crossorigin-fetch.sub.html
 testharness preload/preload-csp.sub.html
 testharness preload/preload-default-csp.sub.html
 testharness preload/preload-dynamic-csp.html
@@ -65057,6 +65071,7 @@ testharness subresource-integrity/integrity-policy/blocked-url-redirect.https.ht
 testharness subresource-integrity/integrity-policy/blocked-url-service-worker.https.html
 testharness subresource-integrity/integrity-policy/parsing.html
 testharness subresource-integrity/integrity-policy/preload-script-with-integrity.https.html
+testharness subresource-integrity/integrity-policy/script-import-map.https.html
 testharness subresource-integrity/integrity-policy/script.https.html
 testharness subresource-integrity/integrity-policy/style.https.html
 testharness subresource-integrity/integrity-policy/tentative/signature.https.html
@@ -67888,6 +67903,8 @@ testharness webmcp/imperative/executeTool-reentrant-cancellation.https.html
 testharness webmcp/imperative/executeTool-signal-cross-origin.https.html
 testharness webmcp/imperative/executeTool-target-detachment.https.html
 testharness webmcp/imperative/executeTool-target-navigation.https.html
+testharness webmcp/imperative/executeTool-tool-execution-error-cross-origin.tentative.https.html
+testharness webmcp/imperative/executeTool-tool-execution-error.tentative.https.html
 testharness webmcp/imperative/executeTool-unregister-resolution-race.https.html
 testharness webmcp/imperative/exposedTo-cross-origin-child.https.html
 testharness webmcp/imperative/exposedTo-defaults-cross-origin.https.html
