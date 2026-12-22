@@ -1,4 +1,4 @@
-sha: 595659f65b9732f71096e7552e8a48ede484eab6
+sha: b1222c3a32a4ae108cda67f9b75399f28a88094f
 crashtest FileAPI/blob/Blob-stream-byob-crash.html
 crashtest FileAPI/blob/Blob-stream-sync-xhr-crash.html
 crashtest accessibility/crashtests/activedescendant-crash.html
@@ -989,6 +989,7 @@ crashtest css/css-pseudo/first-line-first-letter-insert-crash.html
 crashtest css/css-pseudo/first-line-float-mapped-attribute-crash.html
 crashtest css/css-pseudo/first-line-inherited-transition-crash.html
 crashtest css/css-pseudo/first-line-input-image-crash.html
+crashtest css/css-pseudo/first-line-remove-focused-input-crash.html
 crashtest css/css-pseudo/first-line-select-crash.html
 crashtest css/css-pseudo/get-computed-style-crash.html
 crashtest css/css-pseudo/highlight-painting-005-crash.html
@@ -2257,6 +2258,7 @@ crashtest webmcp/imperative/executeTool-same-document-navigation-crash.https.htm
 crashtest webmcp/imperative/executeTool-tool-execution-error-detach-crash.https.html
 crashtest webmcp/imperative/register-tool-input-schema-removes-iframe-crash.https.html
 crashtest webmcp/imperative/wait-for-tools-until-detach-crash.https.html
+crashtest webmcp/tool-source/tool-execute-detach-during-result-serialization-crash.https.html
 crashtest webtransport/bidirectional-cancel-crash.https.html
 crashtest xml/custom-element-microtask-detach-crash.html
 crashtest xml/template-adopted-into-detached-doc-crash.html
@@ -25673,6 +25675,7 @@ reftest css/css-tables/table-intrinsic-size-001.html
 reftest css/css-tables/table-intrinsic-size-002.html
 reftest css/css-tables/table-intrinsic-size-003.html
 reftest css/css-tables/table-intrinsic-size-004.html
+reftest css/css-tables/table-opacity-caption.html
 reftest css/css-tables/table-row-group-color-inheritance-001.html
 reftest css/css-tables/table-row-group-nested-anonymous-001.html
 reftest css/css-tables/table_grid_size_col_colspan.html
@@ -39103,6 +39106,7 @@ testharness css/css-animations/dialog-animation.html
 testharness css/css-animations/dialog-backdrop-animation.html
 testharness css/css-animations/display-contents-animates.html
 testharness css/css-animations/display-interpolation.html
+testharness css/css-animations/display-none-ancestor-does-not-cancel-subframe-animations.html
 testharness css/css-animations/display-none-animation-finished.html
 testharness css/css-animations/display-none-base-style-cancels.tentative.html
 testharness css/css-animations/display-none-cancels-finished-animation.tentative.html
@@ -39289,6 +39293,7 @@ testharness css/css-borders/border-shape/border-shape-hover-overflow-clip-childr
 testharness css/css-borders/border-shape/border-shape-ignore-radius-computed.html
 testharness css/css-borders/border-shape/border-shape-overflow-clip-margin-hit-test-ref-boxes.html
 testharness css/css-borders/border-shape/border-shape-overflow-clip-margin-hit-test.html
+testharness css/css-borders/border-shape/border-shape-overflow-hidden-child-hit-test.html
 testharness css/css-borders/border-shape/border-shape-replaced-hit-test.html
 testharness css/css-borders/border-shape/border-shape-scrollable-overflow-viewport.html
 testharness css/css-borders/border-shape/border-shape-scrollable-overflow.html
@@ -44095,6 +44100,7 @@ testharness css/css-text/overflow-wrap/overflow-wrap-break-word-keep-all-001.htm
 testharness css/css-text/overflow-wrap/overflow-wrap-break-word-nowrap-span-001.html
 testharness css/css-text/overflow-wrap/overflow-wrap-break-word-span-002.html
 testharness css/css-text/overflow-wrap/overflow-wrap-break-word-white-space-crash-002.html
+testharness css/css-text/overflow-wrap/overflow-wrap-hyphens-001.html
 testharness css/css-text/overflow-wrap/word-wrap-alias.html
 testharness css/css-text/parsing/hanging-punctuation-invalid.html
 testharness css/css-text/parsing/hanging-punctuation-valid.html
@@ -45566,6 +45572,7 @@ testharness css/css-viewport/zoom/translate-zoom-anim-computed.html
 testharness css/css-viewport/zoom/widget.html
 testharness css/css-viewport/zoom/word-spacing-inherited-computed.html
 testharness css/css-viewport/zoom/zoom-computed-with-same-effective-zoom.html
+testharness css/css-viewport/zoom/zoom-font-relative-units-own-font.html
 testharness css/css-viewport/zoom/zoom-iframe-dynamic.html
 testharness css/css-viewport/zoom/zoom-with-sign-function.html
 testharness css/css-will-change/inheritance.html
@@ -45998,6 +46005,7 @@ testharness css/cssom/computed-style-002.html
 testharness css/cssom/computed-style-003.html
 testharness css/cssom/computed-style-004.html
 testharness css/cssom/computed-style-005.html
+testharness css/cssom/computed-style-in-subframe-reflects-owner-document.html
 testharness css/cssom/computed-style-set-property.html
 testharness css/cssom/css-rule-selector-text.html
 testharness css/cssom/css-style-attr-decl-block.html
@@ -55190,6 +55198,10 @@ testharness html/rendering/replaced-elements/attributes-for-embedded-content-and
 testharness html/rendering/replaced-elements/attributes-for-embedded-content-and-images/video-aspect-ratio.html
 testharness html/rendering/replaced-elements/attributes-for-embedded-content-and-images/video-intrinsic-width-height.html
 testharness html/rendering/replaced-elements/embedded-content/audio-controls-intrinsic-size.html
+testharness html/rendering/replaced-elements/embedded-content/iframe-display-animated-to-none-content-not-laid-out.html
+testharness html/rendering/replaced-elements/embedded-content/iframe-display-none-content-not-laid-out-while-parent-restyles.html
+testharness html/rendering/replaced-elements/embedded-content/iframe-display-none-content-not-laid-out.html
+testharness html/rendering/replaced-elements/embedded-content/iframe-display-none-preserves-content-scroll-offset.tentative.html
 testharness html/rendering/replaced-elements/embedded-content/iframe-frameborder.html
 testharness html/rendering/replaced-elements/embedded-content/video-controls-stacking-hit-test.html
 testharness html/rendering/replaced-elements/embedded-content/video-stacking-hit-test.html
@@ -55296,6 +55308,7 @@ testharness html/semantics/document-metadata/the-link-element/stylesheet-encodin
 testharness html/semantics/document-metadata/the-link-element/stylesheet-media-change-no-fetch.html
 testharness html/semantics/document-metadata/the-link-element/stylesheet-non-OK-status.html
 testharness html/semantics/document-metadata/the-link-element/stylesheet-not-removed-until-next-stylesheet-loads.html
+testharness html/semantics/document-metadata/the-link-element/stylesheet-should-use-the-extracted-mime-type.tentative.html
 testharness html/semantics/document-metadata/the-link-element/tentative/module-stylesheet-atomic-move.html
 testharness html/semantics/document-metadata/the-link-element/tentative/module-stylesheet-basic.html
 testharness html/semantics/document-metadata/the-link-element/tentative/module-stylesheet-cache-lifetime.html
@@ -55847,6 +55860,8 @@ testharness html/semantics/embedded-content/the-iframe-element/historical.html
 testharness html/semantics/embedded-content/the-iframe-element/iframe-allow.html
 testharness html/semantics/embedded-content/the-iframe-element/iframe-allowfullscreen.html
 testharness html/semantics/embedded-content/the-iframe-element/iframe-append-to-child-document.html
+testharness html/semantics/embedded-content/the-iframe-element/iframe-display-none-content-stays-editable.html
+testharness html/semantics/embedded-content/the-iframe-element/iframe-display-none-still-loads-images.html
 testharness html/semantics/embedded-content/the-iframe-element/iframe-display-none-with-object.html
 testharness html/semantics/embedded-content/the-iframe-element/iframe-error-status-fires-load.html
 testharness html/semantics/embedded-content/the-iframe-element/iframe-first-load-canceled-second-load-blank.html
@@ -59717,6 +59732,7 @@ testharness mediacapture-streams/MediaStreamTrack-MediaElement-disabled-audio-is
 testharness mediacapture-streams/MediaStreamTrack-MediaElement-disabled-video-is-black.https.html
 testharness mediacapture-streams/MediaStreamTrack-applyConstraints.https.html
 testharness mediacapture-streams/MediaStreamTrack-getCapabilities.https.html
+testharness mediacapture-streams/MediaStreamTrack-getConstraints.https.html
 testharness mediacapture-streams/MediaStreamTrack-getSettings-ended.https.html
 testharness mediacapture-streams/MediaStreamTrack-getSettings.https.html
 testharness mediacapture-streams/MediaStreamTrack-id.https.html
@@ -63309,6 +63325,7 @@ testharness screen-capture/getallscreensmedia-exposure.tentative.https.window.js
 testharness screen-capture/getdisplaymedia-after-discard.https.html
 testharness screen-capture/getdisplaymedia-capture-controller.https.window.js
 testharness screen-capture/getdisplaymedia-framerate.https.html
+testharness screen-capture/getdisplaymedia-getconstraints.https.html
 testharness screen-capture/getdisplaymedia-restrictOwnAudio.https.html
 testharness screen-capture/getdisplaymedia-settings.https.html
 testharness screen-capture/getdisplaymedia.https.html
@@ -63560,7 +63577,10 @@ testharness scroll-animations/view-timelines/get-keyframes-with-timeline-offset.
 testharness scroll-animations/view-timelines/inline-subject.html
 testharness scroll-animations/view-timelines/inline-view-timeline-current-time.tentative.html
 testharness scroll-animations/view-timelines/intermediate-transform.html
+testharness scroll-animations/view-timelines/sticky/view-timeline-sticky-contain-stuck-interval.html
 testharness scroll-animations/view-timelines/sticky/view-timeline-sticky-containing-block-clamp.html
+testharness scroll-animations/view-timelines/sticky/view-timeline-sticky-inset.html
+testharness scroll-animations/view-timelines/sticky/view-timeline-sticky-nested.tentative.html
 testharness scroll-animations/view-timelines/sticky/view-timeline-sticky-offscreen-1.html
 testharness scroll-animations/view-timelines/sticky/view-timeline-sticky-offscreen-2.html
 testharness scroll-animations/view-timelines/sticky/view-timeline-sticky-offscreen-3.html
@@ -63569,6 +63589,8 @@ testharness scroll-animations/view-timelines/sticky/view-timeline-sticky-offscre
 testharness scroll-animations/view-timelines/sticky/view-timeline-sticky-offscreen-6.html
 testharness scroll-animations/view-timelines/sticky/view-timeline-sticky-offscreen-7.html
 testharness scroll-animations/view-timelines/sticky/view-timeline-sticky-orthogonal-axis-only.html
+testharness scroll-animations/view-timelines/sticky/view-timeline-sticky-rtl.html
+testharness scroll-animations/view-timelines/sticky/view-timeline-sticky-vertical-rl.html
 testharness scroll-animations/view-timelines/sticky/view-timeline-sticky-zero-size-subject.tentative.html
 testharness scroll-animations/view-timelines/svg-graphics-element-001.html
 testharness scroll-animations/view-timelines/svg-graphics-element-002.html
@@ -65739,6 +65761,9 @@ testharness svg/struct/scripted/element-metadata.html
 testharness svg/struct/scripted/element-switch.html
 testharness svg/struct/scripted/element-symbol.html
 testharness svg/struct/scripted/element.html
+testharness svg/struct/scripted/requiredExtensions-clear.html
+testharness svg/struct/scripted/requiredExtensions-empty-list.html
+testharness svg/struct/scripted/requiredExtensions-remove-attribute.html
 testharness svg/struct/scripted/svg-checkIntersection-001.svg
 testharness svg/struct/scripted/svg-checkIntersection-002.svg
 testharness svg/struct/scripted/svg-getIntersectionList-001.svg
@@ -65748,6 +65773,8 @@ testharness svg/struct/scripted/svg-getIntersectionList-004.svg
 testharness svg/struct/scripted/svg-getIntersectionList-005.svg
 testharness svg/struct/scripted/svg-getIntersectionList-006.svg
 testharness svg/struct/scripted/switch_reentrant_removal.html
+testharness svg/struct/scripted/systemLanguage-clear.html
+testharness svg/struct/scripted/systemLanguage-remove-attribute.html
 testharness svg/struct/scripted/use-composedpath-closed-shadow-tree.html
 testharness svg/struct/scripted/use-event-handler-no-loss-of-events.html
 testharness svg/struct/scripted/use-event-handler.tentative.html
@@ -67875,6 +67902,7 @@ testharness webmcp/declarative/executeTool-no-autosubmit.https.html
 testharness webmcp/declarative/executeTool-pseudo-classes.https.html
 testharness webmcp/declarative/executeTool-respondWith-circular-object.https.html
 testharness webmcp/declarative/executeTool-respondWith-reject.https.html
+testharness webmcp/declarative/executeTool-respondWith-result.https.html
 testharness webmcp/declarative/executeTool-respondWith-unserializable.https.html
 testharness webmcp/declarative/executeTool-respondWith.https.html
 testharness webmcp/declarative/execute_tool_change_event.https.html
@@ -67886,6 +67914,7 @@ testharness webmcp/declarative/no-frame-documents.https.html
 testharness webmcp/declarative/opaque-origin-tools.https.html
 testharness webmcp/declarative/sandboxed-iframe.https.html
 testharness webmcp/declarative/select-multiple-events.https.html
+testharness webmcp/declarative/tool-execute-respondWith-json-result.tentative.https.html
 testharness webmcp/declarative/toolchange-on-attribute-mutation.https.html
 testharness webmcp/declarative/toolchange-on-control-add-remove.https.html
 testharness webmcp/declarative/toolchange-on-name-change.https.html
@@ -67952,6 +67981,7 @@ testharness webmcp/imperative/unregister-during-executeTool.https.html
 testharness webmcp/imperative/wait-for-tools-until.https.html
 testharness webmcp/tool-activated-event.https.html
 testharness webmcp/tool-cancel-event.https.html
+testharness webmcp/tool-source/tool-execute-json-result.tentative.https.html
 testharness webmcp/tool-source/tool-execute.tentative.https.html
 testharness webmcp/tool-source/tool-source-abort-after-source-removed.tentative.https.html
 testharness webmcp/tool-source/tool-source-abort-other-in-change.tentative.https.html
