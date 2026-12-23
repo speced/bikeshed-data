@@ -1,4 +1,4 @@
-sha: 022553d2c8441de917030edcf86ecf181ceff04e
+sha: f4197b112403f215755fbf46ea90724ff3918572
 crashtest FileAPI/blob/Blob-stream-byob-crash.html
 crashtest FileAPI/blob/Blob-stream-sync-xhr-crash.html
 crashtest accessibility/crashtests/activedescendant-crash.html
@@ -1737,6 +1737,7 @@ crashtest html/semantics/forms/the-input-element/input-type-change-empty-crash.h
 crashtest html/semantics/forms/the-input-element/input-type-number-rtl-invalid-crash.html
 crashtest html/semantics/forms/the-input-element/invalid-datalist-options-crash.html
 crashtest html/semantics/forms/the-input-element/large-step-crash.html
+crashtest html/semantics/forms/the-input-element/range-touch-events-without-touches-crash.html
 crashtest html/semantics/forms/the-input-element/time-datalist-crash.html
 crashtest html/semantics/forms/the-input-element/type-change-file-to-text-crash.html
 crashtest html/semantics/forms/the-input-element/type-change-to-password-when-parent-has-spellcheck-attr-crash.html
@@ -1753,6 +1754,7 @@ crashtest html/semantics/forms/the-select-element/customizable-select/select-mul
 crashtest html/semantics/forms/the-select-element/customizable-select/select-optgroup-crash.html
 crashtest html/semantics/forms/the-select-element/customizable-select/selected-option-parser-crash.html
 crashtest html/semantics/forms/the-select-element/customizable-select/selectedcontent-in-option-crash.html
+crashtest html/semantics/forms/the-select-element/customizable-select/switch-picker-appearance-hover-crash.html
 crashtest html/semantics/forms/the-select-element/multiple-pickers-crash.html
 crashtest html/semantics/forms/the-select-element/optgroup-without-label-text-transform-capitalize-crash.html
 crashtest html/semantics/forms/the-select-element/option-fieldset-disabled-crash.html
@@ -7474,6 +7476,8 @@ reftest css/CSS2/floats/float-nowrap-9.html
 reftest css/CSS2/floats/float-nowrap-hyphen-rewind-1.html
 reftest css/CSS2/floats/float-paint-relayout.html
 reftest css/CSS2/floats/float-root.html
+reftest css/CSS2/floats/float-stops-intruding-flex-grid-table-dynamic.html
+reftest css/CSS2/floats/float-stops-intruding-formatting-context-root-dynamic.html
 reftest css/CSS2/floats/float-table-align-left-quirk.html
 reftest css/CSS2/floats/float-under-flatten-under-preserve-3d.html
 reftest css/CSS2/floats/float-wider-than-containing-block-next-to-float-taking-no-room.html
@@ -16851,6 +16855,7 @@ reftest css/css-flexbox/baseline-synthesis-001.html
 reftest css/css-flexbox/baseline-synthesis-002.html
 reftest css/css-flexbox/baseline-synthesis-003.html
 reftest css/css-flexbox/baseline-synthesis-004.html
+reftest css/css-flexbox/baseline-synthesis-sideways-lr-line-under.html
 reftest css/css-flexbox/baseline-synthesis-vert-lr-line-under.html
 reftest css/css-flexbox/canvas-contain-size.html
 reftest css/css-flexbox/checkbox-aspect-ratio-calc-height-in-flex.html
@@ -25650,6 +25655,7 @@ reftest css/css-tables/percentages-grandchildren-quirks-mode-001.html
 reftest css/css-tables/percentages-grandchildren-quirks-mode-002.html
 reftest css/css-tables/remove-caption-from-anon-table.html
 reftest css/css-tables/remove-colgroup-from-anon-table.html
+reftest css/css-tables/row-fixed-height-percent-cell-001.html
 reftest css/css-tables/row-group-margin-border-padding.html
 reftest css/css-tables/row-group-order.html
 reftest css/css-tables/row-margin-border-padding.html
@@ -43777,6 +43783,7 @@ testharness css/css-tables/percent-height-overflow-auto-in-restricted-block-size
 testharness css/css-tables/percent-width-ignored-001.tentative.html
 testharness css/css-tables/percent-width-ignored-002.tentative.html
 testharness css/css-tables/percent-width-ignored-003.tentative.html
+testharness css/css-tables/row-fixed-height-percent-cell-002.html
 testharness css/css-tables/table-cell-scroll-height.html
 testharness css/css-tables/table-cell-writing-mode-computed.html
 testharness css/css-tables/table-height-distribution-proportional.html
@@ -44552,6 +44559,7 @@ testharness css/css-typed-om/stylevalue-objects/parseAll-invalid.html
 testharness css/css-typed-om/stylevalue-objects/parseAll.html
 testharness css/css-typed-om/stylevalue-serialization/cssImageValue.html
 testharness css/css-typed-om/stylevalue-serialization/cssKeywordValue.tentative.html
+testharness css/css-typed-om/stylevalue-serialization/cssMathValue-nested.tentative.html
 testharness css/css-typed-om/stylevalue-serialization/cssMathValue.tentative.html
 testharness css/css-typed-om/stylevalue-serialization/cssStyleValue-cssom.html
 testharness css/css-typed-om/stylevalue-serialization/cssStyleValue-string.html
@@ -48799,6 +48807,7 @@ testharness event-timing/mouseover.html
 testharness event-timing/mouseup.html
 testharness event-timing/only-observe-firstInput.html
 testharness event-timing/orphan-keydown.html
+testharness event-timing/pointer-events-without-listeners.html
 testharness event-timing/pointerdown-pointerup-no-overlap.html
 testharness event-timing/pointerdown.html
 testharness event-timing/pointerenter.html
@@ -55864,6 +55873,7 @@ testharness html/semantics/embedded-content/the-embed-element/embed-dimension.ht
 testharness html/semantics/embedded-content/the-embed-element/embed-document-under-content-visibility-focus.html
 testharness html/semantics/embedded-content/the-embed-element/embed-document-under-content-visibility-gbcr.html
 testharness html/semantics/embedded-content/the-embed-element/embed-document.html
+testharness html/semantics/embedded-content/the-embed-element/embed-getSVGDocument-content-type.html
 testharness html/semantics/embedded-content/the-embed-element/embed-ignored-in-media-element.html
 testharness html/semantics/embedded-content/the-embed-element/embed-in-object-fallback-2.html
 testharness html/semantics/embedded-content/the-embed-element/embed-in-object-fallback.html
@@ -55896,6 +55906,7 @@ testharness html/semantics/embedded-content/the-iframe-element/iframe-display-no
 testharness html/semantics/embedded-content/the-iframe-element/iframe-display-none-with-object.html
 testharness html/semantics/embedded-content/the-iframe-element/iframe-error-status-fires-load.html
 testharness html/semantics/embedded-content/the-iframe-element/iframe-first-load-canceled-second-load-blank.html
+testharness html/semantics/embedded-content/the-iframe-element/iframe-getSVGDocument-content-type.html
 testharness html/semantics/embedded-content/the-iframe-element/iframe-load-event.html
 testharness html/semantics/embedded-content/the-iframe-element/iframe-loading-eager.html
 testharness html/semantics/embedded-content/the-iframe-element/iframe-loading-lazy-adopt-lazy-iframe-from-script-disabled-document.html
@@ -56173,6 +56184,7 @@ testharness html/semantics/embedded-content/the-object-element/object-attributes
 testharness html/semantics/embedded-content/the-object-element/object-constraint-validation.html
 testharness html/semantics/embedded-content/the-object-element/object-events.html
 testharness html/semantics/embedded-content/the-object-element/object-fallback-failed-cross-origin-navigation.sub.html
+testharness html/semantics/embedded-content/the-object-element/object-getSVGDocument-content-type.html
 testharness html/semantics/embedded-content/the-object-element/object-handler.html
 testharness html/semantics/embedded-content/the-object-element/object-ignored-in-media-element.html
 testharness html/semantics/embedded-content/the-object-element/object-image-click.sub.html
@@ -65179,6 +65191,7 @@ testharness svg/animations/animate-color-transparent.html
 testharness svg/animations/animate-css-xml-attributeType.html
 testharness svg/animations/animate-currentColor.html
 testharness svg/animations/animate-currentcolor-in-visited-link.html
+testharness svg/animations/animate-dynamic-update-animation-parameters.html
 testharness svg/animations/animate-dynamic-update-attributeName.html
 testharness svg/animations/animate-elem-02-t-drt.html
 testharness svg/animations/animate-elem-14-t-drt.html
@@ -67995,7 +68008,6 @@ testharness webmcp/imperative/model_context.https.html
 testharness webmcp/imperative/non-secure.html
 testharness webmcp/imperative/object-arguments.https.html
 testharness webmcp/imperative/opaque-origin-tools.https.html
-testharness webmcp/imperative/permissions-policy.https.html
 testharness webmcp/imperative/register-tool-input-schema-registers-same-name.https.html
 testharness webmcp/imperative/register-tool-title.https.html
 testharness webmcp/imperative/register_tool_description_validation.https.html
@@ -68007,6 +68019,7 @@ testharness webmcp/imperative/register_tool_toolchange.https.html
 testharness webmcp/imperative/register_tool_with_empty_annotation.https.html
 testharness webmcp/imperative/register_tool_with_schema.https.html
 testharness webmcp/imperative/same-origin-iframe-registerTool-regression.https.html
+testharness webmcp/imperative/tool-manager-composition-under-ancestors.tentative.https.html
 testharness webmcp/imperative/tool-manager-detached-window.tentative.https.html
 testharness webmcp/imperative/tool-manager-events.tentative.https.html
 testharness webmcp/imperative/tool-manager-register-tool.tentative.https.html
@@ -68042,6 +68055,7 @@ testharness webmcp/tool-source/tool-source-sibling-observers.tentative.https.htm
 testharness webmcp/tool-source/tool-source-source-initial-about-blank-replaced.tentative.https.html
 testharness webmcp/tool-source/tool-source-source-removed.tentative.https.html
 testharness webmcp/tool-source/tool-source-source.tentative.https.html
+testharness webmcp/tool-source/tool-source-tools-sorted.tentative.https.html
 testharness webmcp/tool-source/tool-source-tools.tentative.https.html
 testharness webmessaging/Channel_postMessage_Blob.any.js
 testharness webmessaging/Channel_postMessage_DataCloneErr.any.js
