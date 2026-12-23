@@ -5317,6 +5317,7 @@
     "LanguageModelPromptOptions",
     "LanguageModelPromptResult",
     "LanguageModelSamplingMode",
+    "LanguageModelThinkingEffort",
     "LanguageModelToolCall",
     "LanguageModelToolCallInit",
     "LanguageModelToolDeclaration",
@@ -8587,6 +8588,7 @@
     "ToolExecuteCallback",
     "ToolExecuteCallbackOptions",
     "ToolExecuteOptions",
+    "ToolExecutionError",
     "ToolManager",
     "ToolManagerRegisterToolOptions",
     "ToolManagerTool",
@@ -11578,6 +11580,7 @@
     "caption-side",
     "captions",
     "capture a marker",
+    "capture a tool rejection",
     "capture control type",
     "capture rendering characteristics",
     "capture system",
@@ -12765,6 +12768,7 @@
     "create a PointerEvent",
     "create a RestrictionTarget",
     "create a Tag object",
+    "create a ToolExecutionError",
     "create a URL for a base descriptor",
     "create a URL pattern for url-pattern()",
     "create a Uint8Array object",
@@ -15485,6 +15489,7 @@
     "get the target history entry",
     "get the targeted user contexts",
     "get the text steps",
+    "get the thinking effort for a prompt",
     "get the used step",
     "get the worker's owners",
     "get time origin timestamp",
@@ -16932,6 +16937,7 @@
     "language mapping",
     "language model content type availability",
     "language model non-options availability",
+    "language model thinking effort availability",
     "language range",
     "language tag",
     "language tag set completeness rules",
@@ -20863,6 +20869,8 @@
     "reserved word",
     "reset",
     "reset Cross-Origin Storage",
+    "reset Event Timing interaction state",
+    "reset Event Timing keyboard state",
     "reset a select's selectedness",
     "reset algorithm",
     "reset latency stats",
@@ -21823,6 +21831,7 @@
     "serialized permissions policy",
     "serialized source list",
     "serialized state",
+    "serialized tool value",
     "serialized-directive",
     "serialized-domain",
     "serialized-host",
@@ -23414,6 +23423,7 @@
     "tool execution error",
     "tool is exposed to an origin",
     "tool manager",
+    "tool rejection",
     "tools",
     "top",
     "top accent attachment",
@@ -42907,6 +42917,8 @@
     "sampling mode",
     "samplingMode",
     "temperature",
+    "thinking effort",
+    "thinkingEffort",
     "tools",
     "top K",
     "topK"
@@ -42980,6 +42992,7 @@
     "expectedOutputs",
     "samplingMode",
     "temperature",
+    "thinkingEffort",
     "tools",
     "topK"
   ],
@@ -43010,6 +43023,7 @@
     "\"audio\"",
     "\"image\"",
     "\"text\"",
+    "\"thought\"",
     "\"tool-call\"",
     "\"tool-response\""
   ],
@@ -43022,7 +43036,8 @@
   "LanguageModelPromptOptions": [
     "omitResponseConstraintInput",
     "responseConstraint",
-    "signal"
+    "signal",
+    "thinkingEffort"
   ],
   "LanguageModelSamplingMode": [
     "\"balanced\"",
@@ -43032,6 +43047,12 @@
     "\"predictable\"",
     "\"slightly-creative\"",
     "\"slightly-predictable\""
+  ],
+  "LanguageModelThinkingEffort": [
+    "\"high\"",
+    "\"low\"",
+    "\"medium\"",
+    "\"none\""
   ],
   "LanguageModelToolCall": [
     "LanguageModelToolCall(init)",
@@ -55496,6 +55517,7 @@
     "execute()",
     "execute(inputObject)",
     "execute(inputObject, options)",
+    "has natural language properties",
     "input schema",
     "inputSchema",
     "name",
@@ -55585,6 +55607,9 @@
   ],
   "ToolExecuteOptions": [
     "signal"
+  ],
+  "ToolExecutionError": [
+    "cause"
   ],
   "ToolManager": [
     "associated Document",
@@ -64783,6 +64808,7 @@
     "compact"
   ],
   "document": [
+    "active dispatch previous interaction contexts",
     "active soft navigation candidate",
     "active view transition",
     "can initiate outbound view transition",
@@ -74283,6 +74309,7 @@
     "target document unloaded",
     "tool not found",
     "tool rejected",
+    "undeserializable input",
     "unserializable result"
   ],
   "tool manager": [
@@ -74290,6 +74317,10 @@
     "pending tool readiness count",
     "tool map",
     "unregister a tool"
+  ],
+  "tool rejection": [
+    "message",
+    "serialized reason"
   ],
   "top": [
     "<length>",
