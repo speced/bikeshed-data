@@ -1,4 +1,4 @@
-sha: 5586ceee286b694f0ee2e57012d107cf21e4ab11
+sha: 33f7cded7f426a8642d80a2c8da104938f928989
 crashtest FileAPI/blob/Blob-stream-byob-crash.html
 crashtest FileAPI/blob/Blob-stream-sync-xhr-crash.html
 crashtest accessibility/crashtests/activedescendant-crash.html
@@ -1606,6 +1606,7 @@ crashtest encoding/streams/stringification-crash.html
 crashtest fetch/api/crashtests/aborted-fetch-response.https.html
 crashtest fetch/api/crashtests/body-window-destroy.html
 crashtest fetch/api/crashtests/request.html
+crashtest fetch/api/request/request-clone-stream-body-crash.html
 crashtest fetch/api/response/many-empty-chunks-crash.html
 crashtest focus/focus-element-crash.html
 crashtest focus/synthetic-focus-event-crash.html
@@ -43713,6 +43714,7 @@ testharness css/css-tables/caption-writing-mode-002.html
 testharness css/css-tables/chrome-rowspan-bug.html
 testharness css/css-tables/col-offsetwidth-span-starting-inside-spanning-cell.html
 testharness css/css-tables/col-offsetwidth-spanning-cell.html
+testharness css/css-tables/col-width-zoomed-cell-001.html
 testharness css/css-tables/col_removal.html
 testharness css/css-tables/collapsed-border-writing-mode-color.html
 testharness css/css-tables/collapsed-scroll-overflow.html
@@ -44462,6 +44464,7 @@ testharness css/css-transitions/parsing/transition-timing-function-computed.html
 testharness css/css-transitions/parsing/transition-timing-function-invalid.html
 testharness css/css-transitions/parsing/transition-timing-function-valid.html
 testharness css/css-transitions/parsing/transition-valid.html
+testharness css/css-transitions/properties-shorthand-001.html
 testharness css/css-transitions/properties-value-001.html
 testharness css/css-transitions/properties-value-002.html
 testharness css/css-transitions/properties-value-003.html
@@ -67926,7 +67929,7 @@ testharness webmcp/declarative/no-frame-documents.https.html
 testharness webmcp/declarative/opaque-origin-tools.https.html
 testharness webmcp/declarative/sandboxed-iframe.https.html
 testharness webmcp/declarative/select-multiple-events.https.html
-testharness webmcp/declarative/tool-execute-respondWith-json-result.tentative.https.html
+testharness webmcp/declarative/tool-execute-respondWith-json-result.https.html
 testharness webmcp/declarative/toolchange-on-attribute-mutation.https.html
 testharness webmcp/declarative/toolchange-on-control-add-remove.https.html
 testharness webmcp/declarative/toolchange-on-name-change.https.html
@@ -67993,7 +67996,7 @@ testharness webmcp/imperative/unregister-during-executeTool.https.html
 testharness webmcp/imperative/wait-for-tools-until.https.html
 testharness webmcp/tool-activated-event.https.html
 testharness webmcp/tool-cancel-event.https.html
-testharness webmcp/tool-source/tool-execute-json-result.tentative.https.html
+testharness webmcp/tool-source/tool-execute-json-result.https.html
 testharness webmcp/tool-source/tool-execute.tentative.https.html
 testharness webmcp/tool-source/tool-source-abort-after-source-removed.tentative.https.html
 testharness webmcp/tool-source/tool-source-abort-other-in-change.tentative.https.html
@@ -72762,6 +72765,7 @@ wdspec webdriver/tests/bidi/browsing_context/history_updated/user_context_tentat
 wdspec webdriver/tests/bidi/browsing_context/load/document_open.py
 wdspec webdriver/tests/bidi/browsing_context/load/load.py
 wdspec webdriver/tests/bidi/browsing_context/load/user_context_tentative.py
+wdspec webdriver/tests/bidi/browsing_context/locate_nodes/closed_shadow_root.py
 wdspec webdriver/tests/bidi/browsing_context/locate_nodes/context.py
 wdspec webdriver/tests/bidi/browsing_context/locate_nodes/invalid.py
 wdspec webdriver/tests/bidi/browsing_context/locate_nodes/locator.py
@@ -73057,6 +73061,8 @@ wdspec webdriver/tests/bidi/script/call_function/exception_details_await_promise
 wdspec webdriver/tests/bidi/script/call_function/function_declaration.py
 wdspec webdriver/tests/bidi/script/call_function/internal_id.py
 wdspec webdriver/tests/bidi/script/call_function/invalid.py
+wdspec webdriver/tests/bidi/script/call_function/modified_builtins.py
+wdspec webdriver/tests/bidi/script/call_function/modified_builtins_tentative.py
 wdspec webdriver/tests/bidi/script/call_function/nesting_depth.py
 wdspec webdriver/tests/bidi/script/call_function/primitive_values.py
 wdspec webdriver/tests/bidi/script/call_function/realm.py
@@ -73080,14 +73086,18 @@ wdspec webdriver/tests/bidi/script/evaluate/evaluate.py
 wdspec webdriver/tests/bidi/script/evaluate/exception_details.py
 wdspec webdriver/tests/bidi/script/evaluate/exception_details_await_promise.py
 wdspec webdriver/tests/bidi/script/evaluate/exception_serialization_tentative.py
+wdspec webdriver/tests/bidi/script/evaluate/global_object_tentative.py
 wdspec webdriver/tests/bidi/script/evaluate/internal_id.py
 wdspec webdriver/tests/bidi/script/evaluate/invalid.py
+wdspec webdriver/tests/bidi/script/evaluate/modified_builtins.py
+wdspec webdriver/tests/bidi/script/evaluate/modified_builtins_tentative.py
 wdspec webdriver/tests/bidi/script/evaluate/nesting_depth.py
 wdspec webdriver/tests/bidi/script/evaluate/other_realm.py
 wdspec webdriver/tests/bidi/script/evaluate/platform_objects.py
 wdspec webdriver/tests/bidi/script/evaluate/primitive_values.py
 wdspec webdriver/tests/bidi/script/evaluate/remote_values.py
 wdspec webdriver/tests/bidi/script/evaluate/result_node.py
+wdspec webdriver/tests/bidi/script/evaluate/result_node_page_overrides_tentative.py
 wdspec webdriver/tests/bidi/script/evaluate/result_ownership.py
 wdspec webdriver/tests/bidi/script/evaluate/sandbox.py
 wdspec webdriver/tests/bidi/script/evaluate/serialization_options.py
@@ -73189,6 +73199,7 @@ wdspec webdriver/tests/classic/execute_async_script/arguments.py
 wdspec webdriver/tests/classic/execute_async_script/collections.py
 wdspec webdriver/tests/classic/execute_async_script/cyclic.py
 wdspec webdriver/tests/classic/execute_async_script/execute_async.py
+wdspec webdriver/tests/classic/execute_async_script/modified_builtins.py
 wdspec webdriver/tests/classic/execute_async_script/node.py
 wdspec webdriver/tests/classic/execute_async_script/objects.py
 wdspec webdriver/tests/classic/execute_async_script/promise.py
@@ -73197,9 +73208,12 @@ wdspec webdriver/tests/classic/execute_async_script/user_prompts.py
 wdspec webdriver/tests/classic/execute_async_script/window.py
 wdspec webdriver/tests/classic/execute_script/arguments.py
 wdspec webdriver/tests/classic/execute_script/collections.py
+wdspec webdriver/tests/classic/execute_script/collections_tentative.py
 wdspec webdriver/tests/classic/execute_script/cyclic.py
 wdspec webdriver/tests/classic/execute_script/execute.py
+wdspec webdriver/tests/classic/execute_script/global_object_tentative.py
 wdspec webdriver/tests/classic/execute_script/iframe.py
+wdspec webdriver/tests/classic/execute_script/modified_builtins.py
 wdspec webdriver/tests/classic/execute_script/node.py
 wdspec webdriver/tests/classic/execute_script/objects.py
 wdspec webdriver/tests/classic/execute_script/promise.py
@@ -73227,6 +73241,7 @@ wdspec webdriver/tests/classic/external/webauthn/set_user_verified/invalid.py
 wdspec webdriver/tests/classic/external/webauthn/set_user_verified/set.py
 wdspec webdriver/tests/classic/find_element/find.py
 wdspec webdriver/tests/classic/find_element/iframe.py
+wdspec webdriver/tests/classic/find_element/modified_builtins.py
 wdspec webdriver/tests/classic/find_element/user_prompts.py
 wdspec webdriver/tests/classic/find_element_from_element/find.py
 wdspec webdriver/tests/classic/find_element_from_element/iframe.py
