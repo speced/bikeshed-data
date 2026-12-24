@@ -5121,44 +5121,23 @@
       "shortname": "animation-triggers"
     }
   },
-  "ToolActivatedEvent()": {
-    "ToolActivatedEvent(type)": {
+  "ToolSource()": {
+    "ToolSource(source)": {
       "args": [
-        "type"
+        "source"
       ],
       "for": [
-        "ToolActivatedEvent"
+        "ToolSource"
       ],
       "shortname": "webmcp"
     },
-    "ToolActivatedEvent(type, eventInitDict)": {
+    "ToolSource(source, options)": {
       "args": [
-        "type",
-        "eventInitDict"
+        "source",
+        "options"
       ],
       "for": [
-        "ToolActivatedEvent"
-      ],
-      "shortname": "webmcp"
-    }
-  },
-  "ToolCancelEvent()": {
-    "ToolCancelEvent(type)": {
-      "args": [
-        "type"
-      ],
-      "for": [
-        "ToolCancelEvent"
-      ],
-      "shortname": "webmcp"
-    },
-    "ToolCancelEvent(type, eventInitDict)": {
-      "args": [
-        "type",
-        "eventInitDict"
-      ],
-      "for": [
-        "ToolCancelEvent"
+        "ToolSource"
       ],
       "shortname": "webmcp"
     }
@@ -11405,9 +11384,10 @@
         "source"
       ],
       "for": [
-        "KeyframeEffect"
+        "KeyframeEffect",
+        "ToolSource"
       ],
-      "shortname": "web-animations"
+      "shortname": "webmcp"
     },
     "constructor(source, newTarget)": {
       "args": [
@@ -11418,6 +11398,16 @@
         "ShadowAnimation"
       ],
       "shortname": "svg"
+    },
+    "constructor(source, options)": {
+      "args": [
+        "source",
+        "options"
+      ],
+      "for": [
+        "ToolSource"
+      ],
+      "shortname": "webmcp"
     },
     "constructor(startTime, endTime, text)": {
       "args": [
@@ -11712,8 +11702,6 @@
         "Tag",
         "TextFormatUpdateEvent",
         "TextUpdateEvent",
-        "ToolActivatedEvent",
-        "ToolCancelEvent",
         "TouchEvent",
         "TransitionEvent",
         "UIEvent",
@@ -11818,8 +11806,6 @@
         "SpeechRecognitionEvent",
         "SpeechSynthesisErrorEvent",
         "SpeechSynthesisEvent",
-        "ToolActivatedEvent",
-        "ToolCancelEvent",
         "TouchEvent",
         "UIEvent",
         "USBConnectionEvent",
@@ -21420,24 +21406,6 @@
         "WindowControlsOverlay"
       ],
       "shortname": "window-controls-overlay"
-    }
-  },
-  "getTools()": {
-    "getTools()": {
-      "args": [],
-      "for": [
-        "ModelContext"
-      ],
-      "shortname": "webmcp"
-    },
-    "getTools(options)": {
-      "args": [
-        "options"
-      ],
-      "for": [
-        "ModelContext"
-      ],
-      "shortname": "webmcp"
     }
   },
   "getTotalLength()": {

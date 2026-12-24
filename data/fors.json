@@ -5805,8 +5805,6 @@
     "MockCapturePromptResult",
     "MockCapturePromptResultConfiguration",
     "MockMicrophoneConfiguration",
-    "ModelContext",
-    "ModelContextGetToolOptions",
     "Modifiers Population Algorithm",
     "Module",
     "ModuleBody",
@@ -8580,11 +8578,9 @@
     "Tokenization",
     "TooManyReads",
     "Tool",
-    "ToolActivatedEvent",
-    "ToolActivatedEventInit",
     "ToolAnnotations",
-    "ToolCancelEvent",
-    "ToolCancelEventInit",
+    "ToolAudience",
+    "ToolEffect",
     "ToolExecuteCallback",
     "ToolExecuteCallbackOptions",
     "ToolExecuteOptions",
@@ -8592,6 +8588,9 @@
     "ToolManager",
     "ToolManagerRegisterToolOptions",
     "ToolManagerTool",
+    "ToolOutputTrust",
+    "ToolSource",
+    "ToolSourceOptions",
     "Tooltip attribute",
     "Top-level collections",
     "Torch",
@@ -9268,6 +9267,7 @@
     "WebGPU-compatible session",
     "WebInstallResult",
     "WebKitCSSMatrix",
+    "WebMCP parallel queue",
     "WebSocket",
     "WebSocket URL",
     "WebSocket connection",
@@ -10400,6 +10400,7 @@
     "apply the reload history step",
     "apply the traverse history step",
     "apply to",
+    "apply tool definitions",
     "applyConstraints template method",
     "applying",
     "appropriate",
@@ -16746,6 +16747,7 @@
     "is detached",
     "is element origin",
     "is excluded from a selectedcontent",
+    "is exposed to the browser agent",
     "is initial about:blank",
     "is input.ElementOrigin",
     "is local",
@@ -18565,7 +18567,6 @@
     "notify about playing",
     "notify about rejected promises",
     "notify about the committed-to entry",
-    "notify documents of a tool change",
     "notify intersection observers",
     "notify mutation observers",
     "notify pressure observers",
@@ -22716,6 +22717,7 @@
     "stop haptic effects",
     "stop intersection-observing a lazy loading element",
     "stop loading",
+    "stop observing",
     "stop or comma",
     "stop sending and receiving",
     "stop the RTCRtpTransceiver",
@@ -23424,7 +23426,8 @@
     "tool is exposed to an origin",
     "tool manager",
     "tool rejection",
-    "tools",
+    "tool source registration",
+    "tool-composition",
     "top",
     "top accent attachment",
     "top layer root",
@@ -23883,6 +23886,7 @@
     "update the selectedness of a selectedcontent's cloned options",
     "update the source set",
     "update the timing properties of an animation effect",
+    "update the tool sources of a browsing context",
     "update the tools ready state",
     "update the type",
     "update the user prompt handler",
@@ -34748,7 +34752,6 @@
     "ancestor origins list",
     "anchors",
     "applets",
-    "associated ModelContext",
     "associated ToolManager",
     "automatic beacon data mapping",
     "automatic beacons allowed",
@@ -34855,7 +34858,6 @@
     "measureElement(element)",
     "measureText(text, styleMap)",
     "mode",
-    "modelContext",
     "namedFlows",
     "navigation timing entry",
     "normalizeDocument()",
@@ -34994,6 +34996,7 @@
     "strictErrorChecking",
     "timeline",
     "title",
+    "tool source list",
     "tools ready",
     "top layer",
     "type",
@@ -45910,22 +45913,6 @@
   "MockMicrophoneConfiguration": [
     "defaultSampleRate"
   ],
-  "ModelContext": [
-    "associated Document",
-    "getTools()",
-    "getTools(options)",
-    "ontoolchange",
-    "toolchange"
-  ],
-  "ModelContext/getTools()": [
-    "options"
-  ],
-  "ModelContext/getTools(options)": [
-    "options"
-  ],
-  "ModelContextGetToolOptions": [
-    "fromOrigins"
-  ],
   "Module": [
     "Module(bytes)",
     "Module(bytes, options)",
@@ -55540,63 +55527,21 @@
     "inputObject",
     "options"
   ],
-  "ToolActivatedEvent": [
-    "ToolActivatedEvent(type)",
-    "ToolActivatedEvent(type, eventInitDict)",
-    "constructor(type)",
-    "constructor(type, eventInitDict)",
-    "toolName"
-  ],
-  "ToolActivatedEvent/ToolActivatedEvent(type)": [
-    "eventInitDict",
-    "type"
-  ],
-  "ToolActivatedEvent/ToolActivatedEvent(type, eventInitDict)": [
-    "eventInitDict",
-    "type"
-  ],
-  "ToolActivatedEvent/constructor(type)": [
-    "eventInitDict",
-    "type"
-  ],
-  "ToolActivatedEvent/constructor(type, eventInitDict)": [
-    "eventInitDict",
-    "type"
-  ],
-  "ToolActivatedEventInit": [
-    "toolName"
-  ],
   "ToolAnnotations": [
-    "consequentialHint",
-    "debugging",
-    "readOnlyHint",
-    "untrustedContentHint"
+    "audienceHint",
+    "effectHint",
+    "outputTrustHint"
   ],
-  "ToolCancelEvent": [
-    "ToolCancelEvent(type)",
-    "ToolCancelEvent(type, eventInitDict)",
-    "constructor(type)",
-    "constructor(type, eventInitDict)",
-    "toolName"
+  "ToolAudience": [
+    "\"developer\"",
+    "\"unknown\"",
+    "\"user\""
   ],
-  "ToolCancelEvent/ToolCancelEvent(type)": [
-    "eventInitDict",
-    "type"
-  ],
-  "ToolCancelEvent/ToolCancelEvent(type, eventInitDict)": [
-    "eventInitDict",
-    "type"
-  ],
-  "ToolCancelEvent/constructor(type)": [
-    "eventInitDict",
-    "type"
-  ],
-  "ToolCancelEvent/constructor(type, eventInitDict)": [
-    "eventInitDict",
-    "type"
-  ],
-  "ToolCancelEventInit": [
-    "toolName"
+  "ToolEffect": [
+    "\"consequential\"",
+    "\"modifies\"",
+    "\"none\"",
+    "\"unknown\""
   ],
   "ToolExecuteCallback": [
     "inputObject",
@@ -55614,12 +55559,8 @@
   "ToolManager": [
     "associated Document",
     "internal context",
-    "ontoolactivated",
-    "ontoolcancel",
     "registerTool(tool)",
     "registerTool(tool, options)",
-    "toolactivated",
-    "toolcancel",
     "waitForToolsUntil(promise)"
   ],
   "ToolManager/registerTool(tool)": [
@@ -55634,13 +55575,52 @@
     "promise"
   ],
   "ToolManagerRegisterToolOptions": [
-    "exposedTo",
+    "composedUnderAncestorOrigins",
+    "exposedToOrigins",
     "signal"
   ],
   "ToolManagerTool": [
     "execute",
     "name",
     "naturalLanguageProperties"
+  ],
+  "ToolOutputTrust": [
+    "\"trusted\"",
+    "\"unknown\"",
+    "\"untrusted\""
+  ],
+  "ToolSource": [
+    "ToolSource(source)",
+    "ToolSource(source, options)",
+    "change",
+    "constructor(source)",
+    "constructor(source, options)",
+    "from origins",
+    "observing",
+    "onchange",
+    "source",
+    "source browsing context",
+    "tools"
+  ],
+  "ToolSource/ToolSource(source)": [
+    "options",
+    "source"
+  ],
+  "ToolSource/ToolSource(source, options)": [
+    "options",
+    "source"
+  ],
+  "ToolSource/constructor(source)": [
+    "options",
+    "source"
+  ],
+  "ToolSource/constructor(source, options)": [
+    "options",
+    "source"
+  ],
+  "ToolSourceOptions": [
+    "fromOrigins",
+    "signal"
   ],
   "Touch": [
     "altitudeAngle",
@@ -61175,10 +61155,9 @@
     "encoding"
   ],
   "annotations": [
-    "consequential hint",
-    "debugging",
-    "read-only hint",
-    "untrusted content hint"
+    "audience hint",
+    "effect hint",
+    "output trust hint"
   ],
   "appearance": [
     "<compat-auto>",
@@ -62655,6 +62634,7 @@
   "browsing context": [
     "compute the effective partition nonce",
     "fenced frame config instance",
+    "tool source registration set",
     "top-level traversable"
   ],
   "browsingContext.AccessibilityLocator": [
@@ -70342,8 +70322,7 @@
   "pending tool execution": [
     "caller document",
     "completion steps",
-    "target document",
-    "tool name"
+    "target document"
   ],
   "periodic sync registration": [
     "anchor time",
@@ -74298,6 +74277,7 @@
     "token list"
   ],
   "tool definition": [
+    "composition under ancestors",
     "execute steps",
     "exposed origins",
     "name",
@@ -74321,6 +74301,11 @@
   "tool rejection": [
     "message",
     "serialized reason"
+  ],
+  "tool source registration": [
+    "from origins",
+    "observer document",
+    "tool source"
   ],
   "top": [
     "<length>",
